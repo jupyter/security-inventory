@@ -1295,7 +1295,8 @@
         "system": "PYPI",
         "name": "comm",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -1349,7 +1350,8 @@
         "system": "PYPI",
         "name": "ipykernel",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -1413,7 +1415,8 @@
         "system": "PYPI",
         "name": "ipynb",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -1447,7 +1450,8 @@
         "system": "PYPI",
         "name": "ipyparallel",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -1510,7 +1514,8 @@
         "system": "PYPI",
         "name": "ipython",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -1600,7 +1605,8 @@
         "system": "PYPI",
         "name": "ipython_pygments_lexers",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -1682,7 +1688,8 @@
         "system": "NPM",
         "name": "ipython-website",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -1726,7 +1733,8 @@
         "system": "PYPI",
         "name": "matplotlib-inline",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -1774,7 +1782,8 @@
         "system": "PYPI",
         "name": "pickleshare",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -1810,7 +1819,8 @@
         "system": "PYPI",
         "name": "traitlets",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -2100,7 +2110,8 @@
         "system": "NPM",
         "name": "example-js-anywidget",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -2143,7 +2154,8 @@
         "system": "NPM",
         "name": "example-js-plugin",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -2349,7 +2361,8 @@
         "system": "NPM",
         "name": "example-widgets",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -2407,7 +2420,8 @@
         "system": "PYPI",
         "name": "hatch-deps-selector",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -2476,13 +2490,15 @@
         "system": "NPM",
         "name": "jupyter-book",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyter-book",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       }
     ],
     "workflows": {
@@ -2542,7 +2558,8 @@
         "system": "PYPI",
         "name": "jupyter_releaser",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -2636,13 +2653,15 @@
         "system": "NPM",
         "name": "jupyterlab-myst",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_myst",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -2767,7 +2786,8 @@
         "system": "NPM",
         "name": "mep",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -2812,109 +2832,127 @@
         "system": "NPM",
         "name": "@myst-theme/anywidget",
         "path": "packages/anywidget/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@myst-theme/common",
         "path": "packages/common/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@myst-theme/diagrams",
         "path": "packages/diagrams/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@myst-theme/federation-browser",
         "path": "packages/federation-browser/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@myst-theme/federation-node",
         "path": "packages/federation-node/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@myst-theme/federation",
         "path": "packages/federation/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@myst-theme/frontmatter",
         "path": "packages/frontmatter/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@myst-theme/icons",
         "path": "packages/icons/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@myst-theme/jupyter",
         "path": "packages/jupyter/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@myst-theme/landing-pages",
         "path": "packages/landing-pages/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-demo",
         "path": "packages/myst-demo/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-to-react",
         "path": "packages/myst-to-react/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@myst-theme/prerender",
         "path": "packages/prerender/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@myst-theme/providers",
         "path": "packages/providers/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@myst-theme/search-minisearch",
         "path": "packages/search-minisearch/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@myst-theme/search",
         "path": "packages/search/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@myst-theme/site",
         "path": "packages/site/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@myst-theme/styles",
         "path": "styles/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -2969,223 +3007,260 @@
         "system": "NPM",
         "name": "citation-js-utils",
         "path": "packages/citation-js-utils/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "jats-to-myst",
         "path": "packages/jats-to-myst/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "jtex",
         "path": "packages/jtex/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "markdown-it-myst",
         "path": "packages/markdown-it-myst/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-cli-utils",
         "path": "packages/myst-cli-utils/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-cli",
         "path": "packages/myst-cli/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-common",
         "path": "packages/myst-common/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-config",
         "path": "packages/myst-config/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-directives",
         "path": "packages/myst-directives/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-execute",
         "path": "packages/myst-execute/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-ext-button",
         "path": "packages/myst-ext-button/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-ext-card",
         "path": "packages/myst-ext-card/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-ext-exercise",
         "path": "packages/myst-ext-exercise/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-ext-grid",
         "path": "packages/myst-ext-grid/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-ext-icon",
         "path": "packages/myst-ext-icon/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-ext-proof",
         "path": "packages/myst-ext-proof/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-ext-reactive",
         "path": "packages/myst-ext-reactive/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-ext-tabs",
         "path": "packages/myst-ext-tabs/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-frontmatter",
         "path": "packages/myst-frontmatter/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-migrate",
         "path": "packages/myst-migrate/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-parser",
         "path": "packages/myst-parser/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-roles",
         "path": "packages/myst-roles/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-spec-ext",
         "path": "packages/myst-spec-ext/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-spec",
         "path": "packages/myst-spec/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-templates",
         "path": "packages/myst-templates/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-to-docx",
         "path": "packages/myst-to-docx/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-to-html",
         "path": "packages/myst-to-html/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-to-jats",
         "path": "packages/myst-to-jats/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-to-md",
         "path": "packages/myst-to-md/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-to-tex",
         "path": "packages/myst-to-tex/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-to-typst",
         "path": "packages/myst-to-typst/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-toc",
         "path": "packages/myst-toc/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "myst-transforms",
         "path": "packages/myst-transforms/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "mystmd",
         "path": "packages/mystmd-py/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       },
       {
         "system": "NPM",
         "name": "mystmd",
         "path": "packages/mystmd/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "simple-validators",
         "path": "packages/simple-validators/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "tex-to-myst",
         "path": "packages/tex-to-myst/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -3330,7 +3405,8 @@
         "system": "NPM",
         "name": "jupyter-book-team-compass",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -3385,31 +3461,36 @@
         "system": "NPM",
         "name": "thebe-monorepo",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "thebe-core",
         "path": "packages/core/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "thebe-lite",
         "path": "packages/lite/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "thebe-react",
         "path": "packages/react/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "thebe",
         "path": "packages/thebe/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -3483,7 +3564,8 @@
         "system": "NPM",
         "name": "myst",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -3665,7 +3747,8 @@
         "system": "PYPI",
         "name": "development",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -3780,7 +3863,8 @@
         "system": "PYPI",
         "name": "jupyter_enterprise_gateway",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -3868,7 +3952,8 @@
         "system": "PYPI",
         "name": "fps",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">= 3.11"
       }
     ],
     "workflows": {
@@ -3924,7 +4009,8 @@
         "system": "PYPI",
         "name": "gateway_provisioners",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -3985,13 +4071,15 @@
         "system": "NPM",
         "name": "@jupyter-server/resource-usage",
         "path": "packages/labextension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyter-resource-usage",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -4047,13 +4135,15 @@
         "system": "NPM",
         "name": "@jupyterlab/scheduler",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyter_scheduler",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       }
     ],
     "workflows": {
@@ -4110,7 +4200,8 @@
         "system": "PYPI",
         "name": "jupyter_releaser",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -4171,19 +4262,22 @@
         "system": "PYPI",
         "name": "jupyter-server-example",
         "path": "examples/simple/pyproject.toml",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": ">=3.10"
       },
       {
         "system": "PYPI",
         "name": "jupyter_server",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       },
       {
         "system": "PYPI",
         "name": "namespace-package-test",
         "path": "tests/namespace-package-test/setup.cfg",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -4243,7 +4337,8 @@
         "system": "PYPI",
         "name": "jupyter_server_fileid",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -4300,7 +4395,8 @@
         "system": "PYPI",
         "name": "jupyter_server_mathjax",
         "path": "setup.cfg",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -4343,7 +4439,8 @@
         "system": "PYPI",
         "name": "jupyter_server_terminals",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -4398,13 +4495,15 @@
         "system": "NPM",
         "name": "@jupyter/ydoc",
         "path": "javascript/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyter-ydoc",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -4472,271 +4571,316 @@
         "system": "PYPI",
         "name": "jupyverse-api",
         "path": "api/api/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse-auth",
         "path": "api/auth/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse-contents",
         "path": "api/contents/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse-file-id",
         "path": "api/file_id/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse-file-watcher",
         "path": "api/file_watcher/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse-frontend",
         "path": "api/frontend/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse-jupyterlab",
         "path": "api/jupyterlab/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse-kernel",
         "path": "api/kernel/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse-kernels",
         "path": "api/kernels/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse-lab",
         "path": "api/lab/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse-login",
         "path": "api/login/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse-nbconvert",
         "path": "api/nbconvert/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse-notebook",
         "path": "api/notebook/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse-resource-usage",
         "path": "api/resource_usage/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse-terminals",
         "path": "api/terminals/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse-yjs",
         "path": "api/yjs/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse-yrooms",
         "path": "api/yrooms/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse-ystore",
         "path": "api/ystore/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_auth",
         "path": "plugins/auth/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_auth_fief",
         "path": "plugins/auth_fief/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_auth_jupyterhub",
         "path": "plugins/auth_jupyterhub/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_contents",
         "path": "plugins/contents/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_file_id",
         "path": "plugins/file_id/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_file_watcher",
         "path": "plugins/file_watcher/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_file_watcher_poll",
         "path": "plugins/file_watcher_poll/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_frontend",
         "path": "plugins/frontend/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_jupyter_server",
         "path": "plugins/jupyter_server/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_jupyterlab",
         "path": "plugins/jupyterlab/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_jupyterlab_git",
         "path": "plugins/jupyterlab_git/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_jupyterlab_lsp",
         "path": "plugins/jupyterlab_lsp/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_kernel_subprocess",
         "path": "plugins/kernel_subprocess/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_kernel_web_worker",
         "path": "plugins/kernel_web_worker/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_kernels",
         "path": "plugins/kernels/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_lab",
         "path": "plugins/lab/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_login",
         "path": "plugins/login/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_nbconvert",
         "path": "plugins/nbconvert/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_noauth",
         "path": "plugins/noauth/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_notebook",
         "path": "plugins/notebook/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_resource_usage",
         "path": "plugins/resource_usage/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_terminals",
         "path": "plugins/terminals/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_webdav",
         "path": "plugins/webdav/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_yjs",
         "path": "plugins/yjs/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_yrooms",
         "path": "plugins/yrooms/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "fps_ystore_sqlite",
         "path": "plugins/ystore_sqlite/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyverse",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -4782,7 +4926,8 @@
         "system": "PYPI",
         "name": "jupyter-kernel-gateway",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -4835,7 +4980,8 @@
         "system": "PYPI",
         "name": "pytest-jupyter",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -4922,7 +5068,8 @@
         "system": "PYPI",
         "name": "jupyter_server_synchronizer",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -5027,13 +5174,15 @@
         "system": "NPM",
         "name": "ipydatagrid",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "ipydatagrid",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       }
     ],
     "workflows": {
@@ -5097,19 +5246,22 @@
         "system": "PYPI",
         "name": "ipyleaflet",
         "path": "python/ipyleaflet/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       },
       {
         "system": "NPM",
         "name": "jupyter-leaflet",
         "path": "python/jupyter_leaflet/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyter-leaflet",
         "path": "python/jupyter_leaflet/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -5157,61 +5309,71 @@
         "system": "NPM",
         "name": "@jupyter-widgets/base-manager",
         "path": "packages/base-manager/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-widgets/base",
         "path": "packages/base/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-widgets/controls",
         "path": "packages/controls/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-widgets/html-manager",
         "path": "packages/html-manager/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-widgets/output",
         "path": "packages/output/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-widgets/schema",
         "path": "packages/schema/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "ipywidgets",
         "path": "python/ipywidgets/setup.cfg",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-widgets/jupyterlab-manager",
         "path": "python/jupyterlab_widgets/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_widgets",
         "path": "python/jupyterlab_widgets/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.7"
       },
       {
         "system": "PYPI",
         "name": "widgetsnbextension",
         "path": "python/widgetsnbextension/setup.cfg",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -5273,13 +5435,15 @@
         "system": "NPM",
         "name": "@jupyter-widgets/jupyterlab-sidecar",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "sidecar",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -5331,13 +5495,15 @@
         "system": "NPM",
         "name": "@jupyter-widgets/midicontrols",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "ipymidicontrols",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -5370,13 +5536,15 @@
         "system": "NPM",
         "name": "jupyter-threejs",
         "path": "js/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "pythreejs",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -5442,7 +5610,8 @@
         "system": "PYPI",
         "name": "traittypes",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -6153,7 +6322,8 @@
         "system": "PYPI",
         "name": "xeus-python-shell",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -6198,7 +6368,8 @@
         "system": "PYPI",
         "name": "xeus-python",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -6239,7 +6410,7 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-r": {
-    "head": "93161db36c3e1bcc607f6271fd83c75193dc5524",
+    "head": "b93e11664f3d228608054ec4508c7cacaf21ed9e",
     "n_files": 83,
     "file_types": {
       "docs": 11,
@@ -6402,7 +6573,8 @@
         "system": "PYPI",
         "name": "xhale",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -6686,7 +6858,8 @@
         "system": "NPM",
         "name": "jupyter-notebook",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -6983,7 +7156,8 @@
         "system": "PYPI",
         "name": "echo-kernel",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -7136,7 +7310,8 @@
         "system": "NPM",
         "name": "jupyter-governance-docs",
         "path": "docs/package.json",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -7202,7 +7377,8 @@
         "system": "PYPI",
         "name": "jupyter",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -7268,7 +7444,8 @@
         "system": "PYPI",
         "name": "jupyter_packaging",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -7317,7 +7494,8 @@
         "system": "PYPI",
         "name": "jupyter-sphinx",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -7412,7 +7590,8 @@
         "system": "PYPI",
         "name": "jupyter_client",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -7466,7 +7645,8 @@
         "system": "PYPI",
         "name": "jupyter-console",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.7"
       }
     ],
     "workflows": {
@@ -7512,7 +7692,8 @@
         "system": "PYPI",
         "name": "jupyter_core",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -7569,7 +7750,8 @@
         "system": "PYPI",
         "name": "jupyter-events",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       }
     ],
     "workflows": {
@@ -7621,7 +7803,8 @@
         "system": "PYPI",
         "name": "jupyter_kernel_test",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -7825,7 +8008,8 @@
         "system": "PYPI",
         "name": "nbclassic",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       }
     ],
     "workflows": {
@@ -7891,7 +8075,8 @@
         "system": "PYPI",
         "name": "nbclient",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10.0"
       }
     ],
     "workflows": {
@@ -7954,7 +8139,8 @@
         "system": "PYPI",
         "name": "nbconvert",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -8037,19 +8223,22 @@
         "system": "NPM",
         "name": "nbdime-jupyterlab",
         "path": "packages/labextension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "nbdime",
         "path": "packages/nbdime/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "nbdime",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -8115,13 +8304,15 @@
         "system": "NPM",
         "name": "nbformat-schema",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "nbformat",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -8184,19 +8375,22 @@
         "system": "NPM",
         "name": "nbgrader-formgrader",
         "path": "nbgrader/server_extensions/formgrader/static/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter/nbgrader",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "nbgrader",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -8256,7 +8450,8 @@
         "system": "PYPI",
         "name": "nbmanager",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -8290,13 +8485,15 @@
         "system": "NPM",
         "name": "nbviewer-deps",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "nbviewer",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -8348,7 +8545,8 @@
         "system": "PYPI",
         "name": "nbviewer.org-deploy",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -8385,95 +8583,108 @@
     "security_policy": null
   },
   "jupyter/notebook": {
-    "head": "154edfe9f1fb6a9b71d4133962021778aacfc1a9",
-    "n_files": 383,
+    "head": "1fab26550e1cb59f30e16876c0dc9c3003af5eeb",
+    "n_files": 387,
     "file_types": {
-      "config": 87,
+      "config": 88,
       "other": 18,
       "docs": 32,
-      "code": 96,
+      "code": 98,
       "web": 34,
       "notebook": 16,
-      "media": 100
+      "media": 101
     },
     "packages": [
       {
         "system": "NPM",
         "name": "@jupyter-notebook/application-extension",
         "path": "packages/application-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-notebook/application",
         "path": "packages/application/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-notebook/console-extension",
         "path": "packages/console-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-notebook/docmanager-extension",
         "path": "packages/docmanager-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-notebook/documentsearch-extension",
         "path": "packages/documentsearch-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-notebook/help-extension",
         "path": "packages/help-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-notebook/lab-extension",
         "path": "packages/lab-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-notebook/notebook-extension",
         "path": "packages/notebook-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-notebook/terminal-extension",
         "path": "packages/terminal-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-notebook/tree-extension",
         "path": "packages/tree-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-notebook/tree",
         "path": "packages/tree/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-notebook/ui-components",
         "path": "packages/ui-components/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "notebook",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -8551,7 +8762,8 @@
         "system": "PYPI",
         "name": "notebook_shim",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.7"
       }
     ],
     "workflows": {
@@ -8603,13 +8815,15 @@
         "system": "NPM",
         "name": "papyri-ingest",
         "path": "ingest/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "papyri",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.13"
       }
     ],
     "workflows": {
@@ -8666,7 +8880,8 @@
         "system": "NPM",
         "name": "pr-triage-board-bot",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -8752,7 +8967,8 @@
         "system": "PYPI",
         "name": "jupyter-schemas",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -8797,7 +9013,7 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "247be7abbfed129a621840e4811b4da460776e37",
+    "head": "48e1e8dc38d869ef783b1028b12bfe70168ef71a",
     "n_files": 70,
     "file_types": {
       "config": 14,
@@ -8812,7 +9028,8 @@
         "system": "PYPI",
         "name": "jupyter-security-inventory",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.14"
       }
     ],
     "workflows": {
@@ -8981,7 +9198,8 @@
         "system": "PYPI",
         "name": "jupyter_telemetry",
         "path": "setup.cfg",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -9027,7 +9245,8 @@
         "system": "PYPI",
         "name": "terminado",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -9087,7 +9306,8 @@
         "system": "PYPI",
         "name": "testpath",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">= 3.8"
       }
     ],
     "workflows": {
@@ -9129,7 +9349,8 @@
         "system": "PYPI",
         "name": "try-jupyter",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -9270,7 +9491,8 @@
         "system": "PYPI",
         "name": "nams",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -9875,19 +10097,22 @@
         "system": "NPM",
         "name": "mybutton",
         "path": "demo/completed-demo/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "mybutton",
         "path": "demo/completed-demo/setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "mybutton",
         "path": "demo/examples/setup.py",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -10104,7 +10329,8 @@
         "system": "PYPI",
         "name": "jupyterhealth-helm-charts",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -10192,7 +10418,8 @@
         "system": "PYPI",
         "name": "geojupyter-initiatives-validator",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.14"
       }
     ],
     "workflows": {
@@ -10275,7 +10502,8 @@
         "system": "PYPI",
         "name": "jhe-stress",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -10316,7 +10544,8 @@
         "system": "PYPI",
         "name": "jupyter-smart-on-fhir",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       }
     ],
     "workflows": {
@@ -10371,7 +10600,8 @@
         "system": "PYPI",
         "name": "jupyterhealth-client",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -10468,19 +10698,22 @@
         "system": "PYPI",
         "name": "jhe-mcp",
         "path": "mcp_server/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.12"
       },
       {
         "system": "PYPI",
         "name": "jupyterhealth-exchange",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "NPM",
         "name": "jhe-frontend",
         "path": "tests/frontend/package.json",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -10543,7 +10776,8 @@
         "system": "PYPI",
         "name": "jupyterhealth-sof-provider-app",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -10652,13 +10886,15 @@
         "system": "NPM",
         "name": "@popperjs/core",
         "path": "themes/up-business-theme/assets/@popperjs/core/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "bootstrap",
         "path": "themes/up-business-theme/assets/bootstrap/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -10772,7 +11008,8 @@
         "system": "PYPI",
         "name": "omh-shim",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -10887,7 +11124,8 @@
         "system": "PYPI",
         "name": "jupyterhealth-sof-provider-app",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -10939,7 +11177,8 @@
         "system": "NPM",
         "name": "jupyter-health-software-documentation",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -11182,7 +11421,8 @@
         "system": "NPM",
         "name": "major-minor-tag-calculator",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -11222,7 +11462,8 @@
         "system": "PYPI",
         "name": "autodoc-traits",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -11273,7 +11514,8 @@
         "system": "PYPI",
         "name": "batchspawner",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -11391,19 +11633,22 @@
         "system": "NPM",
         "name": "@jupyterhub/binderhub-client",
         "path": "js/packages/binderhub-client/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterhub/binderhub-react-components",
         "path": "js/packages/binderhub-react-components/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "binderhub",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -11474,7 +11719,8 @@
         "system": "PYPI",
         "name": "chartpress",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -11536,7 +11782,8 @@
         "system": "NPM",
         "name": "configurable-http-proxy",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -11620,7 +11867,8 @@
         "system": "PYPI",
         "name": "docker-image-cleaner",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -11682,7 +11930,8 @@
         "system": "PYPI",
         "name": "dockerspawner",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -11731,7 +11980,8 @@
         "system": "PYPI",
         "name": "escapism",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       }
     ],
     "workflows": {
@@ -11782,7 +12032,8 @@
         "system": "PYPI",
         "name": "jupyterhub-firstuseauthenticator",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -11830,7 +12081,8 @@
         "system": "PYPI",
         "name": "gh-scoped-creds",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -11939,7 +12191,8 @@
         "system": "PYPI",
         "name": "jupyter-remote-desktop-proxy",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -12000,7 +12253,8 @@
         "system": "PYPI",
         "name": "jupyter-rsession-proxy",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -12047,19 +12301,22 @@
         "system": "PYPI",
         "name": "jupyter-theia-proxy",
         "path": "contrib/theia/setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterhub/jupyter-server-proxy",
         "path": "labextension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyter_server_proxy",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -12122,19 +12379,22 @@
         "system": "NPM",
         "name": "jupyterhub-admin-react",
         "path": "jsx/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "jupyterhub-deps",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterhub",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -12195,7 +12455,8 @@
         "system": "NPM",
         "name": "jupyterhub-dependencies",
         "path": "base/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -12340,7 +12601,8 @@
         "system": "PYPI",
         "name": "jupyterhub-idle-culler",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -12419,7 +12681,8 @@
         "system": "PYPI",
         "name": "jupyterhub-python-repo-template",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       }
     ],
     "workflows": {
@@ -12473,7 +12736,8 @@
         "system": "PYPI",
         "name": "jupyterhub-sphinx-theme",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -12593,7 +12857,8 @@
         "system": "PYPI",
         "name": "jupyterhub-kerberosauthenticator",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -12647,7 +12912,8 @@
         "system": "PYPI",
         "name": "jupyterhub-kubespawner",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -12700,7 +12966,8 @@
         "system": "PYPI",
         "name": "jupyterhub-ldapauthenticator",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -12750,7 +13017,8 @@
         "system": "PYPI",
         "name": "jupyterhub-ltiauthenticator",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -12919,7 +13187,8 @@
         "system": "PYPI",
         "name": "jupyterhub-nativeauthenticator",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -12972,7 +13241,8 @@
         "system": "PYPI",
         "name": "nbgitpuller",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -13022,7 +13292,8 @@
         "system": "PYPI",
         "name": "nbgitpuller-downloader-dropbox",
         "path": "setup.cfg",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -13056,7 +13327,8 @@
         "system": "PYPI",
         "name": "nbgitpuller-downloader-generic-web",
         "path": "setup.cfg",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -13090,7 +13362,8 @@
         "system": "PYPI",
         "name": "nbgitpuller-downloader-googledrive",
         "path": "setup.cfg",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -13124,7 +13397,8 @@
         "system": "PYPI",
         "name": "nbgitpuller-downloader-plugins",
         "path": "setup.cfg",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -13161,7 +13435,8 @@
         "system": "PYPI",
         "name": "oauthenticator",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -13214,7 +13489,8 @@
         "system": "PYPI",
         "name": "pamela",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -13309,7 +13585,8 @@
         "system": "PYPI",
         "name": "pytest-jupyterhub",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -13360,31 +13637,36 @@
         "system": "PYPI",
         "name": "jupyter-repo2docker",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       },
       {
         "system": "PYPI",
         "name": "Dummy",
         "path": "tests/pipfile/setup-py-explicit-in-binder-dir/setup.py",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "Dummy",
         "path": "tests/pipfile/setup-py-explicit/setup.py",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "Dummy",
         "path": "tests/pipfile/setup-py-implicit/setup.py",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "mwt",
         "path": "tests/pyproject/pyproject-toml/pyproject.toml",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -13510,7 +13792,8 @@
         "system": "PYPI",
         "name": "simpervisor",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -13559,7 +13842,8 @@
         "system": "PYPI",
         "name": "sudospawner",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       }
     ],
     "workflows": {
@@ -13609,7 +13893,8 @@
         "system": "PYPI",
         "name": "jupyterhub-systemdspawner",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -13697,13 +13982,15 @@
         "system": "PYPI",
         "name": "tljh-simplest",
         "path": "integration-tests/plugins/simplest/setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "the-littlest-jupyterhub",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -13746,7 +14033,8 @@
         "system": "PYPI",
         "name": "jupyterhub-tmpauthenticator",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -13803,7 +14091,8 @@
         "system": "PYPI",
         "name": "jupyterhub-traefik-proxy",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -13855,7 +14144,8 @@
         "system": "PYPI",
         "name": "wrapspawner",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -14024,67 +14314,78 @@
         "system": "NPM",
         "name": "jupyterlab-benchmarks-root-causes",
         "path": "decks/root-causes/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/experiment-codemirror-contain",
         "path": "experiments/codemirror-contain/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/experiment-codemirror-next",
         "path": "experiments/codemirror-next/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/experiment-codemirror-operation-contain",
         "path": "experiments/codemirror-operation-contain/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/experiment-codemirror-operation",
         "path": "experiments/codemirror-operation/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/experiment-codemirror",
         "path": "experiments/codemirror/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/experiment-monaco",
         "path": "experiments/monaco/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/experiment-prosemirror",
         "path": "experiments/prosemirror/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/experiment-remirror",
         "path": "experiments/remirror/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_benchmarks_table_render",
         "path": "extensions/fixed-data-table/setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-benchmarks",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -14139,37 +14440,43 @@
         "system": "NPM",
         "name": "@jupyter/eslint-plugin",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/core-package",
         "path": "tests/fixtures/core-pkg/package.json",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/disabled-extension",
         "path": "tests/fixtures/disabled-extension-pkg/package.json",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/core-nested",
         "path": "tests/fixtures/extension-pkg/core-nested/package.json",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/example-extension",
         "path": "tests/fixtures/extension-pkg/package.json",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/example-mime",
         "path": "tests/fixtures/mime-pkg/package.json",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -14298,349 +14605,407 @@
         "system": "NPM",
         "name": "@jupyterlab-examples/cell-toolbar",
         "path": "cell-toolbar/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_cell_toolbar",
         "path": "cell-toolbar/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/clap-button",
         "path": "clap-button-message/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_shout_button",
         "path": "clap-button-message/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/codemirror-extension",
         "path": "codemirror-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_codemirror_extension",
         "path": "codemirror-extension/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/command-palette",
         "path": "command-palette/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_command_palette",
         "path": "command-palette/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/commands",
         "path": "commands/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_commands",
         "path": "commands/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/completer",
         "path": "completer/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_completer",
         "path": "completer/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/contentheader",
         "path": "contentheader/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_contentheader",
         "path": "contentheader/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/context-menu",
         "path": "context-menu/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_context_menu",
         "path": "context-menu/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/custom-log-console",
         "path": "custom-log-console/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_custom_log_console",
         "path": "custom-log-console/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/datagrid",
         "path": "datagrid/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_datagrid",
         "path": "datagrid/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/documents",
         "path": "documents/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_documents",
         "path": "documents/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/hello-world",
         "path": "hello-world/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_hello_world",
         "path": "hello-world/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/kernel-messaging",
         "path": "kernel-messaging/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_kernel_messaging",
         "path": "kernel-messaging/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/kernel-output",
         "path": "kernel-output/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_kernel_output",
         "path": "kernel-output/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/launcher",
         "path": "launcher/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_launcher",
         "path": "launcher/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/log-messages",
         "path": "log-messages/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_log_messages",
         "path": "log-messages/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/main-menu",
         "path": "main-menu/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_main_menu",
         "path": "main-menu/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/metadata-form",
         "path": "metadata-form/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_metadata_form",
         "path": "metadata-form/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/mimerenderer",
         "path": "mimerenderer/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_mimerenderer",
         "path": "mimerenderer/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/notifications",
         "path": "notifications/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_notifications",
         "path": "notifications/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/react-widget",
         "path": "react-widget/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_react_widget",
         "path": "react-widget/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/server-extension",
         "path": "server-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_server",
         "path": "server-extension/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/settings",
         "path": "settings/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_settings",
         "path": "settings/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/shout-button",
         "path": "shout-button-message/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_shout_button",
         "path": "shout-button-message/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/signals",
         "path": "signals/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_signals",
         "path": "signals/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/state",
         "path": "state/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_state",
         "path": "state/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/toolbar-button",
         "path": "toolbar-button/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_toolbar_button",
         "path": "toolbar-button/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/toparea",
         "path": "toparea-text-widget/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_toparea",
         "path": "toparea-text-widget/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab-examples/widgets",
         "path": "widgets/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_examples_widgets",
         "path": "widgets/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       }
     ],
     "workflows": {
@@ -14752,43 +15117,50 @@
         "system": "PYPI",
         "name": "hatch-jupyter-builder",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       },
       {
         "system": "NPM",
         "name": "myproject",
         "path": "tests/data/create_cmdclass/myproject/package.json",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "myproject",
         "path": "tests/data/create_cmdclass/myproject/setup.py",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "myproject",
         "path": "tests/data/create_cmdclass/pyproject.toml",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": ">=3.6"
       },
       {
         "system": "NPM",
         "name": "myextension",
         "path": "tests/data/npm_builder/myextension/package.json",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "myextension",
         "path": "tests/data/npm_builder/myextension/setup.py",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "myextension",
         "path": "tests/data/npm_builder/pyproject.toml",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": ">=3.7"
       }
     ],
     "workflows": {
@@ -14845,7 +15217,8 @@
         "system": "PYPI",
         "name": "hatch-nodejs-version",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">= 3.9"
       }
     ],
     "workflows": {
@@ -14899,19 +15272,22 @@
         "system": "PYPI",
         "name": "jupyter_ai_root",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyter-ai-core",
         "path": "python/jupyter-ai-core/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyter_ai",
         "path": "python/jupyter-ai/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -14974,43 +15350,50 @@
         "system": "PYPI",
         "name": "jupyter-ai-lite-demo",
         "path": "demo/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       },
       {
         "system": "NPM",
         "name": "@jupyter-ai/agent-lite",
         "path": "packages/agent-lite/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter-ai/jupyternaut-lite",
         "path": "packages/jupyternaut-lite/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyter-ai-lite-monorepo",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyter-ai-agent-lite",
         "path": "python/jupyter-ai-agent-lite/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       },
       {
         "system": "PYPI",
         "name": "jupyter-ai-lite",
         "path": "python/jupyter-ai-lite/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       },
       {
         "system": "PYPI",
         "name": "jupyternaut-lite",
         "path": "python/jupyternaut-lite/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -15070,13 +15453,15 @@
         "system": "NPM",
         "name": "@jupyter/builder",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyter_builder",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -15139,31 +15524,36 @@
         "system": "NPM",
         "name": "@jupyter/chat",
         "path": "packages/jupyter-chat/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "jupyterlab-chat-extension",
         "path": "packages/jupyterlab-chat-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "jupyterlab-chat",
         "path": "packages/jupyterlab-chat/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyter_chat_root",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_chat",
         "path": "python/jupyterlab-chat/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -15229,61 +15619,71 @@
         "system": "NPM",
         "name": "@jupyter/collaboration-extension",
         "path": "packages/collaboration-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter/collaboration",
         "path": "packages/collaboration/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter/collaborative-drive",
         "path": "packages/collaborative-drive/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter/docprovider-extension",
         "path": "packages/docprovider-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyter/docprovider",
         "path": "packages/docprovider/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyter-collaboration-ui",
         "path": "projects/jupyter-collaboration-ui/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyter-collaboration",
         "path": "projects/jupyter-collaboration/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyter-docprovider",
         "path": "projects/jupyter-docprovider/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyter-server-ydoc",
         "path": "projects/jupyter-server-ydoc/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyter-collaboration-monorepo",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -15358,61 +15758,71 @@
         "system": "NPM",
         "name": "@jupyterlab/fasta-extension",
         "path": "packages/fasta-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_fasta",
         "path": "packages/fasta-extension/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/geojson-extension",
         "path": "packages/geojson-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_geojson",
         "path": "packages/geojson-extension/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/katex-extension",
         "path": "packages/katex-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_katex",
         "path": "packages/katex-extension/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/mathjax2-extension",
         "path": "packages/mathjax2-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_mathjax2",
         "path": "packages/mathjax2-extension/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/vega3-extension",
         "path": "packages/vega3-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_vega3",
         "path": "packages/vega3-extension/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -15487,7 +15897,8 @@
         "system": "NPM",
         "name": "certificate-extension",
         "path": "certificate-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -15521,691 +15932,806 @@
         "system": "NPM",
         "name": "@jupyterlab/buildutils",
         "path": "buildutils/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/template",
         "path": "buildutils/template/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/galata",
         "path": "galata/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "mock-package",
         "path": "jupyterlab/tests/mock_packages/extension/pyproject.toml",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jlab-mock-consumer",
         "path": "jupyterlab/tests/mock_packages/interop/consumer/pyproject.toml",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jlab-mock-provider",
         "path": "jupyterlab/tests/mock_packages/interop/provider/pyproject.toml",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "mock-service-manager-package",
         "path": "jupyterlab/tests/mock_packages/service-manager-extension/pyproject.toml",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "test-hyphens-underscore",
         "path": "jupyterlab/tests/mock_packages/test-hyphens-underscore/pyproject.toml",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "test-hyphens",
         "path": "jupyterlab/tests/mock_packages/test-hyphens/pyproject.toml",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "test-no-hyphens",
         "path": "jupyterlab/tests/mock_packages/test_no_hyphens/pyproject.toml",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/application-extension",
         "path": "packages/application-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/application",
         "path": "packages/application/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/apputils-extension",
         "path": "packages/apputils-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/apputils",
         "path": "packages/apputils/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/attachments",
         "path": "packages/attachments/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/audio-extension",
         "path": "packages/audio-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/cell-toolbar-extension",
         "path": "packages/cell-toolbar-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/cell-toolbar",
         "path": "packages/cell-toolbar/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/cells",
         "path": "packages/cells/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/celltags-extension",
         "path": "packages/celltags-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/codeeditor",
         "path": "packages/codeeditor/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/codemirror-extension",
         "path": "packages/codemirror-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/codemirror",
         "path": "packages/codemirror/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/completer-extension",
         "path": "packages/completer-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/completer",
         "path": "packages/completer/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/console-extension",
         "path": "packages/console-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/console",
         "path": "packages/console/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/core-meta",
         "path": "packages/core-meta/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/coreutils",
         "path": "packages/coreutils/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/csvviewer-extension",
         "path": "packages/csvviewer-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/csvviewer",
         "path": "packages/csvviewer/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/debugger-extension",
         "path": "packages/debugger-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/debugger",
         "path": "packages/debugger/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/docmanager-extension",
         "path": "packages/docmanager-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/docmanager",
         "path": "packages/docmanager/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/docregistry",
         "path": "packages/docregistry/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/documentsearch-extension",
         "path": "packages/documentsearch-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/documentsearch",
         "path": "packages/documentsearch/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/extensionmanager-extension",
         "path": "packages/extensionmanager-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/extensionmanager",
         "path": "packages/extensionmanager/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/filebrowser-extension",
         "path": "packages/filebrowser-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/filebrowser",
         "path": "packages/filebrowser/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/fileeditor-extension",
         "path": "packages/fileeditor-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/fileeditor",
         "path": "packages/fileeditor/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/help-extension",
         "path": "packages/help-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/htmlviewer-extension",
         "path": "packages/htmlviewer-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/htmlviewer",
         "path": "packages/htmlviewer/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/hub-extension",
         "path": "packages/hub-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/imageviewer-extension",
         "path": "packages/imageviewer-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/imageviewer",
         "path": "packages/imageviewer/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/inspector-extension",
         "path": "packages/inspector-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/inspector",
         "path": "packages/inspector/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/javascript-extension",
         "path": "packages/javascript-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/json-extension",
         "path": "packages/json-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/launcher-extension",
         "path": "packages/launcher-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/launcher",
         "path": "packages/launcher/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/logconsole-extension",
         "path": "packages/logconsole-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/logconsole",
         "path": "packages/logconsole/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/lsp-extension",
         "path": "packages/lsp-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/lsp",
         "path": "packages/lsp/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/mainmenu-extension",
         "path": "packages/mainmenu-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/mainmenu",
         "path": "packages/mainmenu/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/markdownviewer-extension",
         "path": "packages/markdownviewer-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/markdownviewer",
         "path": "packages/markdownviewer/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/markedparser-extension",
         "path": "packages/markedparser-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/mathjax-extension",
         "path": "packages/mathjax-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/mermaid-extension",
         "path": "packages/mermaid-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/mermaid",
         "path": "packages/mermaid/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/metadataform-extension",
         "path": "packages/metadataform-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/metadataform",
         "path": "packages/metadataform/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/metapackage",
         "path": "packages/metapackage/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/nbconvert-css",
         "path": "packages/nbconvert-css/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/nbformat",
         "path": "packages/nbformat/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/notebook-extension",
         "path": "packages/notebook-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/notebook",
         "path": "packages/notebook/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/observables",
         "path": "packages/observables/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/outputarea",
         "path": "packages/outputarea/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/pdf-extension",
         "path": "packages/pdf-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/pluginmanager-extension",
         "path": "packages/pluginmanager-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/pluginmanager",
         "path": "packages/pluginmanager/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/property-inspector",
         "path": "packages/property-inspector/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/rendermime-extension",
         "path": "packages/rendermime-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/rendermime-interfaces",
         "path": "packages/rendermime-interfaces/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/rendermime",
         "path": "packages/rendermime/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/running-extension",
         "path": "packages/running-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/running",
         "path": "packages/running/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/services-extension",
         "path": "packages/services-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/services",
         "path": "packages/services/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/settingeditor-extension",
         "path": "packages/settingeditor-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/settingeditor",
         "path": "packages/settingeditor/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/settingregistry",
         "path": "packages/settingregistry/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/shortcuts-extension",
         "path": "packages/shortcuts-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/statedb",
         "path": "packages/statedb/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/statusbar-extension",
         "path": "packages/statusbar-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/statusbar",
         "path": "packages/statusbar/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/terminal-extension",
         "path": "packages/terminal-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/terminal",
         "path": "packages/terminal/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/testing",
         "path": "packages/testing/package.json",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/theme-dark-extension",
         "path": "packages/theme-dark-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/theme-dark-high-contrast-extension",
         "path": "packages/theme-dark-high-contrast-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/theme-light-extension",
         "path": "packages/theme-light-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/toc-extension",
         "path": "packages/toc-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/toc",
         "path": "packages/toc/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/tooltip-extension",
         "path": "packages/tooltip-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/tooltip",
         "path": "packages/tooltip/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/translation-extension",
         "path": "packages/translation-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/translation",
         "path": "packages/translation/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/ui-components-extension",
         "path": "packages/ui-components-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/ui-components",
         "path": "packages/ui-components/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/vega5-extension",
         "path": "packages/vega5-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/video-extension",
         "path": "packages/video-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/workspaces-extension",
         "path": "packages/workspaces-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/workspaces",
         "path": "packages/workspaces/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/testutils",
         "path": "testutils/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -16289,13 +16815,15 @@
         "system": "PYPI",
         "name": "jupyterlab-commenting-service-server",
         "path": "backend/setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/commenting-extension",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -16376,7 +16904,8 @@
         "system": "NPM",
         "name": "jupyterlab-desktop",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -16449,37 +16978,43 @@
         "system": "NPM",
         "name": "@jupyterlab/git",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/git-core",
         "path": "packages/core/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-git-core",
         "path": "packages/core/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       },
       {
         "system": "NPM",
         "name": "@jupyterlab/git",
         "path": "packages/jupyterlab/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_git",
         "path": "packages/jupyterlab/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-git-workspace",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -16542,13 +17077,15 @@
         "system": "NPM",
         "name": "@jupyterlab/github",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_github",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -16609,13 +17146,15 @@
         "system": "NPM",
         "name": "@jupyterlab/hdf5",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_hdf",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -16662,13 +17201,15 @@
         "system": "NPM",
         "name": "@jupyterlab/latex",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_latex",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -16755,7 +17296,8 @@
         "system": "PYPI",
         "name": "jupyterlab-translate",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.7"
       }
     ],
     "workflows": {
@@ -16803,13 +17345,15 @@
         "system": "NPM",
         "name": "jupyterlab_apod",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_apod",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -16871,13 +17415,15 @@
         "system": "NPM",
         "name": "jupyterlab_pygments",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_pygments",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -16937,19 +17483,22 @@
         "system": "PYPI",
         "name": "jupyterlab_server",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       },
       {
         "system": "PYPI",
         "name": "jupyterlab_language_pack_es_CO",
         "path": "tests/translations/jupyterlab-language-pack-es_CO/setup.py",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-some-package",
         "path": "tests/translations/jupyterlab-some-package/setup.py",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -17032,187 +17581,218 @@
         "system": "PYPI",
         "name": "jupyterlab-pseudo-language-pack",
         "path": "language-packs/jupyterlab-language-pack-ach-UG/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-ar-SA",
         "path": "language-packs/jupyterlab-language-pack-ar-SA/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-ca-ES",
         "path": "language-packs/jupyterlab-language-pack-ca-ES/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-cs-CZ",
         "path": "language-packs/jupyterlab-language-pack-cs-CZ/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-da-DK",
         "path": "language-packs/jupyterlab-language-pack-da-DK/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-de-DE",
         "path": "language-packs/jupyterlab-language-pack-de-DE/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-el-GR",
         "path": "language-packs/jupyterlab-language-pack-el-GR/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-es-ES",
         "path": "language-packs/jupyterlab-language-pack-es-ES/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-et-EE",
         "path": "language-packs/jupyterlab-language-pack-et-EE/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-fi-FI",
         "path": "language-packs/jupyterlab-language-pack-fi-FI/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-fr-FR",
         "path": "language-packs/jupyterlab-language-pack-fr-FR/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-he-IL",
         "path": "language-packs/jupyterlab-language-pack-he-IL/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-hu-HU",
         "path": "language-packs/jupyterlab-language-pack-hu-HU/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-hy-AM",
         "path": "language-packs/jupyterlab-language-pack-hy-AM/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-id-ID",
         "path": "language-packs/jupyterlab-language-pack-id-ID/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-it-IT",
         "path": "language-packs/jupyterlab-language-pack-it-IT/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-ja-JP",
         "path": "language-packs/jupyterlab-language-pack-ja-JP/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-ko-KR",
         "path": "language-packs/jupyterlab-language-pack-ko-KR/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-lt-LT",
         "path": "language-packs/jupyterlab-language-pack-lt-LT/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-nl-NL",
         "path": "language-packs/jupyterlab-language-pack-nl-NL/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-no-NO",
         "path": "language-packs/jupyterlab-language-pack-no-NO/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-pl-PL",
         "path": "language-packs/jupyterlab-language-pack-pl-PL/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-pt-BR",
         "path": "language-packs/jupyterlab-language-pack-pt-BR/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-ro-RO",
         "path": "language-packs/jupyterlab-language-pack-ro-RO/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-ru-RU",
         "path": "language-packs/jupyterlab-language-pack-ru-RU/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-si-LK",
         "path": "language-packs/jupyterlab-language-pack-si-LK/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-tr-TR",
         "path": "language-packs/jupyterlab-language-pack-tr-TR/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-uk-UA",
         "path": "language-packs/jupyterlab-language-pack-uk-UA/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-vi-VN",
         "path": "language-packs/jupyterlab-language-pack-vi-VN/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-zh-CN",
         "path": "language-packs/jupyterlab-language-pack-zh-CN/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-language-pack-zh-TW",
         "path": "language-packs/jupyterlab-language-pack-zh-TW/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -17266,109 +17846,127 @@
         "system": "NPM",
         "name": "@lumino/buildutils",
         "path": "buildutils/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@lumino/algorithm",
         "path": "packages/algorithm/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@lumino/application",
         "path": "packages/application/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@lumino/collections",
         "path": "packages/collections/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@lumino/commands",
         "path": "packages/commands/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@lumino/coreutils",
         "path": "packages/coreutils/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@lumino/datagrid",
         "path": "packages/datagrid/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@lumino/default-theme",
         "path": "packages/default-theme/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@lumino/disposable",
         "path": "packages/disposable/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@lumino/domutils",
         "path": "packages/domutils/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@lumino/dragdrop",
         "path": "packages/dragdrop/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@lumino/keyboard",
         "path": "packages/keyboard/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@lumino/messaging",
         "path": "packages/messaging/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@lumino/polling",
         "path": "packages/polling/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@lumino/properties",
         "path": "packages/properties/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@lumino/signaling",
         "path": "packages/signaling/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@lumino/virtualdom",
         "path": "packages/virtualdom/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@lumino/widgets",
         "path": "packages/widgets/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -17430,7 +18028,8 @@
         "system": "PYPI",
         "name": "foobar",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -17504,13 +18103,15 @@
         "system": "NPM",
         "name": "@jupyterlab/plugin-playground",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-plugin-playground",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -17576,7 +18177,8 @@
         "system": "NPM",
         "name": "@jupyterlab/pullrequests",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -17619,7 +18221,8 @@
         "system": "PYPI",
         "name": "pytest_check_links",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -17674,13 +18277,15 @@
         "system": "NPM",
         "name": "richoutput-js",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "richoutput-js",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -17727,7 +18332,8 @@
         "system": "NPM",
         "name": "scipy_cert",
         "path": "scipy_cert/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -17762,7 +18368,8 @@
         "system": "NPM",
         "name": "certificate-extension",
         "path": "certificate-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -17818,13 +18425,15 @@
         "system": "NPM",
         "name": "@jupyterlab/ui-profiler",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-ui-profiler",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       }
     ],
     "workflows": {
@@ -17953,22 +18562,23 @@
     }
   },
   "jupyterlite/cockle": {
-    "head": "1f8f71d03da8e8245e20bbc9b00da1e4c00eae28",
-    "n_files": 289,
+    "head": "753caeac44c4d2a987bf40bb9b4422f37b2b1499",
+    "n_files": 285,
     "file_types": {
       "config": 24,
       "other": 7,
       "docs": 7,
       "media": 3,
       "web": 4,
-      "code": 244
+      "code": 240
     },
     "packages": [
       {
         "system": "NPM",
         "name": "@jupyterlite/cockle",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -18062,13 +18672,15 @@
         "system": "NPM",
         "name": "@jupyterlite/echo-kernel",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlite_echo_kernel",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.9"
       }
     ],
     "workflows": {
@@ -18127,19 +18739,22 @@
         "system": "NPM",
         "name": "@jupyterlite/javascript-kernel-extension",
         "path": "packages/javascript-kernel-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/javascript-kernel",
         "path": "packages/javascript-kernel/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlite_javascript_kernel",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -18197,13 +18812,15 @@
         "system": "NPM",
         "name": "@jupyterlite/webrtc-docprovider",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlab-webrtc-docprovider",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -18244,14 +18861,14 @@
     "security_policy": null
   },
   "jupyterlite/jupyterlite": {
-    "head": "9e837d343c4634f389486807a54fbbd6262277ba",
-    "n_files": 506,
+    "head": "8cd071f0762ed0638fc114b0fcd49fd4cd8df6bc",
+    "n_files": 511,
     "file_types": {
       "config": 94,
       "docs": 71,
       "other": 14,
       "code": 168,
-      "media": 77,
+      "media": 82,
       "notebook": 43,
       "web": 37,
       "data": 2
@@ -18261,115 +18878,134 @@
         "system": "NPM",
         "name": "@jupyterlite/application-extension",
         "path": "packages/application-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/application",
         "path": "packages/application/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/apputils-extension",
         "path": "packages/apputils-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/apputils",
         "path": "packages/apputils/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/contents",
         "path": "packages/contents/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/kernel",
         "path": "packages/kernel/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/localforage",
         "path": "packages/localforage/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/notebook-application-extension",
         "path": "packages/notebook-application-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/repl-extension",
         "path": "packages/repl-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/server",
         "path": "packages/server/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/services-extension",
         "path": "packages/services-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/services",
         "path": "packages/services/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/session",
         "path": "packages/session/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/settings",
         "path": "packages/settings/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/types",
         "path": "packages/types/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/ui-components",
         "path": "packages/ui-components/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlite-core",
         "path": "py/jupyterlite-core/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyterlite",
         "path": "py/jupyterlite/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       },
       {
         "system": "PYPI",
         "name": "jupyterlite-root",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -18431,19 +19067,22 @@
         "system": "NPM",
         "name": "@jupyterlite/lsp-yaml",
         "path": "packages/lsp-yaml/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/lsp",
         "path": "packages/lsp/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlite-lsp",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.7"
       }
     ],
     "workflows": {
@@ -18489,7 +19128,8 @@
         "system": "PYPI",
         "name": "jupyterlite-sphinx",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -18544,13 +19184,15 @@
         "system": "NPM",
         "name": "@jupyterlite/litegitpuller",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "litegitpuller",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -18613,19 +19255,22 @@
         "system": "NPM",
         "name": "@jupyterlite/p5-kernel-extension",
         "path": "packages/p5-kernel-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/p5-kernel",
         "path": "packages/p5-kernel/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlite-p5-kernel",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -18689,49 +19334,57 @@
         "system": "NPM",
         "name": "@jupyterlite/pyodide-kernel-extension",
         "path": "packages/pyodide-kernel-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/pyodide-kernel",
         "path": "packages/pyodide-kernel/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "ipykernel",
         "path": "packages/pyodide-kernel/py/ipykernel/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.13"
       },
       {
         "system": "PYPI",
         "name": "piplite",
         "path": "packages/pyodide-kernel/py/piplite/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.13"
       },
       {
         "system": "PYPI",
         "name": "pyodide-kernel",
         "path": "packages/pyodide-kernel/py/pyodide-kernel/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.13"
       },
       {
         "system": "PYPI",
         "name": "widgetsnbextension",
         "path": "packages/pyodide-kernel/py/widgetsnbextension3/widgetsnbextension/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.13"
       },
       {
         "system": "PYPI",
         "name": "widgetsnbextension",
         "path": "packages/pyodide-kernel/py/widgetsnbextension4/widgetsnbextension/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.13"
       },
       {
         "system": "PYPI",
         "name": "jupyterlite-pyodide-kernel",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -18790,13 +19443,15 @@
         "system": "NPM",
         "name": "binderlite",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "repo2jupyterlite",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -18873,13 +19528,15 @@
         "system": "NPM",
         "name": "@jupyterlite/terminal",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlite_terminal",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -18973,31 +19630,36 @@
         "system": "NPM",
         "name": "@jupyterlite/xeus-core",
         "path": "packages/xeus-core/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/xeus-extension",
         "path": "packages/xeus-extension/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@jupyterlite/xeus",
         "path": "packages/xeus/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "jupyterlite_xeus",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       },
       {
         "system": "PYPI",
         "name": "test-package",
         "path": "tests/test_package/pyproject.toml",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -19150,7 +19812,8 @@
         "system": "PYPI",
         "name": "tljh-voila-gallery",
         "path": "tljh-voila-gallery/setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -19191,19 +19854,22 @@
         "system": "PYPI",
         "name": "voici-root",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "voici-core",
         "path": "python/voici-core/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       },
       {
         "system": "PYPI",
         "name": "voici",
         "path": "python/voici/pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       }
     ],
     "workflows": {
@@ -19339,43 +20005,50 @@
         "system": "NPM",
         "name": "@voila-dashboards/jupyterlab-preview",
         "path": "packages/jupyterlab-preview/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@voila-dashboards/voila",
         "path": "packages/voila/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@voila-dashboards/widgets-manager7",
         "path": "packages/widgets_manager7/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "NPM",
         "name": "@voila-dashboards/widgets-manager8",
         "path": "packages/widgets_manager8/package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "voila",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.10"
       },
       {
         "system": "PYPI",
         "name": "skip_template",
         "path": "tests/skip_template/setup.py",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "test_template",
         "path": "tests/test_template/setup.py",
-        "in_test_or_example_folder": true
+        "in_test_or_example_folder": true,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -19502,13 +20175,15 @@
         "system": "NPM",
         "name": "@voila-dashboards/jupyterlab-gridstack",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "voila-gridstack",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -19634,7 +20309,8 @@
         "system": "PYPI",
         "name": "voila-material",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
@@ -19714,13 +20390,15 @@
         "system": "NPM",
         "name": "voila_topbar",
         "path": "package.json",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       },
       {
         "system": "PYPI",
         "name": "voila_topbar",
         "path": "pyproject.toml",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": ">=3.8"
       }
     ],
     "workflows": {
@@ -19779,7 +20457,8 @@
         "system": "PYPI",
         "name": "voila-vuetify",
         "path": "setup.py",
-        "in_test_or_example_folder": false
+        "in_test_or_example_folder": false,
+        "requires_python": null
       }
     ],
     "workflows": {
