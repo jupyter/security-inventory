@@ -2,7 +2,7 @@ A workflow that is triggered by the `pull_request_target` event has access to th
 
 GitHub will start blocking workflow runs triggered by `pull_request_target` by default starting December 2, 2026 (though we may extend that deadline with an org-wide policy).
 
-To detect workflows using `pull_request_target`, we look for `pull_request_target` in the `on` key of each workflow in `.github/workflows`, and we also look for a `zizmor: ignore[dangerous-triggers]` comment which indicates the workflow has been manually reviewed and judged safe. We also ask GitHub which of these workflows are disabled: a disabled workflow does not run, so it counts like a reviewed one.
+To detect workflows using `pull_request_target`, we look for `pull_request_target` in the `on` key of each workflow in `.github/workflows`, and we also look for a `zizmor: ignore[dangerous-triggers]` comment which indicates the workflow has been manually reviewed and judged safe. We also ask GitHub which of these workflows are disabled: a disabled workflow does not run, so it counts like a reviewed one. And we read the repository's Actions policies, its own and its organization's, to see which workflows an active policy allows to run on `pull_request_target`.
 
 Example of a workflow counted as `missing`, unless it is disabled, and needs to be evaluated and fixed:
 
@@ -12,7 +12,7 @@ on:
     ...
 ```
 
-Example of a workflow counted as `partial` since it has a zizmor comment indicating the workflow has been reviewed and judged safe. We will still need to set up a policy to allow the `pull_request_target` event for it. A disabled workflow also counts as `partial`, but it should be deleted rather than allowed.
+Example of a workflow counted as `partial` since it has a zizmor comment indicating the workflow has been reviewed and judged safe. We will still need to set up a policy to allow the `pull_request_target` event for it: once an active policy allows every reviewed workflow, the repository is `done`. A disabled workflow also counts as `partial`, but it should be deleted rather than allowed.
 
 ```yaml
 on:

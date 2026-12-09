@@ -44,6 +44,20 @@ def test_summarize_workflows_finds_triggers_secrets_and_publishing():
     }
 
 
+def test_allows_needs_an_active_pull_request_target_rule_and_a_matching_workflow_path():
+    def policy(events, **workflow_path):
+        rule = {"type": "restrict_action_events", "parameters": {"allowed_events": events}}
+        return {"rules": [rule], "conditions": {"workflow_path": workflow_path} if workflow_path else None}
+
+    label = ".github/workflows/labeler.yml"
+    assert scan.allows(policy(["pull_request_target"]), label)  # no condition: every workflow
+    assert scan.allows(policy(["pull_request_target"], include=["~ALL"], exclude=[]), label)
+    assert not scan.allows(policy(["pull_request"]), label)
+    assert scan.allows(policy(["pull_request_target"], include=[".github/workflows/label*.yml"], exclude=[]), label)
+    assert not scan.allows(policy(["pull_request_target"], include=[".github/workflows/assign.yml"], exclude=[]), label)
+    assert not scan.allows(policy(["pull_request_target"], include=[], exclude=["**/labeler.yml"]), label)
+
+
 def test_mentions_lists_the_files_with_a_word_and_ignores_comments_and_look_alikes():
     files = {
         "lint.yml": "steps:\n  - run: uvx zizmor .\n  - run: pre-commit run -a",

@@ -281,6 +281,43 @@ def disabled_workflows(full_name: str) -> list[str]:
     return sorted(subprocess.run(command, capture_output=True, text=True, check=True).stdout.splitlines())
 
 
+def allowed_workflows(full_name: str, paths: list[str]) -> list[str] | None:
+    """The workflows among `paths` that an active event policy, of the repo or its org, lets run on
+    pull_request_target. None if GitHub won't show the policies: that can take more rights than reading the repo."""
+
+    def get(endpoint):
+        command = ["gh", "api", endpoint.removeprefix("https://api.github.com/")]
+        return json.loads(subprocess.run(command, capture_output=True, text=True, check=True).stdout)
+
+    try:
+        policies = get(f"repos/{full_name}/actions/policies?per_page=100")["policies"]
+        # The list may leave out the rules and conditions, which only the policy's own page has.
+        policies = [
+            p if "rules" in p else get(p["_links"]["self"]["href"]) for p in policies if p["enforcement"] == "active"
+        ]
+    except subprocess.CalledProcessError as error:
+        print(f"{full_name}: could not read the Actions policies: {error.stderr.strip()}")
+        return None
+    return sorted(path for path in paths if any(allows(policy, path) for policy in policies))
+
+
+def allows(policy: dict, path: str) -> bool:
+    events = {
+        event
+        for rule in policy.get("rules") or []
+        if rule["type"] == "restrict_action_events"
+        for event in rule["parameters"]["allowed_events"]
+    }
+    if "pull_request_target" not in events:
+        return False
+    condition = (policy.get("conditions") or {}).get("workflow_path") or {}
+    include = [pattern for pattern in condition.get("include", []) if pattern != "~ALL"]  # none means all
+    workflow = PurePosixPath(path)
+    return (not include or any(workflow.full_match(pattern) for pattern in include)) and not any(
+        workflow.full_match(pattern) for pattern in condition.get("exclude", [])
+    )
+
+
 def scan(full_name: str, clone_dir: Path) -> dict:
     folder = clone_dir / full_name
     clone(full_name, folder)
@@ -318,6 +355,9 @@ def scan(full_name: str, clone_dir: Path) -> dict:
     # Asked only where it matters, to spend one API call on a few dozen repos instead of all of them.
     if summary["pull_request_target"]:
         summary["disabled"] = [path for path in disabled_workflows(full_name) if path in summary["pull_request_target"]]
+        allowed = allowed_workflows(full_name, list(summary["pull_request_target"]))
+        if allowed is not None:
+            summary["allowed"] = allowed
     return {
         "head": git(folder, "rev-parse", "HEAD").strip(),
         "last_commit": git(folder, "log", "-1", "--format=%cs").strip(),
