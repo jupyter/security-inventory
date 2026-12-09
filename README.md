@@ -80,6 +80,9 @@ repository page shows how it does. The topics for now:
 
 You need Python >= 3.14, the GitHub CLI (logged in), and a DeepSeek API key for step 5 (or an OpenAI key,
 with `--model <an OpenAI model>`).
+Step 2 reads each repo's Actions policies, which takes admin rights on the repo. It uses your login, or a GitHub App
+installed in the orgs with "Administration: Read-only" if `POLICY_APP_ID` and `POLICY_APP_KEY` (its private key) are
+set. Without either, the pull_request_target topic can't see the policies.
 
 ```bash
 pip install . --group dev --group docs

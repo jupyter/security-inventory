@@ -92,3 +92,24 @@ charts:
 def test_chartpress_images_ignores_a_file_that_is_not_shaped_like_a_chartpress_file():
     for text in ("", "- hub", "charts:", "charts: [hub]", "charts: [{images: [hub]}]"):  # "" is what a symlink reads as
         assert scan.chartpress_images(text) == []
+
+
+def test_as_app_signs_its_requests_with_the_app_key(monkeypatch):
+    import jwt
+    from cryptography.hazmat.primitives import serialization
+    from cryptography.hazmat.primitives.asymmetric import rsa
+
+    key = rsa.generate_private_key(public_exponent=65537, key_size=2048)
+    pem = key.private_bytes(serialization.Encoding.PEM, serialization.PrivateFormat.PKCS8, serialization.NoEncryption())
+    monkeypatch.setenv("POLICY_APP_ID", "123")
+    monkeypatch.setenv("POLICY_APP_KEY", pem.decode())
+    sent = {}
+
+    def request(method, url, headers):
+        sent.update(headers)
+        return type("Response", (), {"status": 200, "data": b"[]"})
+
+    monkeypatch.setattr(scan.HTTP, "request", request)
+    assert scan.as_app("GET", "app/installations") == []
+    token = sent["Authorization"].removeprefix("Bearer ")
+    assert jwt.decode(token, key.public_key(), algorithms=["RS256"])["iss"] == "123"

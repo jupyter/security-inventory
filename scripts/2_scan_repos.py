@@ -6,6 +6,8 @@ which words its CI and pre-commit config mention, the emails of its SECURITY.md,
 Only those few files are downloaded; for everything else the clone holds just the file names.
 
 Usage: python scripts/2_scan_repos.py --clone-dir /tmp/clones    Needs: the GitHub CLI (`gh auth login`).
+Reading the Actions policies takes admin rights on each repo. With POLICY_APP_ID and POLICY_APP_KEY, the ID and private
+key of a GitHub App installed in the orgs with "Administration: Read-only", step 2 reads them as that App.
 Output: output/scan.json
 """
 
@@ -14,13 +16,17 @@ import json
 import os
 import re
 import subprocess
+import time
 import tomllib
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
+from functools import cache
 from pathlib import Path, PurePosixPath
 
+import jwt
+import urllib3
 import yaml
-from common import OUTPUT, Progress, load_json, save_json
+from common import HTTP, OUTPUT, Progress, load_json, save_json
 
 FILE_TYPES = {
     "code": ".py .pyx .ts .tsx .js .jsx .mjs .cjs .c .cc .cpp .h .hpp .go .rs .java .scala .kt .jl .r .lua .hs "
@@ -281,22 +287,48 @@ def disabled_workflows(full_name: str) -> list[str]:
     return sorted(subprocess.run(command, capture_output=True, text=True, check=True).stdout.splitlines())
 
 
+def as_app(method: str, path: str) -> dict | list:
+    now = int(time.time())
+    claims = {"iat": now - 60, "exp": now + 540, "iss": os.environ["POLICY_APP_ID"]}  # GitHub allows 10 minutes
+    token = jwt.encode(claims, os.environ["POLICY_APP_KEY"], algorithm="RS256")
+    headers = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}
+    response = HTTP.request(method, f"https://api.github.com/{path}", headers=headers)
+    if response.status >= 400:
+        raise urllib3.exceptions.HTTPError(f"HTTP {response.status} from {path}")
+    return json.loads(response.data)
+
+
+@cache
+def installations() -> dict[str, int]:
+    return {item["account"]["login"].lower(): item["id"] for item in as_app("GET", "app/installations?per_page=100")}
+
+
+def policy_token(org: str) -> str | None:
+    """A token of the policy App in the org, or None to use gh's own login."""
+    if not os.environ.get("POLICY_APP_ID") or org.lower() not in installations():
+        return None
+    # A new one each time: a token lasts an hour, and a scan can take longer.
+    return as_app("POST", f"app/installations/{installations()[org.lower()]}/access_tokens")["token"]
+
+
 def allowed_workflows(full_name: str, paths: list[str]) -> list[str] | None:
     """The workflows among `paths` that an active event policy, of the repo or its org, lets run on
-    pull_request_target. None if GitHub won't show the policies: that can take more rights than reading the repo."""
+    pull_request_target. None if GitHub won't show the policies."""
 
     def get(endpoint):
         command = ["gh", "api", endpoint.removeprefix("https://api.github.com/")]
-        return json.loads(subprocess.run(command, capture_output=True, text=True, check=True).stdout)
+        return json.loads(subprocess.run(command, capture_output=True, text=True, check=True, env=env).stdout)
 
     try:
+        token = policy_token(full_name.split("/")[0])
+        env = {**os.environ, "GH_TOKEN": token} if token else None
         policies = get(f"repos/{full_name}/actions/policies?per_page=100")["policies"]
-        # The list may leave out the rules and conditions, which only the policy's own page has.
+        # The list leaves out the rules and conditions, which only the policy's own page has.
         policies = [
             p if "rules" in p else get(p["_links"]["self"]["href"]) for p in policies if p["enforcement"] == "active"
         ]
-    except subprocess.CalledProcessError as error:
-        print(f"{full_name}: could not read the Actions policies: {error.stderr.strip()}")
+    except (subprocess.CalledProcessError, urllib3.exceptions.HTTPError) as error:
+        print(f"{full_name}: could not read the Actions policies: {getattr(error, 'stderr', None) or error}".strip())
         return None
     return sorted(path for path in paths if any(allows(policy, path) for policy in policies))
 
