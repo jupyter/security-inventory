@@ -1693,13 +1693,6 @@
     "security_boundary": null,
     "model": "deepseek-v4-pro"
   },
-  "jupytercon/2020-widgets-tutorial": {
-    "rationale": "Contains many tutorial notebooks (e.g., notebooks/01.Basics/*.ipynb) and a README describing installation for a JupyterCon 2020 tutorial.",
-    "kind": "example",
-    "deploys_live_service": null,
-    "security_boundary": null,
-    "model": "deepseek-v4-pro"
-  },
   "jupytercon/2020-willingc": {
     "rationale": "This repository contains tutorial materials for a JupyterCon 2020 section on open-source governance, including notebooks, slides, and images, with a CI workflow that publishes the content as a website.",
     "kind": "documentation",

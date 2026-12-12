@@ -6261,8 +6261,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-brainfuck": {
-    "head": "0302ecf698b8bace54030eb8eae452110e7418ea",
-    "last_commit": "2026-03-20",
+    "head": "0909ef7ef8884e73550b846b63410148365f5a4a",
+    "last_commit": "2026-12-11",
     "n_files": 50,
     "file_types": {
       "other": 4,
@@ -6423,8 +6423,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-lite": {
-    "head": "f76efebf4fc969b3251f0ef51f07664be1332856",
-    "last_commit": "2026-12-10",
+    "head": "4d186a6a2e464ed8ff31a081668b5ac8791a01bd",
+    "last_commit": "2026-12-11",
     "n_files": 29,
     "file_types": {
       "config": 6,
@@ -6458,8 +6458,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-lua": {
-    "head": "757dc513e5d8a1e495b90ad90dfcff63cd9f0375",
-    "last_commit": "2026-12-01",
+    "head": "c3ec4aeb5766ecba259137ac900be162166fe72f",
+    "last_commit": "2026-12-11",
     "n_files": 74,
     "file_types": {
       "docs": 8,
@@ -6724,12 +6724,12 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-r": {
-    "head": "ed72d0723369746930b76f61d7a7352f1f10bcdd",
-    "last_commit": "2026-12-10",
-    "n_files": 164,
+    "head": "bf6abe342f8e59b5f58991ecf8b20c2075ab7895",
+    "last_commit": "2026-12-11",
+    "n_files": 165,
     "file_types": {
       "docs": 16,
-      "config": 13,
+      "config": 14,
       "other": 23,
       "media": 8,
       "code": 101,
@@ -6767,8 +6767,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-sql": {
-    "head": "545244a14554184eda41d281a1e7468820c80430",
-    "last_commit": "2026-11-17",
+    "head": "e0bdf0f2c1dbb1519ef84983826af7487633fa9e",
+    "last_commit": "2026-12-11",
     "n_files": 52,
     "file_types": {
       "config": 8,
@@ -6804,8 +6804,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-sqlite": {
-    "head": "5ddf6bd99f2a7ef1daa1425400eddd7ae510c667",
-    "last_commit": "2026-11-17",
+    "head": "7c22726fe9cc843fa912fe6ea5ac1b15aa6d1f7c",
+    "last_commit": "2026-12-11",
     "n_files": 46,
     "file_types": {
       "config": 10,
@@ -7058,8 +7058,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xwidgets": {
-    "head": "559e0af175259890bdd52f369950dba7100af72c",
-    "last_commit": "2026-11-11",
+    "head": "73b041500f963e939481926ca15ab9599890813f",
+    "last_commit": "2026-12-11",
     "n_files": 145,
     "file_types": {
       "other": 6,
@@ -7955,8 +7955,8 @@
     }
   },
   "jupyter/jupyter_client": {
-    "head": "e8043c08887a26ae1186b7547512e9c8ad8706e2",
-    "last_commit": "2026-11-06",
+    "head": "e713c9e7f0d24f72819a3d9f067112579a0af491",
+    "last_commit": "2026-12-11",
     "n_files": 101,
     "file_types": {
       "config": 11,
@@ -7992,13 +7992,13 @@
       "tested_python": "3.14"
     },
     "uses": [
-      "actions/checkout@v4",
-      "actions/create-github-app-token@v1",
-      "actions/setup-python@v5",
-      "conda-incubator/setup-miniconda@v3",
-      "jupyter-server/jupyter_releaser@v2",
-      "jupyterlab/maintainer-tools@v1",
-      "re-actors/alls-green@release/v1"
+      "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+      "actions/create-github-app-token@d72941d797fd3113feb6b93fd0dec494b13a2547",
+      "actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
+      "conda-incubator/setup-miniconda@fc2d68f6413eb2d87b895e92f8584b5b94a10167",
+      "jupyter-server/jupyter_releaser@0af753d500ad508b30928ae9db05290c15579dc0",
+      "jupyterlab/maintainer-tools@671111fac0b243881046be79ceaec7f7072f7089",
+      "re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35"
     ],
     "images": [],
     "build_requires": [
@@ -8536,8 +8536,8 @@
     "security_policy": null
   },
   "jupyter/nbconvert": {
-    "head": "560623b9f40eb1588b5138f650ef3dee32245292",
-    "last_commit": "2026-12-10",
+    "head": "d4e5a3909e981ab480d2cae88b91707fad20cc14",
+    "last_commit": "2026-12-11",
     "n_files": 284,
     "file_types": {
       "other": 10,
@@ -9457,8 +9457,8 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "05c8daa2a81bfdfeb6dc1801fba0a0ef944d9c02",
-    "last_commit": "2026-12-10",
+    "head": "3e33e797adb408a55d9133d46d7dcfb1afba6a59",
+    "last_commit": "2026-12-11",
     "n_files": 73,
     "file_types": {
       "config": 17,
@@ -10461,44 +10461,6 @@
     "readme": "# JupyterCon 2020 conference tracks\n\nSubmitted notebooks.\n",
     "security_policy": null
   },
-  "jupytercon/2020-widgets-tutorial": {
-    "head": "d29de1826a1788a611e3fd5bbaf01dc690fe2f3d",
-    "last_commit": "2026-10-26",
-    "n_files": 114,
-    "file_types": {
-      "config": 3,
-      "other": 7,
-      "docs": 11,
-      "media": 55,
-      "code": 12,
-      "notebook": 24,
-      "web": 1,
-      "data": 1
-    },
-    "packages": [],
-    "workflows": {
-      "count": 1,
-      "triggers": [
-        "push"
-      ],
-      "secrets": [],
-      "publishes": [
-        "website"
-      ],
-      "pull_request_target": {},
-      "tested_python": null
-    },
-    "uses": [
-      "actions/checkout@v2",
-      "actions/setup-python@v1",
-      "peaceiris/actions-gh-pages@v3.5.9"
-    ],
-    "images": [],
-    "build_requires": [],
-    "mentions": {},
-    "readme": "# The Jupyter Widget Ecosystem\n\n## Tutorial, JupyterCon 2020\n\n## Installation on your own computer\n\n*You do not have to install the software on your computer to do the tutorial. JupyterCon will provide an environment for going through the materials. Follow these instruction if you want to run it on your computer.*\n\nThe code in the tutorial has been written using Python 3; many of the dependencies may not be available for Python 2.7.\n\nWe **strongly recommend** using the Anaconda Python distribution. You can install either the full [anaconda distribution](https://www.continuum.io/downloads) (very extensive, but large) or [miniconda](https://conda.io/miniconda.html) (much smaller, only essential packages).\n\nAlmost all of the examples will work in either the regular Jupyter notebook or in JupyterLab. The instructions below assume you will be using JupyterLab.\n\nThere are also download instructions below for installation using pip, which should work with any Python distribution.\n\n## Download this repository\n\nYou can do this with either\n`git clone https://github.com/jupytercon/2020-widgets-tutorial` at the command\nline or by downloading this repostiory as a [Zip file](https://github.com/jupytercon/2020-widgets-tutorial/archive/master.zip).\n\n## conda installation instructions\n\nThe steps below will get you a working environment.\n\n```bash\nconda env create -f environment.yml\n\nconda activate widgets-jcon20\n\n# Create a kernel for this environment\nipython kernel install --name widgets-jcon20 --display-name widgets-jcon20 --sys-prefix\n```\n\n### Windows users\nThe installation instructions were tested on an up-to-date version of Windows 10 Professional. If you encounter any issues on Windows please open an issue or contact us through slack.\n\n## pip installation instructions\n\nIf you are not using the anaconda python distribution, please use the instructions below.\n\n```bash\npip install -r requirements.txt\n\n# Create a kernel for this environment\nipython kernel install --name widgets-jcon20 --display-name widgets-jcon20 --sys-prefix\n```\n\n## Install JupyterLab extensions\n\nIn order to install the JupyterLab extensions, you need `nodejs` to be installed. If you use `conda` it should have been already installed for you when you created your environment.\n\n\nIf you do not use `conda`, see [https://nodejs.org/en/download/](https://nodejs.org/en/download/) or [https://nodejs.org/en/download/package-manager/](https://nodejs.org/en/download/package-manager/) for download and installation ",
-    "security_policy": null
-  },
   "jupytercon/2020-willingc": {
     "head": "8eda34a294cc8f1e9572fd49cb7aa7c794e762c2",
     "last_commit": "2020-10-10",
@@ -11225,14 +11187,14 @@
     "security_policy": null
   },
   "jupyterhealth/jupyterhealth-exchange": {
-    "head": "00c29c2ad646c48a7b5f77309748b773ad2a3f32",
-    "last_commit": "2026-12-10",
-    "n_files": 960,
+    "head": "c7154076dbea3dd6a93cda20205096e063f31791",
+    "last_commit": "2026-12-11",
+    "n_files": 965,
     "file_types": {
-      "other": 13,
-      "config": 540,
+      "other": 14,
+      "config": 541,
       "docs": 13,
-      "code": 318,
+      "code": 321,
       "web": 62,
       "media": 14
     },
@@ -13217,8 +13179,8 @@
     "security_policy": null
   },
   "jupyterhub/jupyterhub-idle-culler": {
-    "head": "e4da944f28627bab2bdb2bcda919e8d0fc0ef513",
-    "last_commit": "2026-11-09",
+    "head": "df1549802211f62547efe1d11fad65534e809cfc",
+    "last_commit": "2026-12-11",
     "n_files": 18,
     "file_types": {
       "other": 2,
@@ -13732,8 +13694,8 @@
     "security_policy": null
   },
   "jupyterhub/mybinder.org-deploy": {
-    "head": "f65b1836da231dc793e632086a194e08cfb7352e",
-    "last_commit": "2026-12-07",
+    "head": "1b9dd201c926c999eacf0170acb5f1a1d4a194d2",
+    "last_commit": "2026-12-11",
     "n_files": 315,
     "file_types": {
       "other": 42,
@@ -14869,8 +14831,8 @@
     "security_policy": null
   },
   "jupyterhub/zero-to-jupyterhub-k8s": {
-    "head": "c6ae8babed3b446220d116f4a200e2eb9219e7b9",
-    "last_commit": "2026-12-09",
+    "head": "41a3a3d952f1c7f5d1d31ddd3c7ce180bc51d499",
+    "last_commit": "2026-12-11",
     "n_files": 213,
     "file_types": {
       "other": 24,
@@ -15978,15 +15940,15 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-ai": {
-    "head": "c2402c9ae95bad20b6f8477c998353c6d7e83e81",
-    "last_commit": "2026-12-10",
-    "n_files": 211,
+    "head": "e2b488983a731202f057d6652111394630190733",
+    "last_commit": "2026-12-11",
+    "n_files": 216,
     "file_types": {
       "other": 22,
-      "docs": 48,
+      "docs": 49,
       "config": 17,
       "code": 26,
-      "media": 94,
+      "media": 98,
       "web": 4
     },
     "packages": [
@@ -16235,8 +16197,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-chat": {
-    "head": "103d7d4c2a1dd5784d2cb3a1f324b7f261876318",
-    "last_commit": "2026-12-09",
+    "head": "fcbf5f9ec1bbeac7b5dc8451395356282133df9f",
+    "last_commit": "2026-12-11",
     "n_files": 275,
     "file_types": {
       "config": 37,
@@ -16472,8 +16434,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-renderers": {
-    "head": "b89c093bce24c8d7394177f08a111b3895ed6870",
-    "last_commit": "2025-02-20",
+    "head": "bf0824b644b7acf4d7c02a201ac420491ed02ca3",
+    "last_commit": "2026-12-11",
     "n_files": 191,
     "file_types": {
       "other": 30,
@@ -16577,8 +16539,8 @@
     "uses": [
       "actions/cache@v3",
       "actions/checkout@v3",
-      "actions/download-artifact@v3",
-      "actions/upload-artifact@v3",
+      "actions/download-artifact@v4",
+      "actions/upload-artifact@v4",
       "jupyterlab/maintainer-tools@v1"
     ],
     "images": [],
@@ -16653,8 +16615,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab": {
-    "head": "41543c91171f64b2181b6c5a1fab2cdeac4a0c7d",
-    "last_commit": "2026-12-10",
+    "head": "ba621d8f7928c5fcc43020c4f207208ff4fb7e3d",
+    "last_commit": "2026-12-11",
     "n_files": 3158,
     "file_types": {
       "config": 608,
@@ -19664,8 +19626,8 @@
     "security_policy": null
   },
   "jupyterlite/jupyterlite": {
-    "head": "d7aa9d1a26fafde5dbc250e8465b257418fee91d",
-    "last_commit": "2026-12-10",
+    "head": "956af7009cab6e40291a41d105742a1cfc4bc16e",
+    "last_commit": "2026-12-11",
     "n_files": 510,
     "file_types": {
       "config": 93,
@@ -19849,7 +19811,7 @@
         ".pre-commit-config.yaml"
       ]
     },
-    "readme": "# JupyterLite\n\n[![ci-badge]][ci] [![lite-badge]][lite] [![docs-badge]][docs] [![zulip-badge]][zulip]\n\n[ci-badge]: https://github.com/jupyterlite/jupyterlite/workflows/Build/badge.svg\n[lite-badge]: https://jupyterlite.rtfd.io/en/latest/_static/badge.svg\n[lite]: https://jupyterlite.rtfd.io/en/stable/try/lab\n[ci]: https://github.com/jupyterlite/jupyterlite/actions?query=branch%3Amain\n[docs-badge]: https://readthedocs.org/projects/jupyterlite/badge/?version=latest\n[docs]: https://jupyterlite.readthedocs.io/en/stable/?badge=latest\n[zulip-badge]: https://img.shields.io/badge/social_chat-zulip-blue.svg\n[zulip]: https://jupyter.zulipchat.com\n\nJupyterLite is a JupyterLab distribution that **runs entirely in the browser** built\nfrom the ground-up using JupyterLab components and extensions.\n\n## ⚡ Status ⚡\n\nJupyterLite is part of the [Project Jupyter](https://jupyter.org/)\n[Frontends subproject](https://jupyterlab-team-compass.readthedocs.io).\n\nNot all the features available in JupyterLab and the Classic Notebook will work with\nJupyterLite, but many do!\n\nDon't hesitate to check out the\n[documentation](https://jupyterlite.readthedocs.io/en/stable/howto/index.html) for more\ninformation and project updates.\n\n## ✨ Try it in your browser ✨\n\nJupyterLite works with both the [JupyterLab](https://github.com/jupyterlab/jupyterlab)\nand [Jupyter Notebook](https://github.com/jupyter/notebook) interfaces.\n\n| [Try it with JupyterLab] | [Try it with Jupyter Notebook] |\n| :----------------------: | :----------------------------: |\n|    ![lab-screenshot]     |     ![notebook-screenshot]     |\n\n[try it with jupyterlab]: https://jupyterlite.readthedocs.io/en/stable/try/lab\n[lab-screenshot]:\n  https://github.com/jupyterlite/jupyterlite/assets/591645/8cd26a4e-59db-4b34-bf9b-cd2e9cbc7f98\n[try it with jupyter notebook]: https://jupyterlite.readthedocs.io/en/stable/try/tree\n[notebook-screenshot]:\n  https://github.com/jupyterlite/jupyterlite/assets/591645/39acb251-69aa-4e2e-8768-6f33fc32b3e2\n\n## 🏗️ Build your own JupyterLite 🏗️\n\nYou can build your own JupyterLite website in a couple of minutes, with custom\nextensions and packages.\n\nSee the\n[documentation](https://jupyterlite.readthedocs.io/en/stable/quickstart/deploy.html) for\nmore details.\n\n### Browser-based Interactive Computing\n\nJupyterLite is all about accessible browser-based interactive computing:\n\n- Python kernels running in a Web Worker:\n  - [Pyodide](https://pyodide.org) :\n    [jupyterlite-pyodide-kernel](https://github.com/jupyterlit",
+    "readme": "# JupyterLite\n\n[![ci-badge]][ci] [![lite-badge]][lite] [![docs-badge]][docs] [![zulip-badge]][zulip]\n\n[ci-badge]: https://github.com/jupyterlite/jupyterlite/workflows/Build/badge.svg\n[lite-badge]: https://jupyterlite.readthedocs.io/en/latest/_static/badge.svg\n[lite]: https://jupyterlite.readthedocs.io/en/stable/try/lab\n[ci]: https://github.com/jupyterlite/jupyterlite/actions?query=branch%3Amain\n[docs-badge]: https://readthedocs.org/projects/jupyterlite/badge/?version=latest\n[docs]: https://jupyterlite.readthedocs.io/en/stable/?badge=latest\n[zulip-badge]: https://img.shields.io/badge/social_chat-zulip-blue.svg\n[zulip]: https://jupyter.zulipchat.com\n\nJupyterLite is a JupyterLab distribution that **runs entirely in the browser** built\nfrom the ground-up using JupyterLab components and extensions.\n\n## ⚡ Status ⚡\n\nJupyterLite is part of the [Project Jupyter](https://jupyter.org/)\n[Frontends subproject](https://jupyterlab-team-compass.readthedocs.io).\n\nNot all the features available in JupyterLab and the Classic Notebook will work with\nJupyterLite, but many do!\n\nDon't hesitate to check out the\n[documentation](https://jupyterlite.readthedocs.io/en/stable/howto/index.html) for more\ninformation and project updates.\n\n## ✨ Try it in your browser ✨\n\nJupyterLite works with both the [JupyterLab](https://github.com/jupyterlab/jupyterlab)\nand [Jupyter Notebook](https://github.com/jupyter/notebook) interfaces.\n\n| [Try it with JupyterLab] | [Try it with Jupyter Notebook] |\n| :----------------------: | :----------------------------: |\n|    ![lab-screenshot]     |     ![notebook-screenshot]     |\n\n[try it with jupyterlab]: https://jupyterlite.readthedocs.io/en/stable/try/lab\n[lab-screenshot]:\n  https://github.com/jupyterlite/jupyterlite/assets/591645/8cd26a4e-59db-4b34-bf9b-cd2e9cbc7f98\n[try it with jupyter notebook]: https://jupyterlite.readthedocs.io/en/stable/try/tree\n[notebook-screenshot]:\n  https://github.com/jupyterlite/jupyterlite/assets/591645/39acb251-69aa-4e2e-8768-6f33fc32b3e2\n\n## 🏗️ Build your own JupyterLite 🏗️\n\nYou can build your own JupyterLite website in a couple of minutes, with custom\nextensions and packages.\n\nSee the\n[documentation](https://jupyterlite.readthedocs.io/en/stable/quickstart/deploy.html) for\nmore details.\n\n### Browser-based Interactive Computing\n\nJupyterLite is all about accessible browser-based interactive computing:\n\n- Python kernels running in a Web Worker:\n  - [Pyodide](https://pyodide.org) :\n    [jupyterlite-pyodide-kernel](https://github.",
     "security_policy": null
   },
   "jupyterlite/jupyterlite-lsp": {
