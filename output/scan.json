@@ -1943,8 +1943,8 @@
     "security_policy": null
   },
   "ipython/traitlets": {
-    "head": "67e52d19cf1203515b0c15ac9adbcf25d4d182b8",
-    "last_commit": "2026-12-14",
+    "head": "5cd03f7bad06ade0a7ec1b7eb8988b3166921cc4",
+    "last_commit": "2026-12-16",
     "n_files": 94,
     "file_types": {
       "other": 6,
@@ -1979,7 +1979,7 @@
         "jupyter_releaser"
       ],
       "pull_request_target": {},
-      "tested_python": "3.14"
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -4802,14 +4802,14 @@
     "security_policy": null
   },
   "jupyter-server/jupyverse": {
-    "head": "289f3d7b8157b0709c72219b3ca64d86b154917f",
-    "last_commit": "2026-12-15",
-    "n_files": 401,
+    "head": "98fc81996d134d2af5410e1c5f0de48ed5ae6f4c",
+    "last_commit": "2026-12-16",
+    "n_files": 403,
     "file_types": {
       "config": 53,
       "docs": 113,
       "other": 48,
-      "code": 171,
+      "code": 173,
       "media": 11,
       "notebook": 3,
       "web": 2
@@ -6091,8 +6091,8 @@
     "security_policy": null
   },
   "jupyter-xeus/cpp-terminal": {
-    "head": "84a246dbcc651c45f2197ae2a1788a8ca5be8e45",
-    "last_commit": "2026-12-10",
+    "head": "389304e4c80a2a5a772e748de81bf4c4455e5841",
+    "last_commit": "2026-12-17",
     "n_files": 145,
     "file_types": {
       "other": 9,
@@ -6125,7 +6125,7 @@
       "ammaraskar/gcc-problem-matcher@master",
       "ammaraskar/msvc-problem-matcher@master",
       "cpp-linter/cpp-linter-action@v2",
-      "github/codeql-action@v4.39.5",
+      "github/codeql-action@v4.39.6",
       "ilammy/msvc-dev-cmd@v1.13.0",
       "lukka/get-cmake@latest",
       "mamba-org/setup-micromamba@v3.2.1",
@@ -6269,8 +6269,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-brainfuck": {
-    "head": "0909ef7ef8884e73550b846b63410148365f5a4a",
-    "last_commit": "2026-12-11",
+    "head": "351d1790ba20d02aa21b0096905b99066306af07",
+    "last_commit": "2026-12-16",
     "n_files": 50,
     "file_types": {
       "other": 4,
@@ -6389,8 +6389,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-haskell": {
-    "head": "8a590428a58f2b8a861aa702f32afc280434dfa1",
-    "last_commit": "2026-12-13",
+    "head": "add0c9c35c3657127c784366ff43dd5e6e74778e",
+    "last_commit": "2026-12-16",
     "n_files": 85,
     "file_types": {
       "other": 10,
@@ -6466,8 +6466,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-lua": {
-    "head": "9970dfbdc278a1b186dc5bdcb5064e5ab79609f5",
-    "last_commit": "2026-12-15",
+    "head": "3ffeead8912c62ddb09f3d3c7b347cfd2ac313db",
+    "last_commit": "2026-12-16",
     "n_files": 75,
     "file_types": {
       "docs": 8,
@@ -6588,13 +6588,13 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-python": {
-    "head": "f8b11f535100f150f403a7828a957b429a75d697",
-    "last_commit": "2026-12-15",
-    "n_files": 101,
+    "head": "47b7a9cb26b711b0e64a550371e0ffdd747d725c",
+    "last_commit": "2026-12-16",
+    "n_files": 102,
     "file_types": {
       "config": 14,
       "other": 2,
-      "docs": 12,
+      "docs": 13,
       "media": 24,
       "code": 45,
       "notebook": 3,
@@ -6734,15 +6734,15 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-r": {
-    "head": "1ad2ac63e87a74912d727a6c8b787b520e2aa8df",
-    "last_commit": "2026-12-15",
-    "n_files": 155,
+    "head": "df115b0bac9159cef3091c0bf4eb7cdefcb7988a",
+    "last_commit": "2026-12-16",
+    "n_files": 160,
     "file_types": {
-      "docs": 12,
+      "docs": 14,
       "config": 14,
       "other": 7,
       "media": 8,
-      "code": 111,
+      "code": 114,
       "web": 1,
       "notebook": 2
     },
@@ -6776,8 +6776,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-sql": {
-    "head": "e0bdf0f2c1dbb1519ef84983826af7487633fa9e",
-    "last_commit": "2026-12-11",
+    "head": "cd007a0f602d5d40c34c1efc4372897efdff47ef",
+    "last_commit": "2026-12-16",
     "n_files": 52,
     "file_types": {
       "config": 8,
@@ -6813,8 +6813,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-sqlite": {
-    "head": "7c22726fe9cc843fa912fe6ea5ac1b15aa6d1f7c",
-    "last_commit": "2026-12-11",
+    "head": "e5f6e34b3c18e0819eb87c77872523fbcf020350",
+    "last_commit": "2026-12-16",
     "n_files": 46,
     "file_types": {
       "config": 10,
@@ -7067,8 +7067,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xwidgets": {
-    "head": "73b041500f963e939481926ca15ab9599890813f",
-    "last_commit": "2026-12-11",
+    "head": "69df0b05ac69f265e7a58d0181c702e5c15cf183",
+    "last_commit": "2026-12-16",
     "n_files": 145,
     "file_types": {
       "other": 6,
@@ -9021,8 +9021,8 @@
     "security_policy": null
   },
   "jupyter/notebook": {
-    "head": "0807fcd48a64d9ea712fd0db7e8dfbf40239bc66",
-    "last_commit": "2026-12-14",
+    "head": "03fb31e32ebb06dfe56bd9c1b5106a729379d4b0",
+    "last_commit": "2026-12-16",
     "n_files": 387,
     "file_types": {
       "config": 88,
@@ -9158,13 +9158,13 @@
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
       "actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc",
       "actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333",
-      "actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+      "actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
       "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
       "actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a",
       "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
-      "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
+      "astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951",
       "dessant/lock-threads@89ae32b08ed1a541efecbab17912962a5e38981c",
-      "github/codeql-action@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea",
+      "github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934",
       "jupyter-server/jupyter_releaser@775577b212f5ee64df550745ae3d80a2d2691379",
       "jupyterlab/maintainer-tools@671111fac0b243881046be79ceaec7f7072f7089",
       "re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35",
@@ -9466,8 +9466,8 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "96236150276a92777686eb1b7641226899f17c14",
-    "last_commit": "2026-12-15",
+    "head": "68a05e996c657bfc94f6a76858824999190f1f08",
+    "last_commit": "2026-12-16",
     "n_files": 73,
     "file_types": {
       "config": 17,
@@ -11837,8 +11837,8 @@
     "security_policy": null
   },
   "jupyterhub/action-k3s-helm": {
-    "head": "6da89b79178a4f74d94114306c5c39df06d28b1c",
-    "last_commit": "2026-07-01",
+    "head": "000465575c707209c71d08a7f3786b144cf350f3",
+    "last_commit": "2026-12-16",
     "n_files": 18,
     "file_types": {
       "config": 13,
@@ -12180,8 +12180,8 @@
     "security_policy": null
   },
   "jupyterhub/binderhub": {
-    "head": "092a0351d1ca51fa49614076bcff5c1374792d87",
-    "last_commit": "2026-12-01",
+    "head": "055d0ff9f9665b2dd647a655693ece47767211f9",
+    "last_commit": "2026-12-16",
     "n_files": 232,
     "file_types": {
       "other": 20,
@@ -12488,8 +12488,8 @@
     "security_policy": null
   },
   "jupyterhub/dockerspawner": {
-    "head": "0a9e48e494997b42d76f5725bf3141dbe54da8fa",
-    "last_commit": "2026-12-04",
+    "head": "439f60369fd20e4ef3e74880f779c48ad1ded615",
+    "last_commit": "2026-12-16",
     "n_files": 60,
     "file_types": {
       "other": 11,
@@ -12541,8 +12541,8 @@
     "security_policy": null
   },
   "jupyterhub/escapism": {
-    "head": "ae458c5ad90e66d42c5e55e97e1b72e128cf0b99",
-    "last_commit": "2026-06-02",
+    "head": "871965eba90ef06fbe252307e063e368e7f8196f",
+    "last_commit": "2026-12-16",
     "n_files": 12,
     "file_types": {
       "config": 5,
@@ -12573,7 +12573,7 @@
       "tested_python": "3.14"
     },
     "uses": [
-      "actions/checkout@v6",
+      "actions/checkout@v7",
       "actions/download-artifact@v6",
       "actions/setup-python@v6",
       "actions/upload-artifact@v7",
@@ -12699,8 +12699,8 @@
     "security_policy": null
   },
   "jupyterhub/grafana-dashboards": {
-    "head": "f8bf30b77c8bab4c109349f46ba6ec655c7d17c6",
-    "last_commit": "2026-10-12",
+    "head": "80eb9aa0b69e66f8516de2d53a425ca074fdcb8f",
+    "last_commit": "2026-12-16",
     "n_files": 390,
     "file_types": {
       "other": 124,
@@ -12825,8 +12825,8 @@
     "security_policy": null
   },
   "jupyterhub/jupyter-rsession-proxy": {
-    "head": "d29b2c4741e5c75381eef0511e597cf621193830",
-    "last_commit": "2026-12-07",
+    "head": "04c83212ec62e3e340dac4a147a2c6b7051bca85",
+    "last_commit": "2026-12-16",
     "n_files": 14,
     "file_types": {
       "config": 5,
@@ -12870,7 +12870,7 @@
       "hatchling"
     ],
     "mentions": {},
-    "readme": "# jupyter-rsession-proxy\n\n[![Test JupyterLab](https://github.com/jupyterhub/jupyter-rsession-proxy/actions/workflows/test-jupyterlab.yaml/badge.svg)](https://github.com/jupyterhub/jupyter-rsession-proxy/actions/workflows/test-jupyterlab.yaml)\n[![Test JupyterHub](https://github.com/jupyterhub/jupyter-rsession-proxy/actions/workflows/test-jupyterhub.yaml/badge.svg)](https://github.com/jupyterhub/jupyter-rsession-proxy/actions/workflows/test-jupyterhub.yaml)\n\n**jupyter-rsession-proxy** provides Jupyter server and notebook extensions to proxy RStudio.\n\n![Screenshot](screenshot.png)\n\nIf you have a JupyterHub deployment, jupyter-rsession-proxy can take advantage of JupyterHub's existing authenticator and spawner to launch RStudio in users' Jupyter environments. You can also run this from within Jupyter.\nNote that [RStudio Server Pro](https://rstudio.com/products/rstudio-server-pro) has more featureful authentication and spawning than the standard version, in the event that you do not want to use Jupyter's.\n\nThis extension used to proxy Shiny server as well, however that functionality has been [separated](https://github.com/ryanlovett/jupyter-shiny-proxy).\n\n## Installation\n\n### Pre-reqs\n\n#### Install rstudio\nUse conda `conda install rstudio` or [download](https://www.rstudio.com/products/rstudio/download-server/) the corresponding package for your platform\n\nNote that rstudio server is needed to work with this extension.\n\n### Install jupyter-rsession-proxy\n\nInstall the library via `pip`:\n```\npip install jupyter-rsession-proxy\n```\nOr via `conda`:\n```\nconda install -c conda-forge jupyter-rsession-proxy\n```\n\n### Traitlets configuration\n\nYou may also manually configure this extension inside a [traitlets](https://traitlets.readthedocs.io/en/stable/) configuration file for [jupyter-server-proxy](https://jupyter-server-proxy.readthedocs.io/en/latest/server-process.html#specifying-config-via-traitlets). This also allows you to configure multiple different RStudio applications, for instance using different versions of R:\n\n```python\nfrom jupyter_rsession_proxy import setup_rserver\n# update the jupyter-server-proxy config by adding two RStudio servers\nc.ServerProxy.servers.update({\n  \"rstudio1\": setup_rserver(prefix=\"rstudio1\", r_path=\"/usr/bin/R\", launcher_title=\"RStudio (default R)\"),\n  \"rstudio2\": setup_rserver(prefix=\"rstudio2\", r_path=\"/opt/miniconda3/bin/R\", launcher_title=\"RStudio (other R)\")\n})\n# note that the prefix and the dict key are the same for each server (bot",
+    "readme": "# jupyter-rsession-proxy\n\n[![PyPI Version](https://img.shields.io/pypi/v/jupyter-rsession-proxy)](https://pypi.org/project/jupyter-rsession-proxy/)\n[![Test JupyterLab](https://github.com/jupyterhub/jupyter-rsession-proxy/actions/workflows/test-jupyterlab.yaml/badge.svg)](https://github.com/jupyterhub/jupyter-rsession-proxy/actions/workflows/test-jupyterlab.yaml)\n[![Test JupyterHub](https://github.com/jupyterhub/jupyter-rsession-proxy/actions/workflows/test-jupyterhub.yaml/badge.svg)](https://github.com/jupyterhub/jupyter-rsession-proxy/actions/workflows/test-jupyterhub.yaml)\n\n**jupyter-rsession-proxy** provides Jupyter server and notebook extensions to proxy RStudio.\n\n![Screenshot](screenshot.png)\n\nIf you have a JupyterHub deployment, jupyter-rsession-proxy can take advantage of JupyterHub's existing authenticator and spawner to launch RStudio in users' Jupyter environments. You can also run this from within Jupyter.\nNote that [RStudio Server Pro](https://rstudio.com/products/rstudio-server-pro) has more featureful authentication and spawning than the standard version, in the event that you do not want to use Jupyter's.\n\nThis extension used to proxy Shiny server as well, however that functionality has been [separated](https://github.com/ryanlovett/jupyter-shiny-proxy).\n\n## Installation\n\n### Pre-reqs\n\n#### Install rstudio\nUse conda `conda install rstudio` or [download](https://www.rstudio.com/products/rstudio/download-server/) the corresponding package for your platform\n\nNote that rstudio server is needed to work with this extension.\n\n### Install jupyter-rsession-proxy\n\nInstall the library via `pip`:\n```\npip install jupyter-rsession-proxy\n```\nOr via `conda`:\n```\nconda install -c conda-forge jupyter-rsession-proxy\n```\n\n### Traitlets configuration\n\nYou may also manually configure this extension inside a [traitlets](https://traitlets.readthedocs.io/en/stable/) configuration file for [jupyter-server-proxy](https://jupyter-server-proxy.readthedocs.io/en/latest/server-process.html#specifying-config-via-traitlets). This also allows you to configure multiple different RStudio applications, for instance using different versions of R:\n\n```python\nfrom jupyter_rsession_proxy import setup_rserver\n# update the jupyter-server-proxy config by adding two RStudio servers\nc.ServerProxy.servers.update({\n  \"rstudio1\": setup_rserver(prefix=\"rstudio1\", r_path=\"/usr/bin/R\", launcher_title=\"RStudio (default R)\"),\n  \"rstudio2\": setup_rserver(prefix=\"rstudio2\", r_path=\"/opt/miniconda",
     "security_policy": null
   },
   "jupyterhub/jupyter-server-proxy": {
@@ -13620,8 +13620,8 @@
     "security_policy": null
   },
   "jupyterhub/ltiauthenticator": {
-    "head": "c0c3bf3a7a12f81fe09ad858a102a3d6a17fe5d7",
-    "last_commit": "2026-07-01",
+    "head": "b72216c8c60fb3126abb3291d184a465b8fd071a",
+    "last_commit": "2026-12-16",
     "n_files": 65,
     "file_types": {
       "other": 4,
@@ -13854,8 +13854,8 @@
     "security_policy": null
   },
   "jupyterhub/nbgitpuller": {
-    "head": "f7dce435044a769dfab00ed1214a7851f0b60797",
-    "last_commit": "2026-03-31",
+    "head": "9f25d67389acf4e353f752e3dd722235cf2b4dec",
+    "last_commit": "2026-12-16",
     "n_files": 54,
     "file_types": {
       "docs": 15,
@@ -13889,7 +13889,7 @@
       "tested_python": "3.12"
     },
     "uses": [
-      "actions/checkout@v6",
+      "actions/checkout@v7",
       "actions/setup-node@v6",
       "actions/setup-python@v6",
       "pypa/gh-action-pypi-publish@release/v1"
@@ -14171,8 +14171,8 @@
     "security_policy": null
   },
   "jupyterhub/pebble-helm-chart": {
-    "head": "17abfdfb3dd0b44ad75c1fadcdcd56fd633c81b9",
-    "last_commit": "2026-10-12",
+    "head": "705e94905727bd838d261ee95f84c6a3aa034111",
+    "last_commit": "2026-12-16",
     "n_files": 29,
     "file_types": {
       "config": 17,
@@ -14628,8 +14628,8 @@
     "security_policy": null
   },
   "jupyterhub/the-littlest-jupyterhub": {
-    "head": "4ad828943d8acaa631708b317a5cfbddb258d3db",
-    "last_commit": "2026-11-05",
+    "head": "38ed27435834507c1bbf3c4e299cf58b24387c14",
+    "last_commit": "2026-12-16",
     "n_files": 236,
     "file_types": {
       "config": 8,
@@ -16624,8 +16624,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab": {
-    "head": "1440b7d53fcbbb44a39cd5ac2b779526f2996861",
-    "last_commit": "2026-12-15",
+    "head": "1c8efc00381c590159f61022345120cb9317b792",
+    "last_commit": "2026-12-16",
     "n_files": 3162,
     "file_types": {
       "config": 611,
@@ -19326,16 +19326,16 @@
     }
   },
   "jupyterlite/cockle": {
-    "head": "0bc741bd749148e4ce3b43e4a9209bb3765893dd",
-    "last_commit": "2026-12-15",
-    "n_files": 297,
+    "head": "1a96550b10fad41f37de7542e8b8fb9df5ec94f4",
+    "last_commit": "2026-12-16",
+    "n_files": 298,
     "file_types": {
       "config": 27,
       "other": 7,
       "docs": 8,
       "media": 3,
       "web": 4,
-      "code": 248
+      "code": 249
     },
     "packages": [
       {
@@ -20779,16 +20779,16 @@
     "security_policy": null
   },
   "voila-dashboards/voila": {
-    "head": "519c25a4ab0d058af4790d87af4e280513d8ff0d",
-    "last_commit": "2026-11-17",
-    "n_files": 300,
+    "head": "4b73d36edc2c66983d4e694796b8c8fda148a67f",
+    "last_commit": "2026-12-16",
+    "n_files": 304,
     "file_types": {
       "config": 45,
       "other": 16,
-      "code": 134,
+      "code": 137,
       "docs": 17,
       "media": 30,
-      "notebook": 36,
+      "notebook": 37,
       "web": 22
     },
     "packages": [
@@ -20886,8 +20886,8 @@
     "images": [],
     "build_requires": [
       "hatchling",
-      "jupyter_core",
-      "jupyterlab"
+      "jupyter-builder",
+      "jupyter_core"
     ],
     "mentions": {
       "pre-commit": [

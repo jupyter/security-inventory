@@ -28,7 +28,7 @@ docker.io/jupyterhub/configurable-http-proxy:latest
 docker.io/jupyterhub/jupyterhub:latest
 docker.io/jupyterhub/jupyterhub-demo:latest
 docker.io/jupyterhub/jupyterhub-onbuild:latest
-docker.io/jupyterhub/k8s-binderhub:1.0.0-0.dev.git.4007.heb662535
+docker.io/jupyterhub/k8s-binderhub:1.0.0-0.dev.git.4016.h91ac0c9c
 docker.io/jupyterhub/k8s-hub:5.0.0-beta.1.git.7668.h222658b4
 docker.io/jupyterhub/k8s-hub-slim:5.0.0-beta.1.git.7668.h222658b4
 docker.io/jupyterhub/k8s-image-awaiter:5.0.0-beta.1
@@ -65,7 +65,7 @@ quay.io/jupyterhub/jupyter-remote-desktop-proxy:latest
 quay.io/jupyterhub/jupyterhub:latest
 quay.io/jupyterhub/jupyterhub-demo:latest
 quay.io/jupyterhub/jupyterhub-onbuild:latest
-quay.io/jupyterhub/k8s-binderhub:1.0.0-0.dev.git.4007.heb662535
+quay.io/jupyterhub/k8s-binderhub:1.0.0-0.dev.git.4016.h91ac0c9c
 quay.io/jupyterhub/k8s-hub:5.0.0-beta.1.git.7668.h222658b4
 quay.io/jupyterhub/k8s-hub-slim:5.0.0-beta.1.git.7668.h222658b4
 quay.io/jupyterhub/k8s-image-awaiter:5.0.0-beta.1
