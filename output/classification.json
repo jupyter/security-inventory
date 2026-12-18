@@ -2994,5 +2994,12 @@
     "deploys_live_service": null,
     "security_boundary": null,
     "model": "deepseek-v4-pro"
+  },
+  "jupyterlab/jupyterlab-media": {
+    "rationale": "Contains media files (mp4/png/vtt) for JupyterLab demos, with a website built via GitHub Pages (pages.yml) and no published packages.",
+    "kind": "documentation",
+    "deploys_live_service": "jupyterlab.github.io/jupyterlab-media",
+    "security_boundary": null,
+    "model": "deepseek-v4-pro"
   }
 }

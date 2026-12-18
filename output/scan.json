@@ -1622,8 +1622,8 @@
     "security_policy": null
   },
   "ipython/ipython": {
-    "head": "65fa4887fa7ae76f87c958202f57b01d635aed61",
-    "last_commit": "2026-12-02",
+    "head": "667da8b0d54dc92a37e1a868350851f9bb6c4ed8",
+    "last_commit": "2026-12-17",
     "n_files": 511,
     "file_types": {
       "other": 18,
@@ -1655,7 +1655,6 @@
         "ORG_ZULIP_API_KEY",
         "ORG_ZULIP_EMAIL",
         "ORG_ZULIP_ORGANIZATION_URL",
-        "UPLOAD_TOKEN",
         "ZULIP_API_KEY",
         "ZULIP_EMAIL"
       ],
@@ -1666,6 +1665,7 @@
       "tested_python": "3.15"
     },
     "uses": [
+      "Carreau/upload-nightly-action@d678e6e11f595a07948665120f4997e5cccb44fd",
       "actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
       "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
@@ -1673,7 +1673,6 @@
       "codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5",
       "github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934",
       "pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086",
-      "scientific-python/upload-nightly-action@5a74a2a4ec19d7ab8b5317c1cdd356c150d92cd0",
       "zulip/github-actions-zulip@f675f2b4eb2a95fae974215476dcb7ad8dfeff6b"
     ],
     "images": [],
@@ -3003,13 +3002,13 @@
     "security_policy": null
   },
   "jupyter-book/myst-theme": {
-    "head": "649f75d9149fcf0395254ad42592081116051e82",
-    "last_commit": "2026-12-15",
-    "n_files": 489,
+    "head": "ee6252a8affa48fb100209b39036055d3c945b7c",
+    "last_commit": "2026-12-17",
+    "n_files": 493,
     "file_types": {
-      "docs": 85,
+      "docs": 87,
       "config": 70,
-      "code": 278,
+      "code": 280,
       "other": 18,
       "media": 4,
       "data": 2,
@@ -4484,14 +4483,14 @@
     "security_policy": null
   },
   "jupyter-server/jupyter_server": {
-    "head": "cb852587633d5539e753ce9aa1e86e055e4f50bb",
-    "last_commit": "2026-12-09",
-    "n_files": 343,
+    "head": "3981ab4a0eef55af573df5bebab92a9d1fd2bdc8",
+    "last_commit": "2026-12-17",
+    "n_files": 345,
     "file_types": {
       "other": 14,
       "config": 29,
       "docs": 61,
-      "code": 204,
+      "code": 206,
       "media": 15,
       "web": 20
     },
@@ -4802,8 +4801,8 @@
     "security_policy": null
   },
   "jupyter-server/jupyverse": {
-    "head": "98fc81996d134d2af5410e1c5f0de48ed5ae6f4c",
-    "last_commit": "2026-12-16",
+    "head": "e6f15cfc57c38de9cd7d6f41d054d71579dfee24",
+    "last_commit": "2026-12-17",
     "n_files": 403,
     "file_types": {
       "config": 53,
@@ -5274,8 +5273,8 @@
     "security_policy": null
   },
   "jupyter-server/server-side-documents": {
-    "head": "07842eb6e0d2834f128890e0e40f83fa8658975b",
-    "last_commit": "2026-11-17",
+    "head": "ea40689a28a7187648681a2e3c0128ad7fccf9c3",
+    "last_commit": "2026-12-17",
     "n_files": 16,
     "file_types": {
       "other": 3,
@@ -6734,8 +6733,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-r": {
-    "head": "df115b0bac9159cef3091c0bf4eb7cdefcb7988a",
-    "last_commit": "2026-12-16",
+    "head": "ea2c501dd32687040d1831dd4ddd01972062f7a4",
+    "last_commit": "2026-12-18",
     "n_files": 160,
     "file_types": {
       "docs": 14,
@@ -7252,12 +7251,12 @@
     "security_policy": null
   },
   "jupyter/community-committee": {
-    "head": "64ecf91595785c5a5b13fbbee27e02eb5773d46c",
-    "last_commit": "2026-12-05",
-    "n_files": 54,
+    "head": "1ca38ae3aad5f88c355233bd63a524d83ea6bda6",
+    "last_commit": "2026-12-17",
+    "n_files": 56,
     "file_types": {
       "other": 3,
-      "docs": 43,
+      "docs": 45,
       "config": 7,
       "web": 1
     },
@@ -9241,15 +9240,15 @@
     "security_policy": null
   },
   "jupyter/papyri": {
-    "head": "11cfd1bab7de8f6c2d7f739e057096be76954028",
-    "last_commit": "2026-12-06",
-    "n_files": 355,
+    "head": "10e04b1712dab19898a9403904ee83694d3357db",
+    "last_commit": "2026-12-15",
+    "n_files": 360,
     "file_types": {
       "other": 57,
-      "config": 35,
+      "config": 36,
       "docs": 29,
       "media": 19,
-      "code": 211,
+      "code": 215,
       "web": 4
     },
     "packages": [
@@ -9265,15 +9264,16 @@
         "name": "papyri",
         "path": "pyproject.toml",
         "in_test_or_example_folder": false,
-        "requires_python": ">=3.13"
+        "requires_python": ">=3.14"
       }
     ],
     "workflows": {
-      "count": 6,
+      "count": 7,
       "triggers": [
         "pull_request",
         "push",
         "schedule",
+        "workflow_call",
         "workflow_dispatch"
       ],
       "secrets": [
@@ -9283,19 +9283,19 @@
         "container"
       ],
       "pull_request_target": {},
-      "tested_python": "3.14"
+      "tested_python": "3.15"
     },
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
       "actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333",
-      "actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
-      "actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97",
+      "actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+      "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
       "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
       "codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5",
       "docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc",
       "docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069",
       "dorny/paths-filter@ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d",
-      "pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413"
+      "pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115"
     ],
     "images": [],
     "build_requires": [
@@ -9466,8 +9466,8 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "68a05e996c657bfc94f6a76858824999190f1f08",
-    "last_commit": "2026-12-16",
+    "head": "715d41d768c002e8b5170159e79cff731607fdd1",
+    "last_commit": "2026-12-17",
     "n_files": 73,
     "file_types": {
       "config": 17,
@@ -11801,8 +11801,8 @@
     }
   },
   "jupyterhub/action-get-quayio-tags": {
-    "head": "1b3acac53e57b1eb0a6f902477c915f4feaed5b9",
-    "last_commit": "2026-12-10",
+    "head": "10bf0576e3fd855e5849164e9d5bbc309d889961",
+    "last_commit": "2026-12-17",
     "n_files": 30,
     "file_types": {
       "other": 6,
@@ -11826,8 +11826,8 @@
     "uses": [
       "actions/checkout@v7.0.1",
       "actions/setup-node@v7.2.0",
-      "github/codeql-action@v4.39.5",
-      "stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c",
+      "github/codeql-action@v4.39.6",
+      "stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6",
       "super-linter/super-linter@2da136927bd4a73596db63044b504547c62cb854"
     ],
     "images": [],
@@ -11924,8 +11924,8 @@
     "security_policy": null
   },
   "jupyterhub/action-k8s-namespace-report": {
-    "head": "c218f103e8e9aa6169879b4317401469c2e925ed",
-    "last_commit": "2026-03-16",
+    "head": "ea42776645eec7ddcaa529908ad7b08763864a89",
+    "last_commit": "2026-12-17",
     "n_files": 14,
     "file_types": {
       "config": 9,
@@ -11950,7 +11950,7 @@
     },
     "uses": [
       "Actions-R-Us/actions-tagger@v2",
-      "actions/checkout@v6",
+      "actions/checkout@v7",
       "jupyterhub/action-k3s-helm@v4"
     ],
     "images": [],
@@ -12003,8 +12003,8 @@
     "security_policy": null
   },
   "jupyterhub/autodoc-traits": {
-    "head": "339425f57a35c47a1435b0b3330749f3f1d7f1b8",
-    "last_commit": "2026-08-11",
+    "head": "548e8d358e59d34b8b44dd49ee50cc00c84d88eb",
+    "last_commit": "2026-12-17",
     "n_files": 33,
     "file_types": {
       "other": 3,
@@ -12038,11 +12038,11 @@
     "uses": [
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
       "actions/checkout@v7",
-      "actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c",
+      "actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333",
       "actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97",
       "actions/setup-python@v7",
-      "actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a",
-      "pypa/gh-action-pypi-publish@dc37677b2e1c63e2034f94d8a5b11f265b73ba33"
+      "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+      "pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086"
     ],
     "images": [],
     "build_requires": [
@@ -12333,8 +12333,8 @@
     "security_policy": null
   },
   "jupyterhub/configurable-http-proxy": {
-    "head": "ca589a2a6516dbc10f20507a90f83516af99ec4e",
-    "last_commit": "2026-12-04",
+    "head": "e8ba2bca49f9b2942aa0227e33d9210a859bac31",
+    "last_commit": "2026-12-17",
     "n_files": 41,
     "file_types": {
       "other": 9,
@@ -12389,7 +12389,7 @@
         ".pre-commit-config.yaml"
       ]
     },
-    "readme": "# [configurable-http-proxy](https://github.com/jupyterhub/configurable-http-proxy)\n\n[![npm](https://img.shields.io/npm/v/configurable-http-proxy.svg?logo=npm)](https://www.npmjs.com/package/configurable-http-proxy)\n[![Docker Build status](https://img.shields.io/docker/cloud/build/jupyterhub/configurable-http-proxy?logo=docker&label=build)](https://hub.docker.com/r/jupyterhub/configurable-http-proxy/tags)\n[![GitHub Workflow Status - Test](https://img.shields.io/github/actions/workflow/status/jupyterhub/configurable-http-proxy/test.yml?branch=main&logo=github&label=tests)](https://github.com/jupyterhub/configurable-http-proxy/actions)\n[![GitHub](https://img.shields.io/badge/issue_tracking-github-blue?logo=github)](https://github.com/jupyterhub/configurable-http-proxy/issues)\n[![Discourse](https://img.shields.io/badge/help_forum-discourse-blue?logo=discourse)](https://discourse.jupyter.org/c/jupyterhub/z2jh-k8s)\n[![Gitter](https://img.shields.io/badge/social_chat-gitter-blue?logo=gitter)](https://gitter.im/jupyterhub/jupyterhub)\n\n**configurable-http-proxy** (CHP) provides you with a way to update and manage\na proxy table using a command line interface or REST API.\nIt is a simple wrapper around [node-http-proxy][]. node-http-proxy is an HTTP\nprogrammable proxying library that supports websockets and is suitable for\nimplementing components such as reverse proxies and load balancers. By\nwrapping node-http-proxy, **configurable-http-proxy** extends this\nfunctionality to [JupyterHub] deployments.\n\n## Table of Contents\n\n- [Install](#install)\n- [Usage](#usage)\n  - [Starting the proxy](#starting-the-proxy)\n  - [Setting a default target](#setting-a-default-target)\n  - [Command-line options](#command-line-options)\n- [Using the REST API](#using-the-rest-api)\n  - [REST API Basics](#rest-api-basics)\n  - [Authenticating via passing a token](#authenticating-via-passing-a-token)\n  - [Getting the routing table](#getting-the-routing-table)\n  - [Adding new routes](#adding-new-routes)\n  - [Deleting routes](#deleting-routes)\n- [Custom error pages](#custom-error-pages)\n  - [Setting the path for custom error pages](#setting-the-path-for-custom-error-pages)\n  - [Setting a target for custom error handling](#setting-a-target-for-custom-error-handling)\n  - [Combining error-target with error-path fallback](#combining-error-target-with-error-path-fallback)\n- [Host-based routing](#host-based-routing)\n- [Troubleshooting](#troubleshooting)\n\n## Install\n\nPrerequisite: [Node.js](https://nodejs",
+    "readme": "# [configurable-http-proxy](https://github.com/jupyterhub/configurable-http-proxy)\n\n[![npm](https://img.shields.io/npm/v/configurable-http-proxy.svg?logo=npm)](https://www.npmjs.com/package/configurable-http-proxy)\n[![Docker Build status](https://img.shields.io/docker/cloud/build/jupyterhub/configurable-http-proxy?logo=docker&label=build)](https://hub.docker.com/r/jupyterhub/configurable-http-proxy/tags)\n[![GitHub Workflow Status - Test](https://img.shields.io/github/actions/workflow/status/jupyterhub/configurable-http-proxy/test.yml?branch=main&logo=github&label=tests)](https://github.com/jupyterhub/configurable-http-proxy/actions)\n[![GitHub](https://img.shields.io/badge/issue_tracking-github-blue?logo=github)](https://github.com/jupyterhub/configurable-http-proxy/issues)\n[![Discourse](https://img.shields.io/badge/help_forum-discourse-blue?logo=discourse)](https://discourse.jupyter.org/c/jupyterhub/z2jh-k8s)\n[![Gitter](https://img.shields.io/badge/social_chat-gitter-blue?logo=gitter)](https://gitter.im/jupyterhub/jupyterhub)\n\n**configurable-http-proxy** (CHP) provides you with a way to update and manage\na proxy table using a command line interface or REST API.\nIt is a simple wrapper around [node-http-proxy][]. node-http-proxy is an HTTP\nprogrammable proxying library that supports websockets and is suitable for\nimplementing components such as reverse proxies and load balancers. By\nwrapping node-http-proxy, **configurable-http-proxy** extends this\nfunctionality to [JupyterHub] deployments.\n\n## Table of Contents\n\n- [Install](#install)\n- [Usage](#usage)\n  - [Starting the proxy](#starting-the-proxy)\n  - [Setting a default target](#setting-a-default-target)\n  - [Command-line options](#command-line-options)\n  - [Setting TLS options](#setting-tls-options)\n- [Using the REST API](#using-the-rest-api)\n  - [REST API Basics](#rest-api-basics)\n  - [Authenticating via passing a token](#authenticating-via-passing-a-token)\n  - [Getting the routing table](#getting-the-routing-table)\n  - [Adding new routes](#adding-new-routes)\n  - [Deleting routes](#deleting-routes)\n- [Custom error pages](#custom-error-pages)\n  - [Setting the path for custom error pages](#setting-the-path-for-custom-error-pages)\n  - [Setting a target for custom error handling](#setting-a-target-for-custom-error-handling)\n  - [Combining error-target with error-path fallback](#combining-error-target-with-error-path-fallback)\n- [Host-based routing](#host-based-routing)\n- [Troubleshooting](#troubleshooting)\n\n##",
     "security_policy": null
   },
   "jupyterhub/design": {
@@ -12424,8 +12424,8 @@
     "security_policy": null
   },
   "jupyterhub/docker-image-cleaner": {
-    "head": "b305d4fd0fd20c0ea38b2fbb6f93c83d3faaed19",
-    "last_commit": "2026-08-27",
+    "head": "93e13540b803b77b93fabc1b9be603213375cd5d",
+    "last_commit": "2026-12-17",
     "n_files": 21,
     "file_types": {
       "other": 5,
@@ -12465,7 +12465,7 @@
     },
     "uses": [
       "actions/checkout@v7",
-      "actions/setup-python@v6",
+      "actions/setup-python@v7",
       "codecov/codecov-action@v7",
       "docker/build-push-action@v7",
       "docker/setup-buildx-action@v4",
@@ -12488,8 +12488,8 @@
     "security_policy": null
   },
   "jupyterhub/dockerspawner": {
-    "head": "439f60369fd20e4ef3e74880f779c48ad1ded615",
-    "last_commit": "2026-12-16",
+    "head": "86140e6633a08bc553eb07b91cf3a8f7bf2c2e84",
+    "last_commit": "2026-12-17",
     "n_files": 60,
     "file_types": {
       "other": 11,
@@ -12523,8 +12523,8 @@
     },
     "uses": [
       "actions/checkout@v7",
-      "actions/setup-node@v6",
-      "actions/setup-python@v6",
+      "actions/setup-node@v7",
+      "actions/setup-python@v7",
       "codecov/codecov-action@v7",
       "pypa/gh-action-pypi-publish@release/v1"
     ],
@@ -12537,12 +12537,12 @@
         ".pre-commit-config.yaml"
       ]
     },
-    "readme": "# DockerSpawner\n\n[![Latest PyPI version](https://img.shields.io/pypi/v/dockerspawner?logo=pypi)](https://pypi.python.org/pypi/dockerspawner)\n[![Latest conda-forge version](https://img.shields.io/conda/vn/conda-forge/dockerspawner?logo=conda-forge)](https://anaconda.org/conda-forge/dockerspawner)\n[![GitHub Workflow Status - Test](https://img.shields.io/github/actions/workflow/status/jupyterhub/dockerspawner/test.yaml?logo=github&label=tests)](https://github.com/jupyterhub/dockerspawner/actions)\n[![Test coverage of code](https://codecov.io/gh/jupyterhub/dockerspawner/branch/main/graph/badge.svg)](https://codecov.io/gh/jupyterhub/dockerspawner)\n[![Issue tracking - GitHub](https://img.shields.io/badge/issue_tracking-github-blue?logo=github)](https://github.com/jupyterhub/dockerspawner/issues)\n[![Help forum - Discourse](https://img.shields.io/badge/help_forum-discourse-blue?logo=discourse)](https://discourse.jupyter.org/c/jupyterhub)\n\nThe **dockerspawner** (also known as JupyterHub Docker Spawner), enables\n[JupyterHub](https://github.com/jupyterhub/jupyterhub) to spawn single user\nnotebook servers in [Docker containers](https://www.docker.com/resources/what-container).\n\nThere are three basic types of spawners available for dockerspawner:\n\n- DockerSpawner: takes an authenticated user and spawns a notebook server\n  in a Docker container for the user.\n- SwarmSpawner: launches single user notebook servers as Docker Swarm mode\n  services.\n- SystemUserSpawner: spawns single user notebook servers\n  that correspond to system users.\n\nSee the [DockerSpawner documentation](https://jupyterhub-dockerspawner.readthedocs.org/en/latest/)\nfor more information about features and usage.\n\n## Prerequisites\n\nPython 3.9 or above and JupyterHub 4 or above is required.\n\n## Installation\n\nInstall dockerspawner to the system:\n\n```bash\npip install dockerspawner\n```\n\n## Contributing\n\nIf you would like to contribute to the project (:heart:), please read our\n[contributor documentation](http://jupyterhub-dockerspawner/en/latest/contributing.html)\nand the [`CONTRIBUTING.md`](CONTRIBUTING.md).\n\n## License\n\nWe use a shared copyright model that enables all contributors to maintain the\ncopyright on their contributions.\n\nAll code is licensed under the terms of the revised BSD license.\n\n## Getting help\n\nWe encourage you to ask questions on the [Discourse community forum](https://discourse.jupyter.org/).\n\n## Resources\n\n### Dockerspawner and JupyterHub\n\n- [Reporting Issues](https://github.com/jupyterhu",
+    "readme": "# DockerSpawner\n\n[![Latest PyPI version](https://img.shields.io/pypi/v/dockerspawner?logo=pypi)](https://pypi.python.org/pypi/dockerspawner)\n[![Latest conda-forge version](https://img.shields.io/conda/vn/conda-forge/dockerspawner?logo=conda-forge)](https://anaconda.org/conda-forge/dockerspawner)\n[![GitHub Workflow Status - Test](https://img.shields.io/github/actions/workflow/status/jupyterhub/dockerspawner/test.yaml?logo=github&label=tests)](https://github.com/jupyterhub/dockerspawner/actions)\n[![Documentation Status](https://readthedocs.org/projects/jupyterhub-dockerspawner/badge/?version=latest)](https://jupyterhub-dockerspawner.readthedocs.io/en/latest/?badge=latest)\n[![Test coverage of code](https://codecov.io/gh/jupyterhub/dockerspawner/branch/main/graph/badge.svg)](https://codecov.io/gh/jupyterhub/dockerspawner)\n[![Issue tracking - GitHub](https://img.shields.io/badge/issue_tracking-github-blue?logo=github)](https://github.com/jupyterhub/dockerspawner/issues)\n[![Help forum - Discourse](https://img.shields.io/badge/help_forum-discourse-blue?logo=discourse)](https://discourse.jupyter.org/c/jupyterhub)\n\nThe **dockerspawner** (also known as JupyterHub Docker Spawner), enables\n[JupyterHub](https://github.com/jupyterhub/jupyterhub) to spawn single user\nnotebook servers in [Docker containers](https://www.docker.com/resources/what-container).\n\nThere are three basic types of spawners available for dockerspawner:\n\n- DockerSpawner: takes an authenticated user and spawns a notebook server\n  in a Docker container for the user.\n- SwarmSpawner: launches single user notebook servers as Docker Swarm mode\n  services.\n- SystemUserSpawner: spawns single user notebook servers\n  that correspond to system users.\n\nSee the [DockerSpawner documentation](https://jupyterhub-dockerspawner.readthedocs.io/en/latest/)\nfor more information about features and usage.\n\n## Prerequisites\n\nPython 3.9 or above and JupyterHub 4 or above is required.\n\n## Installation\n\nInstall dockerspawner to the system:\n\n```bash\npip install dockerspawner\n```\n\n## Contributing\n\nIf you would like to contribute to the project (:heart:), please read our\n[contributor documentation](http://jupyterhub-dockerspawner/en/latest/contributing.html)\nand the [`CONTRIBUTING.md`](CONTRIBUTING.md).\n\n## License\n\nWe use a shared copyright model that enables all contributors to maintain the\ncopyright on their contributions.\n\nAll code is licensed under the terms of the revised BSD license.\n\n## Getting help\n\nWe encourage you to a",
     "security_policy": null
   },
   "jupyterhub/escapism": {
-    "head": "871965eba90ef06fbe252307e063e368e7f8196f",
-    "last_commit": "2026-12-16",
+    "head": "9345de963a039199f0a5800f42b4e1d08be56d0f",
+    "last_commit": "2026-12-17",
     "n_files": 12,
     "file_types": {
       "config": 5,
@@ -12575,7 +12575,7 @@
     "uses": [
       "actions/checkout@v7",
       "actions/download-artifact@v6",
-      "actions/setup-python@v6",
+      "actions/setup-python@v7",
       "actions/upload-artifact@v7",
       "codecov/codecov-action@v6",
       "pypa/gh-action-pypi-publish@release/v1"
@@ -12645,8 +12645,8 @@
     "security_policy": null
   },
   "jupyterhub/gh-scoped-creds": {
-    "head": "fe538a4bbc189ae3240301e125828984dc0abf89",
-    "last_commit": "2026-08-27",
+    "head": "6184be5451b27bd35001b6e45034764cd87f870b",
+    "last_commit": "2026-12-17",
     "n_files": 11,
     "file_types": {
       "other": 3,
@@ -12681,7 +12681,7 @@
     "uses": [
       "actions/checkout@v7",
       "actions/download-artifact@v8",
-      "actions/setup-python@v6",
+      "actions/setup-python@v7",
       "actions/upload-artifact@v7",
       "pypa/gh-action-pypi-publish@release/v1"
     ],
@@ -12760,8 +12760,8 @@
     "security_policy": null
   },
   "jupyterhub/jupyter-remote-desktop-proxy": {
-    "head": "390c824aeb5d90633b1803b9009195313dce0ff3",
-    "last_commit": "2026-09-01",
+    "head": "d57fcfa500018ef5c10d54b94d967711735d8154",
+    "last_commit": "2026-12-17",
     "n_files": 38,
     "file_types": {
       "code": 11,
@@ -12825,8 +12825,8 @@
     "security_policy": null
   },
   "jupyterhub/jupyter-rsession-proxy": {
-    "head": "04c83212ec62e3e340dac4a147a2c6b7051bca85",
-    "last_commit": "2026-12-16",
+    "head": "3dd4726e71e607f847a2d244b8642f4f1d898dde",
+    "last_commit": "2026-12-17",
     "n_files": 14,
     "file_types": {
       "config": 5,
@@ -12860,9 +12860,8 @@
       "tested_python": "3.12"
     },
     "uses": [
-      "actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
-      "actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97",
+      "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
       "pypa/gh-action-pypi-publish@dc37677b2e1c63e2034f94d8a5b11f265b73ba33"
     ],
     "images": [],
@@ -12953,8 +12952,8 @@
     "security_policy": null
   },
   "jupyterhub/jupyterhub": {
-    "head": "1730805834fc2833bd05707e85bd71dfadc7c1bc",
-    "last_commit": "2026-12-15",
+    "head": "c72fbfc482962d54647d1f34ee4db58eeede98b0",
+    "last_commit": "2026-12-17",
     "n_files": 440,
     "file_types": {
       "other": 18,
@@ -13097,8 +13096,8 @@
     "security_policy": null
   },
   "jupyterhub/jupyterhub-deploy-docker": {
-    "head": "bf57ce69e2eb05d4766cad2c7b77093885b019ba",
-    "last_commit": "2026-12-04",
+    "head": "38dd9821cf9b03586613fbc0bc932945db5ef16a",
+    "last_commit": "2026-12-17",
     "n_files": 13,
     "file_types": {
       "other": 5,
@@ -13569,8 +13568,8 @@
     "security_policy": null
   },
   "jupyterhub/ldapauthenticator": {
-    "head": "9d2759a3ca3ab8a311398fbae8f8d4cd114f66b0",
-    "last_commit": "2026-07-01",
+    "head": "8b7aad7ac1cad091b816a387ea703fd6870bd0fc",
+    "last_commit": "2026-12-17",
     "n_files": 20,
     "file_types": {
       "other": 3,
@@ -13605,7 +13604,7 @@
     },
     "uses": [
       "actions/checkout@v7",
-      "actions/setup-python@v6",
+      "actions/setup-python@v7",
       "codecov/codecov-action@v7",
       "pypa/gh-action-pypi-publish@release/v1"
     ],
@@ -13620,8 +13619,8 @@
     "security_policy": null
   },
   "jupyterhub/ltiauthenticator": {
-    "head": "b72216c8c60fb3126abb3291d184a465b8fd071a",
-    "last_commit": "2026-12-16",
+    "head": "63c07f6f3949d2813d7fa3b59ff50ccc7f496b9a",
+    "last_commit": "2026-12-17",
     "n_files": 65,
     "file_types": {
       "other": 4,
@@ -13661,7 +13660,7 @@
       "actions/setup-node@53b83947a5a98c8d113130e565377fae1a50d02f",
       "actions/setup-python@83679a892e2d95755f2dac6acb0bfd1e9ac5d548",
       "actions/setup-python@v6",
-      "actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+      "actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a",
       "codecov/codecov-action@v7",
       "pypa/gh-action-pypi-publish@ed0c53931b1dc9bd32cbe73a98c7f6766f8a527e"
     ],
@@ -13770,8 +13769,8 @@
     "security_policy": null
   },
   "jupyterhub/mybinder.org-user-guide": {
-    "head": "1a4084931e8296769eab9b2ea75c5e29ac8e618b",
-    "last_commit": "2026-09-27",
+    "head": "a6892a2fffad704c5d11c37beaa6ee3b2cdf509b",
+    "last_commit": "2026-12-17",
     "n_files": 50,
     "file_types": {
       "docs": 28,
@@ -13854,8 +13853,8 @@
     "security_policy": null
   },
   "jupyterhub/nbgitpuller": {
-    "head": "9f25d67389acf4e353f752e3dd722235cf2b4dec",
-    "last_commit": "2026-12-16",
+    "head": "379a74ae659b97ee9481955026ed19d13081896e",
+    "last_commit": "2026-12-17",
     "n_files": 54,
     "file_types": {
       "docs": 15,
@@ -13890,7 +13889,7 @@
     },
     "uses": [
       "actions/checkout@v7",
-      "actions/setup-node@v6",
+      "actions/setup-node@v7",
       "actions/setup-python@v6",
       "pypa/gh-action-pypi-publish@release/v1"
     ],
@@ -14431,8 +14430,8 @@
     "security_policy": null
   },
   "jupyterhub/simpervisor": {
-    "head": "40d651d06f65eca42338bc1c3c0f82fd9075abd5",
-    "last_commit": "2026-11-16",
+    "head": "0a2cf5a05e3065298cef9b9069dc5e0c80538be9",
+    "last_commit": "2026-12-17",
     "n_files": 23,
     "file_types": {
       "other": 3,
@@ -14467,7 +14466,7 @@
     },
     "uses": [
       "actions/checkout@v7",
-      "actions/setup-python@v6",
+      "actions/setup-python@v7",
       "codecov/codecov-action@v7"
     ],
     "images": [],
@@ -14483,8 +14482,8 @@
     "security_policy": null
   },
   "jupyterhub/sudospawner": {
-    "head": "a27a067b76d56c610ce28327ef2b2c7fb13aac5b",
-    "last_commit": "2026-12-04",
+    "head": "2ef1129be5db5f768fb1ea9b1fb58cd867ab3dad",
+    "last_commit": "2026-12-17",
     "n_files": 23,
     "file_types": {
       "other": 6,
@@ -14682,8 +14681,8 @@
     "security_policy": null
   },
   "jupyterhub/tmpauthenticator": {
-    "head": "cb77416b5c202864e1a243028651a6ed9fd641e6",
-    "last_commit": "2026-11-01",
+    "head": "b7150dc28c00138399940382ea7a48b9cd21ac64",
+    "last_commit": "2026-12-17",
     "n_files": 16,
     "file_types": {
       "other": 3,
@@ -14718,9 +14717,9 @@
       "actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0",
       "actions/checkout@v7",
       "actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333",
-      "actions/setup-node@v6",
-      "actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405",
-      "actions/setup-python@v6",
+      "actions/setup-node@v7",
+      "actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97",
+      "actions/setup-python@v7",
       "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
       "codecov/codecov-action@v7",
       "pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086"
@@ -14840,14 +14839,14 @@
     "security_policy": null
   },
   "jupyterhub/zero-to-jupyterhub-k8s": {
-    "head": "5b9193e197f44c25638428e4719e67af1733b7e0",
-    "last_commit": "2026-12-15",
-    "n_files": 213,
+    "head": "f2234c3e11b6b2ed2ef75dab210e01349b829ec6",
+    "last_commit": "2026-12-17",
+    "n_files": 216,
     "file_types": {
       "other": 24,
       "docs": 67,
-      "config": 69,
-      "code": 19,
+      "config": 71,
+      "code": 20,
       "web": 1,
       "media": 33
     },
@@ -15949,8 +15948,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-ai": {
-    "head": "c6427d8af7b93f93c5b3f5cbb8e9d5b5c73baf25",
-    "last_commit": "2026-12-12",
+    "head": "f6430bedc63d46c454e2c9894ec181fd0b0562dc",
+    "last_commit": "2026-12-17",
     "n_files": 216,
     "file_types": {
       "other": 22,
@@ -16206,14 +16205,14 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-chat": {
-    "head": "fcbf5f9ec1bbeac7b5dc8451395356282133df9f",
-    "last_commit": "2026-12-11",
-    "n_files": 275,
+    "head": "7984a564be7614945b87bcbbba4e1d3a051d34f4",
+    "last_commit": "2026-12-17",
+    "n_files": 276,
     "file_types": {
       "config": 37,
       "other": 11,
       "docs": 16,
-      "code": 175,
+      "code": 176,
       "notebook": 1,
       "web": 12,
       "media": 23
@@ -16624,14 +16623,14 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab": {
-    "head": "1c8efc00381c590159f61022345120cb9317b792",
-    "last_commit": "2026-12-16",
-    "n_files": 3162,
+    "head": "33c8f8ecafe4547341202bfa709f92a209dd9c28",
+    "last_commit": "2026-12-17",
+    "n_files": 3166,
     "file_types": {
       "config": 611,
-      "other": 24,
+      "other": 25,
       "docs": 186,
-      "code": 1427,
+      "code": 1430,
       "web": 259,
       "media": 620,
       "notebook": 35
@@ -17974,6 +17973,48 @@
     ],
     "mentions": {},
     "readme": "# JupyterLab LaTeX\n\n[binder-badge]: https://mybinder.org/badge_logo.svg\n[binder-latest]: https://mybinder.org/v2/gh/jupyterlab/jupyterlab-latex.git/master?urlpath=lab/tree/sample.tex\n[ci-badge]: https://github.com/jupyterlab/jupyterlab-latex/actions/workflows/build.yml/badge.svg\n[ci]: https://github.com/jupyterlab/jupyterlab-latex/actions/workflows/build.yml?query=branch/master\n[npm-version-badge]: https://img.shields.io/npm/v/@jupyterlab/latex.svg\n[npm-version]: https://www.npmjs.com/package/@jupyterlab/latex\n[pypi-version-badge]: https://img.shields.io/pypi/v/jupyterlab-latex.svg\n[pypi-version]: https://pypi.org/project/jupyterlab-latex\n[pypi-downloads-badge]: https://img.shields.io/pypi/dm/jupyterlab-latex\n\n[![binder-badge]][binder-latest] [![ci-badge]][ci] [![npm-version-badge]][npm-version] [![pypi-version-badge]][pypi-version] ![PyPI - Downloads](https://img.shields.io/pypi/dm/jupyterlab-latex) [![Version](https://img.shields.io/conda/vn/conda-forge/jupyterlab-latex.svg)](https://anaconda.org/conda-forge/jupyterlab-latex) ![Conda Downloads](https://img.shields.io/conda/d/conda-forge/jupyterlab-latex)\n\nA JupyterLab extension for live-editing of LaTeX documents.\n\n## Usage\n\n### Compilation\n\nTo compile and preview a LaTeX document:\n\n1. Open a `.tex` document within JupyterLab.\n2. Use one of the following methods to compile and preview the document:\n   - Right-click on the document and select `Show LaTeX Preview` from the context menu.\n   - Click the `Preview` button in the toolbar at the top of the document.\n\n![preview](images/show_preview.png)\n\nBoth methods will compile the `.tex` file and open the rendered PDF document. Subsequent saves of the file will automatically update the PDF. If the PDF fails to compile (possibly due to a syntax error), an error panel will open detailing the LaTeX error.\n\n### Writing Tools\n\nA toolbar menu at the top of the document provides shortcuts to common LaTeX editing tasks:\n\n#### Text Formatting\n\n- **Subscript**: Highlight the text you want to subscript and click the `Xᵧ` button. If no text is highlighted, an input dialog will appear for you to enter the subscript.\n- **Superscript**: Highlight the text you want to superscript and click the `Xⁿ` button. If no text is highlighted, an input dialog will appear for you to enter the superscript.\n- **Bold**: Highlight the text you want to format in bold and click the `B` button.\n- **Italic**: Highlight the text you want to format in italics and click the `I` button.\n- **Underlin",
+    "security_policy": null
+  },
+  "jupyterlab/jupyterlab-media": {
+    "head": "dd7bae9ba2701a62d5bf3238b56a4e335ac9bff5",
+    "last_commit": "2026-12-17",
+    "n_files": 228,
+    "file_types": {
+      "other": 57,
+      "code": 24,
+      "config": 9,
+      "docs": 10,
+      "notebook": 10,
+      "data": 8,
+      "media": 110
+    },
+    "packages": [],
+    "workflows": {
+      "count": 2,
+      "triggers": [
+        "push",
+        "workflow_dispatch"
+      ],
+      "secrets": [],
+      "publishes": [
+        "website"
+      ],
+      "pull_request_target": {},
+      "tested_python": null
+    },
+    "uses": [
+      "actions/checkout@v4",
+      "actions/checkout@v7",
+      "actions/deploy-pages@v5",
+      "actions/setup-node@v4",
+      "actions/setup-python@v5",
+      "actions/upload-artifact@v4",
+      "actions/upload-pages-artifact@v5"
+    ],
+    "images": [],
+    "build_requires": [],
+    "mentions": {},
+    "readme": "# JupyterLab screencasts\n\nShort, captioned demos for the JupyterLab documentation, recorded with\n[Autokast](https://github.com/jtpio/autokast) and [Playwright](https://playwright.dev/).\n\n[Watch the screencasts](https://jupyterlab.github.io/jupyterlab-media/) · [Recording guide](RECORDING.md)\n\nAfter [setup](RECORDING.md#setup), run `python record.py open-file` to update one demo.\nEdit its [scene](scenes) to change the actions or captions. The recorder writes the\nmovie, poster and captions under [media](media) and updates the [version index](versions).\nUnchanged recordings carry forward without copying the files.\n\n[BSD 3-Clause](LICENSE) covers the original scripts, examples and recordings.\nThe demos show [JupyterLab](https://github.com/jupyterlab/jupyterlab), also under BSD 3-Clause.\nThird-party software, artwork and trademarks retain their respective terms.\n",
     "security_policy": null
   },
   "jupyterlab/jupyterlab-probot": {
@@ -19326,8 +19367,8 @@
     }
   },
   "jupyterlite/cockle": {
-    "head": "1a96550b10fad41f37de7542e8b8fb9df5ec94f4",
-    "last_commit": "2026-12-16",
+    "head": "df875377a403e62de38e56fdf36275864248b64c",
+    "last_commit": "2026-12-17",
     "n_files": 298,
     "file_types": {
       "config": 27,
@@ -20388,8 +20429,8 @@
     "security_policy": null
   },
   "jupyterlite/xeus": {
-    "head": "5db8b78dbd6b89c769b828a932e4c6f27d1a3682",
-    "last_commit": "2026-12-15",
+    "head": "5ff9a30987a8af2fc4392ff05b0b0694ebfab482",
+    "last_commit": "2026-12-17",
     "n_files": 105,
     "file_types": {
       "config": 50,

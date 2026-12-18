@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-17",
+  "fetched_on": "2026-12-18",
   "orgs": [
     "binder-examples",
     "binderhub-ci-repos",
@@ -1083,7 +1083,7 @@
       "description": "Modern Jupyter server based on FastAPI",
       "is_fork": false,
       "owner": "Jupyter Server",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyter-server/kernel_gateway",
@@ -1380,7 +1380,7 @@
       "description": "Jupyter kernel for GNU Octave",
       "is_fork": false,
       "owner": "Jupyter Kernels",
-      "ci": "success"
+      "ci": null
     },
     {
       "full_name": "jupyter-xeus/xeus-python",
@@ -1911,7 +1911,7 @@
       "description": null,
       "is_fork": false,
       "owner": "Software Steering Council",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyter/pr-triage-board-bot",
@@ -2640,7 +2640,7 @@
       "description": "Spawns JupyterHub single user servers in Docker containers ",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyterhub/escapism",
@@ -2703,7 +2703,7 @@
       "description": "Jupyter extensions for running an RStudio rsession proxy",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": null
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/jupyter-server-proxy",
@@ -2838,7 +2838,7 @@
       "description": "LDAP Authenticator Plugin for Jupyter",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyterhub/ltiauthenticator",
@@ -3318,6 +3318,15 @@
       "ci": null
     },
     {
+      "full_name": "jupyterlab/jupyterlab-media",
+      "org": "jupyterlab",
+      "name": "jupyterlab-media",
+      "description": "Repository storing movies and other media for JupyterLab tutorials and documentation",
+      "is_fork": false,
+      "owner": "Jupyter Frontends",
+      "ci": null
+    },
+    {
       "full_name": "jupyterlab/jupyterlab-probot",
       "org": "jupyterlab",
       "name": "jupyterlab-probot",
@@ -3504,7 +3513,7 @@
       "description": "In-browser bash-like shell implemented in TypeScript.",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyterlite/demo",
@@ -4379,10 +4388,6 @@
     },
     {
       "full_name": "jupyterlab/jupyterlab-google-drive",
-      "owner": "Jupyter Frontends"
-    },
-    {
-      "full_name": "jupyterlab/jupyterlab-media",
       "owner": "Jupyter Frontends"
     },
     {
