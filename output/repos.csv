@@ -82,7 +82,7 @@ jupyter-book/jb1-redirect-generator,tooling,Jupyter Book,,,,,,,,
 jupyter-book/jupyter-book,package,Jupyter Book,PYPI:jupyter-book,439310,21,,,,,
 jupyter-book/jupyter_releaser,tooling,Jupyter Book,,,,,,,,
 jupyter-book/jupyterbook.org,documentation,Jupyter Book,,,,,,,jupyterbook.org,
-jupyter-book/jupyterlab-myst,package,Jupyter Book,PYPI:jupyterlab-myst,14729,32,,,,,
+jupyter-book/jupyterlab-myst,package,Jupyter Book,PYPI:jupyterlab-myst,12979,32,,,,,
 jupyter-book/jupyterlab-myst-quickstart,example,Jupyter Book,,,,,,,,
 jupyter-book/legacy-demo-book,documentation,Jupyter Book,,,,,,,,
 jupyter-book/myst-enhancement-proposals,documentation,Jupyter Book,,,,,,,mep.mystmd.org,
@@ -114,8 +114,8 @@ jupyter-server/jupyter_releaser,tooling,Jupyter Server,PYPI:jupyter-releaser,193
 jupyter-server/jupyter_server,package,Jupyter Server,PYPI:jupyter-server,35009381,5091,,,1,,authenticates users and serves API endpoints for Jupyter web applications
 jupyter-server/jupyter_server_fileid,package,Jupyter Server,PYPI:jupyter-server-fileid,703046,326,,,,,
 jupyter-server/jupyter_server_mathjax,package,Jupyter Server,PYPI:jupyter-server-mathjax,62083,22,,,,,
-jupyter-server/jupyter_server_terminals,package,Jupyter Server,PYPI:jupyter-server-terminals,31463809,5117,,,,,executes terminal commands on behalf of authenticated users
-jupyter-server/jupyter_ydoc,package,Jupyter Server,NPM:@jupyter/ydoc,780709,1102,,,,,
+jupyter-server/jupyter_server_terminals,package,Jupyter Server,PYPI:jupyter-server-terminals,30825904,5117,,,,,executes terminal commands on behalf of authenticated users
+jupyter-server/jupyter_ydoc,package,Jupyter Server,PYPI:jupyter-ydoc,768406,132,,,,,
 jupyter-server/jupyverse,application,Jupyter Server,PYPI:jupyverse,2306,3,,,,,serves Jupyter notebooks and executes user code
 jupyter-server/kernel_gateway,application,Jupyter Server,PYPI:jupyter-kernel-gateway,404987,15,,,,,authenticates requests and executes untrusted notebook code on kernels
 jupyter-server/pytest-jupyter,package,Jupyter Server,PYPI:pytest-jupyter,66826,1,,,,,
@@ -124,8 +124,8 @@ jupyter-server/synchronizer,package,Jupyter Server,PYPI:jupyter-server-synchroni
 jupyter-server/team-compass,documentation,Jupyter Server,,,,,,,,
 jupyter-standards/.github,documentation,Jupyter Foundations and Standards,,,,,,,,
 jupyter-widgets/ipydatagrid,package,Jupyter Widgets,PYPI:ipydatagrid,25410,35,,,,,
-jupyter-widgets/ipyleaflet,package,Jupyter Widgets,PYPI:ipyleaflet,251647,291,,,,,
-jupyter-widgets/ipywidgets,package,Jupyter Widgets,PYPI:widgetsnbextension,39975899,6944,,,1,,
+jupyter-widgets/ipyleaflet,package,Jupyter Widgets,PYPI:ipyleaflet,273394,291,,,,,
+jupyter-widgets/ipywidgets,package,Jupyter Widgets,PYPI:widgetsnbextension,41129649,6944,,,1,,
 jupyter-widgets/jupyterlab-sidecar,package,Jupyter Widgets,PYPI:sidecar,27277,29,,,,,
 jupyter-widgets/midicontrols,package,Jupyter Widgets,NPM:@jupyter-widgets/midicontrols,82,0,,,,,
 jupyter-widgets/pythreejs,package,Jupyter Widgets,PYPI:pythreejs,81044,125,,,,,
@@ -172,7 +172,7 @@ jupyter/cookiecutter-docker-stacks,tooling,Software Steering Council,,,,,,,,
 jupyter/council,documentation,Executive Council,,,,,,,,
 jupyter/design,other,Executive Council,,,,,,,,
 jupyter/distinguished-contributors,documentation,Executive Council,,,,,,,,
-jupyter/docker-stacks,application,Software Steering Council,,,,docker.io/jupyter/scipy-notebook,93644430,,,
+jupyter/docker-stacks,application,Software Steering Council,,,,docker.io/jupyter/scipy-notebook,93649932,,,
 jupyter/docs-team-compass,documentation,Executive Council,,,,,,,documentation issues website,
 jupyter/echo_kernel,example,Jupyter Kernels,PYPI:echo-kernel,26,0,,,,,
 jupyter/enhancement-proposals,documentation,Software Steering Council,,,,,,,,
@@ -180,7 +180,7 @@ jupyter/foundations-and-standards-team-compass,documentation,Jupyter Foundations
 jupyter/github-data,application,Jupyter Book,,,,,,,jupyter.org/github-data,
 jupyter/governance,documentation,Executive Council,,,,,,,jupyter.org/governance,
 jupyter/ideas,documentation,Executive Council,,,,,,,,
-jupyter/jupyter,package,Software Steering Council,PYPI:jupyter,13049536,1877,,,,,
+jupyter/jupyter,package,Software Steering Council,PYPI:jupyter,12818593,1877,,,,,
 jupyter/jupyter-communitycalls,documentation,Jupyter Community Building,,,,,,,,
 jupyter/jupyter-packaging,package,Jupyter Frontends,PYPI:jupyter-packaging,472367,80,,,10,,
 jupyter/jupyter-sphinx,package,Jupyter Book,PYPI:jupyter-sphinx,64412,9,,,,,
@@ -189,7 +189,7 @@ jupyter/jupyter_client,package,Jupyter Foundations and Standards,PYPI:jupyter-cl
 jupyter/jupyter_console,package,Jupyter Frontends,PYPI:jupyter-console,12944030,2005,,,,,executes user-supplied code via Jupyter kernels in the console
 jupyter/jupyter_core,package,Jupyter Foundations and Standards,PYPI:jupyter-core,112623447,11449,,,2,,
 jupyter/jupyter_events,package,Jupyter Server,PYPI:jupyter-events,30877603,5262,,,,,
-jupyter/jupyter_kernel_test,package,Jupyter Kernels,PYPI:jupyter-kernel-test,5691,0,,,,,
+jupyter/jupyter_kernel_test,package,Jupyter Kernels,PYPI:jupyter-kernel-test,6278,0,,,,,
 jupyter/jvm-magics,package,Jupyter Kernels,,,,,,,,
 jupyter/jvm-repr,package,Jupyter Kernels,,,,,,,,
 jupyter/kernel-protocol,documentation,Jupyter Foundations and Standards,,,,,,,,
@@ -202,14 +202,14 @@ jupyter/nbconvert,package,Software Steering Council,PYPI:nbconvert,69489869,6210
 jupyter/nbconvert-examples,example,Software Steering Council,,,,,,,,
 jupyter/nbdime,package,Jupyter Frontends,PYPI:nbdime,210436,53,,,,,
 jupyter/nbformat,package,Jupyter Foundations and Standards,PYPI:nbformat,116910522,8492,,,,,
-jupyter/nbgrader,package,Software Steering Council,PYPI:nbgrader,10356,19,,,,,executes and grades user-submitted Jupyter notebooks in multi-user deployments
+jupyter/nbgrader,package,Software Steering Council,PYPI:nbgrader,9052,19,,,,,executes and grades user-submitted Jupyter notebooks in multi-user deployments
 jupyter/nbmanager,tooling,Jupyter Server,,,,,,,,
-jupyter/nbviewer,application,JupyterHub and Binder,PYPI:nbviewer,90,1,docker.io/jupyter/nbviewer,2842169,,nbviewer.org,renders untrusted notebook content received over the network
+jupyter/nbviewer,application,JupyterHub and Binder,PYPI:nbviewer,90,1,docker.io/jupyter/nbviewer,2842239,,nbviewer.org,renders untrusted notebook content received over the network
 jupyter/nbviewer.org-deploy,deployment,JupyterHub and Binder,,,,,,,nbviewer.jupyter.org,
 jupyter/notebook,package,Jupyter Frontends,PYPI:notebook,29033458,3032,,,,,executes untrusted user code in kernels and serves notebook web interface
 jupyter/notebook_shim,package,Jupyter Frontends,PYPI:notebook-shim,29220966,4501,,,,,
 jupyter/papyri,package,Software Steering Council,PYPI:papyri,56,0,,,,,
-jupyter/pr-triage-board-bot,tooling,JupyterHub and Binder,,,,,,1,,
+jupyter/pr-triage-board-bot,tooling,JupyterHub and Binder,,,,,,2,,
 jupyter/practice,documentation,Executive Council,,,,,,,,
 jupyter/roadmap,documentation,Executive Council,,,,,,,,
 jupyter/schema,package,Jupyter Foundations and Standards,,,,,,,schema.jupyter.org,
@@ -220,7 +220,7 @@ jupyter/sphinxcontrib_github_alt,package,Software Steering Council,PYPI:sphinxco
 jupyter/surveys,documentation,Executive Council,,,,,,,jupyter.github.io/surveys,
 jupyter/team-compass-template,tooling,Executive Council,,,,,,,,
 jupyter/telemetry,package,Jupyter Server,PYPI:jupyter-telemetry,34764,27,,,,,
-jupyter/terminado,package,Jupyter Server,PYPI:terminado,32802670,5282,,,,,executes untrusted terminal input received over websockets
+jupyter/terminado,package,Jupyter Server,PYPI:terminado,32374947,5282,,,,,executes untrusted terminal input received over websockets
 jupyter/testpath,package,Jupyter Kernels,PYPI:testpath,1438131,145,,,,,
 jupyter/try-jupyter,example,Jupyter Frontends,,,,,,,jupyter.org/try-jupyter,
 jupyter/try.jupyter.org,documentation,Jupyter Frontends,,,,,,,try.jupyter.org,
@@ -268,7 +268,7 @@ jupyterhealth/jupyterhealth.github.io,documentation,JupyterHub and Binder,,,,,,,
 jupyterhealth/jupyterhealth.org,documentation,JupyterHub and Binder,,,,,,,jupyterhealth.org,
 jupyterhealth/myst-site-article,documentation,JupyterHub and Binder,,,,,,,jupyterhealth.github.io/myst-site,
 jupyterhealth/myst-site-book,documentation,JupyterHub and Binder,,,,,,,jupyterhealth.github.io/myst-site,
-jupyterhealth/omh-shim,package,JupyterHub and Binder,PYPI:omh-shim,669,0,,,,,
+jupyterhealth/omh-shim,package,JupyterHub and Binder,PYPI:omh-shim,810,0,,,,,
 jupyterhealth/partner-client-docker,application,JupyterHub and Binder,,,,,,,,
 jupyterhealth/singleuser-image,package,JupyterHub and Binder,,,,,,,,runs code from users after authentication as single user servers
 jupyterhealth/sof-cgm-demo,application,JupyterHub and Binder,,,,,,,,authenticates SMART on FHIR launches and fetches patient health data
@@ -284,21 +284,21 @@ jupyterhub/autodoc-traits,package,JupyterHub and Binder,PYPI:autodoc-traits,2183
 jupyterhub/batchspawner,package,JupyterHub and Binder,PYPI:batchspawner,9374,5,,,,,
 jupyterhub/binder-billing,example,JupyterHub and Binder,,,,,,,,
 jupyterhub/binder-data,tooling,JupyterHub and Binder,,,,,,,binder-data website,
-jupyterhub/binderhub,application,JupyterHub and Binder,NPM:@jupyterhub/binderhub-client,334,1,docker.io/jupyterhub/k8s-binderhub,241593,,mybinder.org,
+jupyterhub/binderhub,application,JupyterHub and Binder,NPM:@jupyterhub/binderhub-client,334,1,docker.io/jupyterhub/k8s-binderhub,241606,,mybinder.org,
 jupyterhub/chartpress,tooling,JupyterHub and Binder,PYPI:chartpress,4866,0,,,,,
-jupyterhub/configurable-http-proxy,package,JupyterHub and Binder,NPM:configurable-http-proxy,41627,1,docker.io/jupyterhub/configurable-http-proxy,51219843,,,proxies HTTP/WebSocket traffic and manages routing rules via CLI/REST API
+jupyterhub/configurable-http-proxy,package,JupyterHub and Binder,NPM:configurable-http-proxy,41627,1,docker.io/jupyterhub/configurable-http-proxy,51221376,,,proxies HTTP/WebSocket traffic and manages routing rules via CLI/REST API
 jupyterhub/design,other,JupyterHub and Binder,,,,,,,,
 jupyterhub/docker-image-cleaner,package,JupyterHub and Binder,PYPI:docker-image-cleaner,55,0,quay.io/jupyterhub/docker-image-cleaner,,,,
 jupyterhub/dockerspawner,package,JupyterHub and Binder,PYPI:dockerspawner,49820,10,,,,,spawns per-user containers after authentication
 jupyterhub/escapism,package,JupyterHub and Binder,PYPI:escapism,216562,72,,,,,
 jupyterhub/firstuseauthenticator,package,JupyterHub and Binder,PYPI:jupyterhub-firstuseauthenticator,14146,0,,,,,authenticates users by letting them set passwords on first login
-jupyterhub/gh-scoped-creds,package,JupyterHub and Binder,PYPI:gh-scoped-creds,654,0,,,,,
+jupyterhub/gh-scoped-creds,package,JupyterHub and Binder,PYPI:gh-scoped-creds,750,0,,,,,
 jupyterhub/grafana-dashboards,tooling,JupyterHub and Binder,,,,,,,,
 jupyterhub/helm-chart,deployment,JupyterHub and Binder,,,,,,,hub.jupyter.org/helm-chart/,
 jupyterhub/jupyter-remote-desktop-proxy,package,JupyterHub and Binder,PYPI:jupyter-remote-desktop-proxy,2424,0,quay.io/jupyterhub/jupyter-remote-desktop-proxy,,,,proxies VNC traffic and launches desktop environments for users
 jupyterhub/jupyter-rsession-proxy,package,JupyterHub and Binder,PYPI:jupyter-rsession-proxy,7005,1,,,,,"proxies RStudio sessions within Jupyter, handling network traffic between users and RStudio servers"
 jupyterhub/jupyter-server-proxy,package,JupyterHub and Binder,PYPI:jupyter-server-proxy,388202,196,,,,,proxies web services and provides authenticated web access
-jupyterhub/jupyterhub,application,JupyterHub and Binder,PYPI:jupyterhub,383431,157,docker.io/jupyterhub/jupyterhub,7544432,,,"authenticates users, proxies traffic, and spawns notebook servers"
+jupyterhub/jupyterhub,application,JupyterHub and Binder,PYPI:jupyterhub,383431,157,docker.io/jupyterhub/jupyterhub,7548083,,,"authenticates users, proxies traffic, and spawns notebook servers"
 jupyterhub/jupyterhub-container-images,application,JupyterHub and Binder,,,,,,,,
 jupyterhub/jupyterhub-deploy-docker,deployment,JupyterHub and Binder,,,,,,,,
 jupyterhub/jupyterhub-deploy-hpc,example,JupyterHub and Binder,,,,,,,,
@@ -306,15 +306,15 @@ jupyterhub/jupyterhub-deploy-teaching,deployment,JupyterHub and Binder,,,,,,,,
 jupyterhub/jupyterhub-idle-culler,package,JupyterHub and Binder,PYPI:jupyterhub-idle-culler,25717,0,,,,,
 jupyterhub/jupyterhub-on-hadoop,documentation,JupyterHub and Binder,,,,,,,,
 jupyterhub/jupyterhub-python-repo-template,tooling,JupyterHub and Binder,,,,,,,,
-jupyterhub/jupyterhub-sphinx-theme,package,JupyterHub and Binder,PYPI:jupyterhub-sphinx-theme,376,0,,,,,
+jupyterhub/jupyterhub-sphinx-theme,package,JupyterHub and Binder,PYPI:jupyterhub-sphinx-theme,410,0,,,,,
 jupyterhub/jupyterhub-the-hard-way,documentation,JupyterHub and Binder,,,,,,,,
 jupyterhub/jupyterhub.github.io,documentation,JupyterHub and Binder,,,,,,,hub.jupyter.org landing page,
 jupyterhub/kerberosauthenticator,package,JupyterHub and Binder,PYPI:jupyterhub-kerberosauthenticator,282,0,,,,,authenticates users for JupyterHub via Kerberos
 jupyterhub/kubespawner,package,JupyterHub and Binder,PYPI:jupyterhub-kubespawner,31693,6,,,,,
-jupyterhub/ldapauthenticator,package,JupyterHub and Binder,PYPI:jupyterhub-ldapauthenticator,7460,0,,,,,authenticates users against LDAP for JupyterHub
+jupyterhub/ldapauthenticator,package,JupyterHub and Binder,PYPI:jupyterhub-ldapauthenticator,7726,0,,,,,authenticates users against LDAP for JupyterHub
 jupyterhub/ltiauthenticator,package,JupyterHub and Binder,PYPI:jupyterhub-ltiauthenticator,2404,0,,,,,authenticates users and authorizes JupyterHub access via LTI
 jupyterhub/mybinder-tools,tooling,JupyterHub and Binder,,,,,,,,
-jupyterhub/mybinder.org-deploy,deployment,JupyterHub and Binder,,,,docker.io/jupyterhub/mybinder.org-minesweeper,19507,,mybinder.org,
+jupyterhub/mybinder.org-deploy,deployment,JupyterHub and Binder,,,,docker.io/jupyterhub/mybinder.org-minesweeper,19509,,mybinder.org,
 jupyterhub/mybinder.org-user-guide,documentation,JupyterHub and Binder,,,,,,,,
 jupyterhub/nativeauthenticator,package,JupyterHub and Binder,PYPI:jupyterhub-nativeauthenticator,9415,1,,,,,authenticates users and manages signup for JupyterHub
 jupyterhub/nbgitpuller,package,JupyterHub and Binder,PYPI:nbgitpuller,15206,6,,,,,executes git pull operations triggered by user-provided URLs on a Jupyter server
@@ -337,11 +337,11 @@ jupyterhub/the-littlest-jupyterhub,package,JupyterHub and Binder,,,,,,,,
 jupyterhub/tmpauthenticator,package,JupyterHub and Binder,PYPI:jupyterhub-tmpauthenticator,3033,0,,,,,authenticates users by granting temporary accounts without login and spawns notebook servers
 jupyterhub/traefik-proxy,package,JupyterHub and Binder,PYPI:jupyterhub-traefik-proxy,5968,1,,,,,
 jupyterhub/wrapspawner,package,JupyterHub and Binder,PYPI:wrapspawner,719,0,,,,,
-jupyterhub/zero-to-jupyterhub-k8s,deployment,JupyterHub and Binder,,,,docker.io/jupyterhub/k8s-hub,124161464,,JupyterHub on Kubernetes,authenticates users and spawns their notebook servers via JupyterHub
+jupyterhub/zero-to-jupyterhub-k8s,deployment,JupyterHub and Binder,,,,docker.io/jupyterhub/k8s-hub,124163268,,JupyterHub on Kubernetes,authenticates users and spawns their notebook servers via JupyterHub
 jupyterlab/.github,documentation,Jupyter Frontends,,,,,,,,
 jupyterlab/assets,documentation,Jupyter Frontends,,,,,,,jupyterlab.github.io/assets site,
 jupyterlab/benchmarks,tooling,Jupyter Frontends,,,,,,,,
-jupyterlab/eslint-plugin,package,Jupyter Frontends,NPM:@jupyter/eslint-plugin,52056,0,,,,,
+jupyterlab/eslint-plugin,package,Jupyter Frontends,NPM:@jupyter/eslint-plugin,47769,0,,,,,
 jupyterlab/extension-cookiecutter-js,tooling,Jupyter Frontends,,,,,,,,
 jupyterlab/extension-cookiecutter-ts,tooling,Jupyter Frontends,,,,,,,,
 jupyterlab/extension-examples,example,Jupyter Frontends,PYPI:jupyterlab-examples-hello-world,22,0,,,,,
@@ -352,7 +352,7 @@ jupyterlab/hatch-nodejs-version,package,Jupyter Frontends,PYPI:hatch-nodejs-vers
 jupyterlab/jupyter-ai,package,Jupyter Frontends,PYPI:jupyter-ai,65706,8,,,,,executes untrusted AI agent code via MCP server and permission system
 jupyterlab/jupyter-ai-lite,package,Jupyter Frontends,PYPI:jupyter-ai-agent-lite,1925,6,,,,,
 jupyterlab/jupyter-builder,tooling,Jupyter Frontends,PYPI:jupyter-builder,21519171,3970,,,16,,
-jupyterlab/jupyter-chat,package,Jupyter Frontends,PYPI:jupyterlab-chat,34451,24,,,,,
+jupyterlab/jupyter-chat,package,Jupyter Frontends,PYPI:jupyterlab-chat,35660,24,,,,,
 jupyterlab/jupyter-collaboration,package,Jupyter Frontends,PYPI:jupyter-server-ydoc,674496,34,,,,,
 jupyterlab/jupyter-renderers,package,Jupyter Frontends,NPM:@jupyterlab/mathjax2-extension,13607,4,,,,,
 jupyterlab/jupytercon-jupyterlab-training,documentation,Jupyter Frontends,,,,,,,,
@@ -368,14 +368,14 @@ jupyterlab/jupyterlab-latex,package,Jupyter Frontends,PYPI:jupyterlab-latex,1631
 jupyterlab/jupyterlab-media,documentation,Jupyter Frontends,,,,,,,jupyterlab.github.io/jupyterlab-media,
 jupyterlab/jupyterlab-probot,tooling,Jupyter Frontends,,,,,,,,Processes GitHub webhook events and takes actions on repositories based on configuration.
 jupyterlab/jupyterlab-translate,package,Jupyter Frontends,PYPI:jupyterlab-translate,3116,0,,,,,
-jupyterlab/jupyterlab_apod,package,Jupyter Frontends,PYPI:jupyterlab-apod,190,0,,,,,
+jupyterlab/jupyterlab_apod,package,Jupyter Frontends,PYPI:jupyterlab-apod,94,0,,,,,
 jupyterlab/jupyterlab_pygments,package,Jupyter Frontends,PYPI:jupyterlab-pygments,64635671,6344,,,,,
-jupyterlab/jupyterlab_server,package,Jupyter Frontends,PYPI:jupyterlab-server,30440283,4377,,,,,
+jupyterlab/jupyterlab_server,package,Jupyter Frontends,PYPI:jupyterlab-server,30065056,4377,,,,,
 jupyterlab/language-pack-cookiecutter,tooling,Jupyter Frontends,,,,,,,,
 jupyterlab/language-packs,package,Jupyter Frontends,PYPI:jupyterlab-language-pack-zh-CN,9399,4,,,,,
 jupyterlab/lumino,package,Jupyter Frontends,NPM:@lumino/coreutils,1216823,1509,,,,,
 jupyterlab/maintainer-tools,tooling,Jupyter Frontends,,,,,,69,,
-jupyterlab/plugin-playground,package,Jupyter Frontends,PYPI:jupyterlab-plugin-playground,78,0,,,,,
+jupyterlab/plugin-playground,package,Jupyter Frontends,NPM:@jupyterlab/plugin-playground,130,0,,,,,
 jupyterlab/pull-requests,package,Jupyter Frontends,NPM:@jupyterlab/pullrequests,94,0,,,,,
 jupyterlab/pytest-check-links,package,Jupyter Frontends,PYPI:pytest-check-links,20938,1,,,,,
 jupyterlab/richoutput-js,package,Jupyter Frontends,,,,,,,,
@@ -389,11 +389,11 @@ jupyterlite/.github,documentation,Jupyter Frontends,,,,,,,,
 jupyterlite/cockle,package,Jupyter Frontends,NPM:@jupyterlite/cockle,4276,3,,,,jupyterlite.github.io/cockle,
 jupyterlite/demo,example,Jupyter Frontends,,,,,,,jupyterlite.github.io/demo,
 jupyterlite/echo-kernel,package,Jupyter Frontends,NPM:@jupyterlite/echo-kernel,74,0,,,,,
-jupyterlite/javascript-kernel,package,Jupyter Frontends,NPM:@jupyterlite/javascript-kernel,2563,3,,,,,
+jupyterlite/javascript-kernel,package,Jupyter Frontends,NPM:@jupyterlite/javascript-kernel,2746,3,,,,,
 jupyterlite/jupyterlab-webrtc-docprovider,package,Jupyter Frontends,NPM:@jupyterlite/webrtc-docprovider,63,0,,,,,executes untrusted collaboration messages from peers over WebRTC
 jupyterlite/jupyterlite,package,Jupyter Frontends,PYPI:jupyterlite-core,72086,22,,,,,
 jupyterlite/jupyterlite-lsp,package,Jupyter Frontends,,,,,,,,
-jupyterlite/jupyterlite-sphinx,package,Jupyter Frontends,PYPI:jupyterlite-sphinx,15609,0,,,,,
+jupyterlite/jupyterlite-sphinx,package,Jupyter Frontends,PYPI:jupyterlite-sphinx,16188,0,,,,,
 jupyterlite/litegitpuller,package,Jupyter Frontends,NPM:@jupyterlite/litegitpuller,95,0,,,,,
 jupyterlite/p5-kernel,package,Jupyter Frontends,PYPI:jupyterlite-p5-kernel,1423,1,,,,,
 jupyterlite/pyodide-kernel,package,Jupyter Frontends,PYPI:jupyterlite-pyodide-kernel,58093,8,,,,,
@@ -404,7 +404,7 @@ jupyterlite/wasm_lua,example,Jupyter Frontends,,,,,,,,
 jupyterlite/xeus,package,Jupyter Frontends,PYPI:jupyterlite-xeus,4658,2,,,,,
 jupyterlite/xeus-lite-demo,example,Jupyter Frontends,,,,,,,GitHub Pages site,
 voila-dashboards/.github,documentation,Voila,,,,,,,,
-voila-dashboards/hotpot_km,package,Voila,PYPI:hotpot-km,39,0,,,,,
+voila-dashboards/hotpot_km,package,Voila,PYPI:hotpot-km,56,0,,,,,
 voila-dashboards/tljh-voila-gallery,package,Voila,,,,,,,,
 voila-dashboards/voici,package,Voila,PYPI:voici-core,700,1,,,,,
 voila-dashboards/voici-demo,example,Voila,,,,,,,voila-dashboards.github.io/voici-demo,

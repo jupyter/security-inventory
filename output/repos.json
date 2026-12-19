@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-18",
+  "fetched_on": "2026-12-19",
   "orgs": [
     "binder-examples",
     "binderhub-ci-repos",
@@ -1038,7 +1038,7 @@
       "description": "The backend—i.e. core services, APIs, and REST endpoints—to Jupyter web applications.",
       "is_fork": false,
       "owner": "Jupyter Server",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyter-server/jupyter_server_fileid",
@@ -1380,7 +1380,7 @@
       "description": "Jupyter kernel for GNU Octave",
       "is_fork": false,
       "owner": "Jupyter Kernels",
-      "ci": null
+      "ci": "success"
     },
     {
       "full_name": "jupyter-xeus/xeus-python",
@@ -1821,7 +1821,7 @@
       "description": "Jupyter Notebook Conversion",
       "is_fork": false,
       "owner": "Software Steering Council",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyter/nbconvert-examples",
@@ -1911,7 +1911,7 @@
       "description": null,
       "is_fork": false,
       "owner": "Software Steering Council",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyter/pr-triage-board-bot",
@@ -2865,7 +2865,7 @@
       "description": "Deployment config files for mybinder.org",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyterhub/mybinder.org-user-guide",
@@ -2973,7 +2973,7 @@
       "description": "Turn repositories into Jupyter-enabled Docker images",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyterhub/repo2docker-action",
@@ -3072,7 +3072,7 @@
       "description": "Helm Chart & Documentation for deploying JupyterHub on Kubernetes",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/.github",
