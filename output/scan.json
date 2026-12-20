@@ -3002,11 +3002,11 @@
     "security_policy": null
   },
   "jupyter-book/myst-theme": {
-    "head": "ee6252a8affa48fb100209b39036055d3c945b7c",
-    "last_commit": "2026-12-17",
-    "n_files": 493,
+    "head": "657480f111242bfbd02950bfa9ae6d75e603d9cb",
+    "last_commit": "2026-12-19",
+    "n_files": 494,
     "file_types": {
-      "docs": 87,
+      "docs": 88,
       "config": 70,
       "code": 280,
       "other": 18,
@@ -9250,16 +9250,16 @@
     "security_policy": null
   },
   "jupyter/papyri": {
-    "head": "9aa4cf83b2847abfa579283aea4b35f3b36419a8",
-    "last_commit": "2026-12-18",
-    "n_files": 363,
+    "head": "4c80430d16a790cded5e0f425070fa86b775d015",
+    "last_commit": "2026-12-19",
+    "n_files": 378,
     "file_types": {
-      "other": 57,
+      "other": 63,
       "config": 37,
       "docs": 29,
       "media": 19,
-      "code": 217,
-      "web": 4
+      "code": 225,
+      "web": 5
     },
     "packages": [
       {
@@ -9476,8 +9476,8 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "6505a1f30eadd049583709c745f3cfd85ff40f18",
-    "last_commit": "2026-12-18",
+    "head": "bd4ffc7e5d55c48ca5239a9326fe1b270f69ecce",
+    "last_commit": "2026-12-19",
     "n_files": 73,
     "file_types": {
       "config": 17,

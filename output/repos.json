@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-19",
+  "fetched_on": "2026-12-20",
   "orgs": [
     "binder-examples",
     "binderhub-ci-repos",
@@ -804,7 +804,7 @@
       "description": "MyST Enhancement Proposals (MEPs)",
       "is_fork": false,
       "owner": "Jupyter Book",
-      "ci": "success"
+      "ci": null
     },
     {
       "full_name": "jupyter-book/myst-theme",
