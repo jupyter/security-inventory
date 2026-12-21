@@ -1088,5 +1088,17 @@
       "packages": 279,
       "trusted": 241
     }
+  },
+  "2026-12-21": {
+    "pypi": {
+      "attested": 75,
+      "packages": 227,
+      "token": 17
+    },
+    "npm": {
+      "attested": 246,
+      "packages": 279,
+      "trusted": 241
+    }
   }
 }

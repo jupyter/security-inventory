@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-20",
+  "fetched_on": "2026-12-21",
   "orgs": [
     "binder-examples",
     "binderhub-ci-repos",
@@ -1587,7 +1587,7 @@
       "description": "Ready-to-run Docker images containing Jupyter applications",
       "is_fork": false,
       "owner": "Software Steering Council",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyter/docs-team-compass",

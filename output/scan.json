@@ -7419,8 +7419,8 @@
     "security_policy": null
   },
   "jupyter/docker-stacks": {
-    "head": "96f61c4e4d818bbf5692bcd2dd95a507599ed394",
-    "last_commit": "2026-12-15",
+    "head": "1e0011b51414584c661b19416f390a6a5e51bfb0",
+    "last_commit": "2026-12-20",
     "n_files": 312,
     "file_types": {
       "other": 59,
@@ -7461,9 +7461,9 @@
       "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
       "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
       "anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56",
-      "cargo-bins/cargo-binstall@4d49f1d1ac88532b821c23d8f99c7ead3753d536",
+      "cargo-bins/cargo-binstall@61bf47cba4e290bf1ba43faad383b29f44f7e5c6",
       "christian-korneck/update-container-description-action@d36005551adeaba9698d8d67a296bd16fa91f8e8",
-      "github/codeql-action@819595899d1cfe1cc8699600736abce75d59edb3",
+      "github/codeql-action@536ab0cf61cdc964bbc218ac93b5274e7c297b2c",
       "ossf/scorecard-action@23f22cd43608bae7a1f1fa2603d7314dee9538a5",
       "sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab",
       "stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6"
@@ -9476,8 +9476,8 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "bd4ffc7e5d55c48ca5239a9326fe1b270f69ecce",
-    "last_commit": "2026-12-19",
+    "head": "63442054e6267bb3ccec98c4af930b18540cc081",
+    "last_commit": "2026-12-20",
     "n_files": 73,
     "file_types": {
       "config": 17,
@@ -13712,8 +13712,8 @@
     "security_policy": null
   },
   "jupyterhub/mybinder.org-deploy": {
-    "head": "ea26e56c4c7107ee5d1f489dd3765335d71706a8",
-    "last_commit": "2026-12-19",
+    "head": "42f9dfe9cc8b9080219135d041b8c91844b6ea3c",
+    "last_commit": "2026-12-20",
     "n_files": 315,
     "file_types": {
       "other": 42,
