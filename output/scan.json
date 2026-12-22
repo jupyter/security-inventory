@@ -6743,8 +6743,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-r": {
-    "head": "747f9341a454f573a894810167657e294d39994f",
-    "last_commit": "2026-12-18",
+    "head": "e720ce88f9a511e8b92115347f034ec921716c9d",
+    "last_commit": "2026-12-21",
     "n_files": 160,
     "file_types": {
       "docs": 14,
@@ -7928,8 +7928,8 @@
     "security_policy": null
   },
   "jupyter/jupyter.github.io": {
-    "head": "7f2a0c3f8a3b9d6f6f0dad099bdf25c0e2738f11",
-    "last_commit": "2026-12-09",
+    "head": "561df8fc21979f61f9dcfee6da4cb6c319730f3d",
+    "last_commit": "2026-12-21",
     "n_files": 335,
     "file_types": {
       "media": 240,
@@ -8079,8 +8079,8 @@
     "security_policy": null
   },
   "jupyter/jupyter_core": {
-    "head": "4a74d771a213c08e45edc604d49201ded8917dd5",
-    "last_commit": "2026-12-09",
+    "head": "c68dbfd922a0e22966cecef4c5140a2a5e54e663",
+    "last_commit": "2026-12-21",
     "n_files": 65,
     "file_types": {
       "other": 8,
@@ -9476,8 +9476,8 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "63442054e6267bb3ccec98c4af930b18540cc081",
-    "last_commit": "2026-12-20",
+    "head": "f27894634ac404dbd07268ed8f9369a76e0ddcda",
+    "last_commit": "2026-12-21",
     "n_files": 73,
     "file_types": {
       "config": 17,
@@ -11206,14 +11206,14 @@
     "security_policy": null
   },
   "jupyterhealth/jupyterhealth-exchange": {
-    "head": "d10159c49609d8246a2508a6492eb5ab3e6aedee",
-    "last_commit": "2026-12-15",
-    "n_files": 965,
+    "head": "7a520411853fb150f86e18d3a82573ef7b00321b",
+    "last_commit": "2026-12-21",
+    "n_files": 1011,
     "file_types": {
       "other": 14,
       "config": 541,
       "docs": 13,
-      "code": 321,
+      "code": 367,
       "web": 62,
       "media": 14
     },
@@ -13712,13 +13712,13 @@
     "security_policy": null
   },
   "jupyterhub/mybinder.org-deploy": {
-    "head": "42f9dfe9cc8b9080219135d041b8c91844b6ea3c",
-    "last_commit": "2026-12-20",
-    "n_files": 315,
+    "head": "f25dfffc04218a542f8a13d887e7d3d3876034fc",
+    "last_commit": "2026-12-21",
+    "n_files": 321,
     "file_types": {
       "other": 42,
-      "docs": 70,
-      "config": 142,
+      "docs": 71,
+      "config": 147,
       "code": 37,
       "media": 13,
       "web": 8,
@@ -14545,8 +14545,8 @@
     "security_policy": null
   },
   "jupyterhub/systemdspawner": {
-    "head": "2f55f5962f355281f73f421c97ff4b34ac89ba20",
-    "last_commit": "2026-12-18",
+    "head": "708292978b1594e2dd79e0fed374da3a63af33fd",
+    "last_commit": "2026-12-21",
     "n_files": 21,
     "file_types": {
       "other": 4,
@@ -15733,8 +15733,8 @@
     "security_policy": null
   },
   "jupyterlab/extension-template": {
-    "head": "c11b36056477806a4c28fae5e2810489af59e40f",
-    "last_commit": "2026-11-18",
+    "head": "9215f5f0e39c1b2fe78495d7c09f8bf7d5331561",
+    "last_commit": "2026-12-21",
     "n_files": 56,
     "file_types": {
       "config": 9,
@@ -16636,8 +16636,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab": {
-    "head": "9007ee13c20c619ab009623f00d576ced10a6f8f",
-    "last_commit": "2026-12-18",
+    "head": "9ae268ffc733aba7470b60bcd877e68e35c68354",
+    "last_commit": "2026-12-21",
     "n_files": 3166,
     "file_types": {
       "config": 611,
@@ -19689,14 +19689,14 @@
     "security_policy": null
   },
   "jupyterlite/jupyterlite": {
-    "head": "229465321086cbdbb421303f6eb3e0cb8a74180a",
-    "last_commit": "2026-12-15",
-    "n_files": 510,
+    "head": "9b18b0d1e6acec3a4c2d5f575a42e3ef2f30946c",
+    "last_commit": "2026-12-21",
+    "n_files": 511,
     "file_types": {
       "config": 93,
       "docs": 71,
       "other": 14,
-      "code": 168,
+      "code": 169,
       "media": 82,
       "notebook": 43,
       "web": 37,
@@ -19999,8 +19999,8 @@
     "security_policy": null
   },
   "jupyterlite/litegitpuller": {
-    "head": "9919687b0e8aa8030358ac209b2a40291662d55f",
-    "last_commit": "2026-11-12",
+    "head": "720ead86daa4c7f4ca4837c929d6e4ded54eb899",
+    "last_commit": "2026-12-21",
     "n_files": 44,
     "file_types": {
       "config": 20,
@@ -20022,7 +20022,7 @@
         "name": "litegitpuller",
         "path": "pyproject.toml",
         "in_test_or_example_folder": false,
-        "requires_python": ">=3.8"
+        "requires_python": ">=3.11"
       }
     ],
     "workflows": {
@@ -20046,7 +20046,7 @@
       "pull_request_target": {
         ".github/workflows/binder-on-pr.yml": false
       },
-      "tested_python": "3.9",
+      "tested_python": "3.13",
       "disabled": []
     },
     "uses": [

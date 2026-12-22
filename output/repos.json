@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-21",
+  "fetched_on": "2026-12-22",
   "orgs": [
     "binder-examples",
     "binderhub-ci-repos",
@@ -2865,7 +2865,7 @@
       "description": "Deployment config files for mybinder.org",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyterhub/mybinder.org-user-guide",
@@ -3252,7 +3252,7 @@
       "description": "JupyterLab computational environment.",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyterlab/jupyterlab-commenting",
@@ -3558,7 +3558,7 @@
       "description": "Wasm powered Jupyter running in the browser 💡",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyterlite/jupyterlite-lsp",
@@ -3585,7 +3585,7 @@
       "description": "nbgitpuller in JupyterLite",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyterlite/p5-kernel",
