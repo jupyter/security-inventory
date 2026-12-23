@@ -2094,6 +2094,31 @@
     "readme": null,
     "security_policy": null
   },
+  "jupyter-book/2027_JCW_shaping_future": {
+    "head": "3e5004e470c0a51e6f2e53ab0285b5c98a3b44ff",
+    "last_commit": "2026-12-22",
+    "n_files": 3,
+    "file_types": {
+      "other": 1,
+      "docs": 1,
+      "media": 1
+    },
+    "packages": [],
+    "workflows": {
+      "count": 0,
+      "triggers": [],
+      "secrets": [],
+      "publishes": [],
+      "pull_request_target": {},
+      "tested_python": null
+    },
+    "uses": [],
+    "images": [],
+    "build_requires": [],
+    "mentions": {},
+    "readme": "# Shaping the Future of Jupyter Book & MyST: Roadmapping and Technical Development\n\n## Jupyter Community Workshop 2027\n\nThis is a workshop series comprising **one in-person workshop with hybrid sessions in March** and **two online workshops in September**. The information below relates to the first, in-person workshop.\n\nDates: March 16-18, 2027 (tentative) \n\nVenue: [Berkeley Institute for Data Science (BIDS)](https://bids.berkeley.edu/) \n(details coming soon!)\n\n---\n\nIn this page, you will find: \n\n- [Workshop Rationale and Aims](#workshop-rationale-and-aims)\n- [Program](#program)\n\n---\n\n## Workshop Rationale and Aims\n\nJupyter Book, an official subproject of Project Jupyter, is the most widely-used fully open source tools for communicating with computational narratives, with over 17,000 publications via GitHub. Over the past few years, it has undergone several **significant changes**, including the transition to the **MyST document engine** (under development by the same team), a renewal of the **core development team**, and, more recently, the adoption of a **sprint-based development process**. Beyond the tool and team changes, the way our users work is also evolving rapidly. Researchers and educators are increasingly integrating large language models into their workflows, reshaping how computational content is **written, reviewed, read, and reused**. With so many crucial changes on various fronts, there is a **strong need to bring the community together and discuss future directions and priorities**. We identified a Jupyter Community Workshop as the ideal setting, where we can combine open discussions with hands-on work. \n\nOur **goals** for the workshop are to:  \n1.  Define a **pragmatic roadmap**, defining our direction and setting priorities \n2. Gather **user feedback** to better understand community needs and expectations\n3. Run **hands-on sessions** to explore and prototype potential changes on site\n\n\n\n## Program\n\nTentative program:\n![workshop_program](./figures/WS1_program.png)\n\n---\n\n## More information coming soon!",
+    "security_policy": null
+  },
   "jupyter-book/blog": {
     "head": "29f4fa3fb560c5a4a14a6ddc7c83d572e544cf76",
     "last_commit": "2026-11-19",
@@ -4734,8 +4759,8 @@
     "security_policy": null
   },
   "jupyter-server/jupyter_ydoc": {
-    "head": "50fd7eaae4d7992068f2b02016144e54a8aa7adb",
-    "last_commit": "2026-12-15",
+    "head": "9ecd33799b2cc96761397e36b55ed6569d23761b",
+    "last_commit": "2026-12-22",
     "n_files": 76,
     "file_types": {
       "config": 22,
@@ -4811,8 +4836,8 @@
     "security_policy": null
   },
   "jupyter-server/jupyverse": {
-    "head": "d0db5f24f3d44a55f3ac924a54eddac329c4121e",
-    "last_commit": "2026-12-18",
+    "head": "f0ea179643e4f6d282d2a4deb439f361951deade",
+    "last_commit": "2026-12-22",
     "n_files": 403,
     "file_types": {
       "config": 53,
@@ -6743,15 +6768,15 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-r": {
-    "head": "e720ce88f9a511e8b92115347f034ec921716c9d",
-    "last_commit": "2026-12-21",
-    "n_files": 160,
+    "head": "f2c75ebe06a6fb15da3052982e55bc3c5d5e6e9e",
+    "last_commit": "2026-12-22",
+    "n_files": 175,
     "file_types": {
-      "docs": 14,
+      "docs": 18,
       "config": 14,
       "other": 7,
       "media": 8,
-      "code": 114,
+      "code": 125,
       "web": 1,
       "notebook": 2
     },
@@ -6781,7 +6806,7 @@
     "images": [],
     "build_requires": [],
     "mentions": {},
-    "readme": "# ![xeus-r](docs/source/xeus-logo.svg)\n\n[![Build Status](https://github.com/jupyter-xeus/xeus-r/actions/workflows/main.yml/badge.svg)](https://github.com/jupyter-xeus/xeus-r/actions/workflows/main.yml)\n[![Documentation Status](http://readthedocs.org/projects/xeus-r/badge/?version=latest)](https://xeus-r.readthedocs.io/en/latest/?badge=latest)\n[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jupyter-xeus/xeus-r/main?urlpath=/lab/tree/notebooks/xeus-r.ipynb)\n[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyter-xeus.github.io/xeus-r/)\n[![Zulip](https://img.shields.io/badge/social_chat-zulip-blue.svg)](https://jupyter.zulipchat.com/#narrow/channel/539737-Jupyter-Kernels)\n\n`xeus-r` is a Jupyter kernel for the R programming language.\n\n## Install with Pixi\n\n[Install Pixi](https://pixi.sh/latest/installation/), then run these commands\nfrom the directory where you want to keep your notebooks:\n\n```bash\npixi init --channel conda-forge xeus-r-notebooks\ncd xeus-r-notebooks\npixi add xeus-r jupyterlab\npixi run jupyter lab\n```\n\n## Install with mamba\n\nxeus-r is packaged on conda-forge for Linux, macOS and Windows. Create an\nenvironment with xeus-r and JupyterLab, then start JupyterLab:\n\n```bash\nmamba create -n xeus-r -c conda-forge xeus-r jupyterlab\nmamba activate xeus-r\njupyter lab\n```\n\n`conda` accepts the same commands.\n\n## Use xeus-r\n\nCreate a notebook and select the xr kernel, which is listed with your R\nversion, for example **R 4.5 (xr)**. To try xeus-r without a\nlocal install, open [JupyterLite](https://jupyter-xeus.github.io/xeus-r/)\nor use the Binder badge above.\n\n## Develop with Pixi\n\nRun these commands from the root of your xeus-r checkout, on Linux or\nmacOS. Pixi installs the environments each command needs from\n`pixi.lock` the first time.\n\n| Command | What it does |\n| --- | --- |\n| `pixi run build` | Build the kernel and install it in the Pixi environment. |\n| `pixi run test` | Run all the native tests: C++, kernel and R runtime. |\n| `pixi run lab` | Open the [manual-testing notebook](notebooks/manual-testing.ipynb) in JupyterLab with the kernel you built. |\n| `pixi run validate` | Build and test the native and WebAssembly kernels. Add `--native` or `--wasm` to check one of them. |\n| `pixi run format` | Format the kernel's R code with Air. |\n\n`pixi run build` formats the R code before building. Commit the files it\nchanges: CI fails when they are out of date.\n\n`pixi run build` reuses the existing CMa",
+    "readme": "# ![xeus-r](docs/source/xeus-logo.svg)\n\n[![Build Status](https://github.com/jupyter-xeus/xeus-r/actions/workflows/main.yml/badge.svg)](https://github.com/jupyter-xeus/xeus-r/actions/workflows/main.yml)\n[![Documentation Status](http://readthedocs.org/projects/xeus-r/badge/?version=latest)](https://xeus-r.readthedocs.io/en/latest/?badge=latest)\n[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/jupyter-xeus/xeus-r/main?urlpath=/lab/tree/notebooks/xeus-r.ipynb)\n[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyter-xeus.github.io/xeus-r/)\n[![Zulip](https://img.shields.io/badge/social_chat-zulip-blue.svg)](https://jupyter.zulipchat.com/#narrow/channel/539737-Jupyter-Kernels)\n\n`xeus-r` is a Jupyter kernel for the R programming language.\n\n## Install with Pixi\n\n[Install Pixi](https://pixi.sh/latest/installation/), then run these commands\nfrom the directory where you want to keep your notebooks:\n\n```bash\npixi init --channel conda-forge xeus-r-notebooks\ncd xeus-r-notebooks\npixi add xeus-r jupyterlab\npixi run jupyter lab\n```\n\n## Install with mamba\n\nxeus-r is packaged on conda-forge for Linux, macOS and Windows. Create an\nenvironment with xeus-r and JupyterLab, then start JupyterLab:\n\n```bash\nmamba create -n xeus-r -c conda-forge xeus-r jupyterlab\nmamba activate xeus-r\njupyter lab\n```\n\n`conda` accepts the same commands.\n\n## Use xeus-r\n\nCreate a notebook and select the xr kernel, which is listed with your R\nversion, for example **R 4.6 (xr)**. To try xeus-r without a\nlocal install, open [JupyterLite](https://jupyter-xeus.github.io/xeus-r/)\nor use the Binder badge above.\n\n## Develop with Pixi\n\nRun these commands from the root of your xeus-r checkout, on Linux or\nmacOS. Pixi installs the environments each command needs from\n`pixi.lock` the first time.\n\n| Command | What it does |\n| --- | --- |\n| `pixi run build` | Build the kernel and install it in the Pixi environment. |\n| `pixi run test` | Run all the native tests: C++, kernel and R runtime. |\n| `pixi run lab` | Open the [manual-testing notebook](notebooks/manual-testing.ipynb) in JupyterLab with the kernel you built. |\n| `pixi run validate` | Build and test the native and WebAssembly kernels. Add `--native` or `--wasm` to check one of them. |\n| `pixi run format` | Format the kernel's R code with Air. |\n\n`pixi run build` formats the R code before building. Commit the files it\nchanges: CI fails when they are out of date.\n\n`pixi run build` reuses the existing CMa",
     "security_policy": null
   },
   "jupyter-xeus/xeus-sql": {
@@ -7419,8 +7444,8 @@
     "security_policy": null
   },
   "jupyter/docker-stacks": {
-    "head": "1e0011b51414584c661b19416f390a6a5e51bfb0",
-    "last_commit": "2026-12-20",
+    "head": "b9ddbd74e6e453086a67dc913c4f6d82cc1da0d7",
+    "last_commit": "2026-12-22",
     "n_files": 312,
     "file_types": {
       "other": 59,
@@ -7678,8 +7703,8 @@
     "security_policy": null
   },
   "jupyter/governance": {
-    "head": "77c9227e0c88d8cfdb4787556aaf083d2cd3f9ea",
-    "last_commit": "2026-12-09",
+    "head": "8ae478ad7296413fdf906948b093d17cc1d1d669",
+    "last_commit": "2026-12-22",
     "n_files": 63,
     "file_types": {
       "docs": 45,
@@ -9476,8 +9501,8 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "f27894634ac404dbd07268ed8f9369a76e0ddcda",
-    "last_commit": "2026-12-21",
+    "head": "d4d27faa1e3ca233dd2d05bc2736e845045f1a8b",
+    "last_commit": "2026-12-22",
     "n_files": 73,
     "file_types": {
       "config": 17,
@@ -12148,8 +12173,8 @@
     "security_policy": null
   },
   "jupyterhub/binder-data": {
-    "head": "c66d69e6aa14a5edae56b9b874e0e8b93d31224f",
-    "last_commit": "2026-06-05",
+    "head": "f07a402fc4adc713735645df974356f4e83beb19",
+    "last_commit": "2026-12-21",
     "n_files": 13,
     "file_types": {
       "config": 4,
@@ -13712,8 +13737,8 @@
     "security_policy": null
   },
   "jupyterhub/mybinder.org-deploy": {
-    "head": "f25dfffc04218a542f8a13d887e7d3d3876034fc",
-    "last_commit": "2026-12-21",
+    "head": "c8e20afb8f527e776b2eeab8a0a845a9a860115c",
+    "last_commit": "2026-12-22",
     "n_files": 321,
     "file_types": {
       "other": 42,
@@ -16218,8 +16243,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-chat": {
-    "head": "ef57737337be4fc3799ff6db996eaba669090d86",
-    "last_commit": "2026-12-18",
+    "head": "a73aaaf25ae4c78072b28f4a2c7b64fc12e30c1c",
+    "last_commit": "2026-12-22",
     "n_files": 277,
     "file_types": {
       "config": 37,
@@ -17989,17 +18014,17 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab-media": {
-    "head": "dd7bae9ba2701a62d5bf3238b56a4e335ac9bff5",
-    "last_commit": "2026-12-17",
-    "n_files": 228,
+    "head": "8037eee312f081954fb0b9697a53c8cfe059fbdf",
+    "last_commit": "2026-12-22",
+    "n_files": 231,
     "file_types": {
-      "other": 57,
+      "other": 58,
       "code": 24,
       "config": 9,
       "docs": 10,
       "notebook": 10,
       "data": 8,
-      "media": 110
+      "media": 112
     },
     "packages": [],
     "workflows": {
@@ -19689,8 +19714,8 @@
     "security_policy": null
   },
   "jupyterlite/jupyterlite": {
-    "head": "9b18b0d1e6acec3a4c2d5f575a42e3ef2f30946c",
-    "last_commit": "2026-12-21",
+    "head": "6904c3e1a79a61d403f1812e2c4932f655057e79",
+    "last_commit": "2026-12-22",
     "n_files": 511,
     "file_types": {
       "config": 93,

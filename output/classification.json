@@ -3001,5 +3001,12 @@
     "deploys_live_service": "jupyterlab.github.io/jupyterlab-media",
     "security_boundary": null,
     "model": "deepseek-v4-pro"
+  },
+  "jupyter-book/2027_JCW_shaping_future": {
+    "rationale": "The repository contains only a README, LICENSE, and a workshop program image, with no code or CI workflows, indicating it is for workshop documentation.",
+    "kind": "documentation",
+    "deploys_live_service": null,
+    "security_boundary": null,
+    "model": "deepseek-v4-pro"
   }
 }
