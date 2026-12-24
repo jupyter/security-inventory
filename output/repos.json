@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-23",
+  "fetched_on": "2026-12-24",
   "orgs": [
     "binder-examples",
     "binderhub-ci-repos",
@@ -1398,7 +1398,7 @@
       "description": "Jupyter kernel for the Python programming language",
       "is_fork": false,
       "owner": "Jupyter Kernels",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "jupyter-xeus/xeus-python-shell",
@@ -3261,7 +3261,7 @@
       "description": "JupyterLab computational environment.",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/jupyterlab-commenting",

@@ -6622,15 +6622,15 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-python": {
-    "head": "47b7a9cb26b711b0e64a550371e0ffdd747d725c",
-    "last_commit": "2026-12-16",
-    "n_files": 102,
+    "head": "1c4862e1c5f9ae800e91b85140bb06280300a1a1",
+    "last_commit": "2026-12-23",
+    "n_files": 104,
     "file_types": {
       "config": 14,
       "other": 2,
       "docs": 13,
       "media": 24,
-      "code": 45,
+      "code": 47,
       "notebook": 3,
       "web": 1
     },
@@ -6768,8 +6768,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-r": {
-    "head": "f2c75ebe06a6fb15da3052982e55bc3c5d5e6e9e",
-    "last_commit": "2026-12-22",
+    "head": "0a232bd775ab3e23079a717c195e745b58429c63",
+    "last_commit": "2026-12-23",
     "n_files": 175,
     "file_types": {
       "docs": 18,
@@ -7703,8 +7703,8 @@
     "security_policy": null
   },
   "jupyter/governance": {
-    "head": "8ae478ad7296413fdf906948b093d17cc1d1d669",
-    "last_commit": "2026-12-22",
+    "head": "bfb3f8b6383cb86b8f047a5d666404875f83b68b",
+    "last_commit": "2026-12-23",
     "n_files": 63,
     "file_types": {
       "docs": 45,
@@ -9501,8 +9501,8 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "d4d27faa1e3ca233dd2d05bc2736e845045f1a8b",
-    "last_commit": "2026-12-22",
+    "head": "372f290e7b1538ed815785ead5d04d302cf9907b",
+    "last_commit": "2026-12-23",
     "n_files": 73,
     "file_types": {
       "config": 17,
@@ -12987,8 +12987,8 @@
     "security_policy": null
   },
   "jupyterhub/jupyterhub": {
-    "head": "c72fbfc482962d54647d1f34ee4db58eeede98b0",
-    "last_commit": "2026-12-17",
+    "head": "259db93aa4baa1eeaa10ee2eabe6bb151c5938f1",
+    "last_commit": "2026-12-23",
     "n_files": 440,
     "file_types": {
       "other": 18,
@@ -13737,8 +13737,8 @@
     "security_policy": null
   },
   "jupyterhub/mybinder.org-deploy": {
-    "head": "c8e20afb8f527e776b2eeab8a0a845a9a860115c",
-    "last_commit": "2026-12-22",
+    "head": "383a40f5f5ea8a7f0af333436f79affd587488e3",
+    "last_commit": "2026-12-23",
     "n_files": 321,
     "file_types": {
       "other": 42,
@@ -16243,14 +16243,14 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-chat": {
-    "head": "a73aaaf25ae4c78072b28f4a2c7b64fc12e30c1c",
-    "last_commit": "2026-12-22",
-    "n_files": 277,
+    "head": "0c9d5be622cf695986065db596cfa54a6f3f0512",
+    "last_commit": "2026-12-23",
+    "n_files": 281,
     "file_types": {
       "config": 37,
       "other": 11,
       "docs": 16,
-      "code": 177,
+      "code": 181,
       "notebook": 1,
       "web": 12,
       "media": 23
@@ -16661,14 +16661,14 @@
     "security_policy": null
   },
   "jupyterlab/jupyterlab": {
-    "head": "9ae268ffc733aba7470b60bcd877e68e35c68354",
-    "last_commit": "2026-12-21",
-    "n_files": 3166,
+    "head": "88e8203f85997960fa3f6f0a20b7eb7e6921bf49",
+    "last_commit": "2026-12-23",
+    "n_files": 3169,
     "file_types": {
       "config": 611,
       "other": 25,
       "docs": 186,
-      "code": 1430,
+      "code": 1433,
       "web": 259,
       "media": 620,
       "notebook": 35
@@ -19714,17 +19714,17 @@
     "security_policy": null
   },
   "jupyterlite/jupyterlite": {
-    "head": "6904c3e1a79a61d403f1812e2c4932f655057e79",
-    "last_commit": "2026-12-22",
-    "n_files": 511,
+    "head": "9d0816dfc5b59a5905ec971998616730ce4f579e",
+    "last_commit": "2026-12-23",
+    "n_files": 517,
     "file_types": {
       "config": 93,
-      "docs": 71,
+      "docs": 72,
       "other": 14,
-      "code": 169,
+      "code": 172,
       "media": 82,
       "notebook": 43,
-      "web": 37,
+      "web": 39,
       "data": 2
     },
     "packages": [
