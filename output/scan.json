@@ -1622,8 +1622,8 @@
     "security_policy": null
   },
   "ipython/ipython": {
-    "head": "667da8b0d54dc92a37e1a868350851f9bb6c4ed8",
-    "last_commit": "2026-12-17",
+    "head": "a81db90e7595cf7d77569088b7afcf9c1ca3d6a6",
+    "last_commit": "2026-12-24",
     "n_files": 511,
     "file_types": {
       "other": 18,
@@ -1665,7 +1665,6 @@
       "tested_python": "3.15"
     },
     "uses": [
-      "Carreau/upload-nightly-action@d678e6e11f595a07948665120f4997e5cccb44fd",
       "actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
       "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
       "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
@@ -1673,6 +1672,7 @@
       "codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5",
       "github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934",
       "pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086",
+      "scientific-python/upload-nightly-action@954100217d629ac11ad3e344e7dfe6488395e72c",
       "zulip/github-actions-zulip@f675f2b4eb2a95fae974215476dcb7ad8dfeff6b"
     ],
     "images": [],
@@ -6266,14 +6266,14 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus": {
-    "head": "d13b424d5aba3405756d860662b7427b15079b04",
-    "last_commit": "2026-12-10",
-    "n_files": 110,
+    "head": "038c5950c1577eee3a3895a1b8338186fe948613",
+    "last_commit": "2026-12-24",
+    "n_files": 111,
     "file_types": {
       "other": 6,
       "config": 8,
       "docs": 13,
-      "code": 68,
+      "code": 69,
       "web": 1,
       "media": 14
     },
@@ -6577,8 +6577,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-octave": {
-    "head": "9301d861e56e8b0e5c235f530ee6cd81d119aab2",
-    "last_commit": "2026-12-19",
+    "head": "bf42320d9afda01af18da63ef715dea5dc6ee8cd",
+    "last_commit": "2026-12-24",
     "n_files": 89,
     "file_types": {
       "docs": 11,
@@ -6622,8 +6622,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-python": {
-    "head": "1c4862e1c5f9ae800e91b85140bb06280300a1a1",
-    "last_commit": "2026-12-23",
+    "head": "2599122845583a5caa77dfa1b215df898b0d5d2c",
+    "last_commit": "2026-12-24",
     "n_files": 104,
     "file_types": {
       "config": 14,
@@ -9501,8 +9501,8 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "372f290e7b1538ed815785ead5d04d302cf9907b",
-    "last_commit": "2026-12-23",
+    "head": "6035e9069614005958dd5b1601b72d606da5abdd",
+    "last_commit": "2026-12-24",
     "n_files": 73,
     "file_types": {
       "config": 17,
@@ -11231,14 +11231,14 @@
     "security_policy": null
   },
   "jupyterhealth/jupyterhealth-exchange": {
-    "head": "7a520411853fb150f86e18d3a82573ef7b00321b",
-    "last_commit": "2026-12-21",
-    "n_files": 1011,
+    "head": "a67068cdafe6df4d73c94550aee9087b561869fa",
+    "last_commit": "2026-12-24",
+    "n_files": 1032,
     "file_types": {
       "other": 14,
       "config": 541,
-      "docs": 13,
-      "code": 367,
+      "docs": 14,
+      "code": 387,
       "web": 62,
       "media": 14
     },
