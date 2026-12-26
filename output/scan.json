@@ -1453,8 +1453,8 @@
     "security_policy": null
   },
   "ipython/ipykernel": {
-    "head": "8767fb999eed794e65cb0992cf2eeb44790a6316",
-    "last_commit": "2026-12-10",
+    "head": "5bd028c18b79e5b00dec312af3d91ebe5aa67078",
+    "last_commit": "2026-12-25",
     "n_files": 114,
     "file_types": {
       "other": 6,
@@ -1482,8 +1482,7 @@
         "workflow_dispatch"
       ],
       "secrets": [
-        "APP_PRIVATE_KEY",
-        "UPLOAD_TOKEN"
+        "APP_PRIVATE_KEY"
       ],
       "publishes": [
         "jupyter_releaser"
@@ -1497,7 +1496,7 @@
       "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
       "jupyter-server/jupyter_releaser@0af753d500ad508b30928ae9db05290c15579dc0",
       "jupyterlab/maintainer-tools@671111fac0b243881046be79ceaec7f7072f7089",
-      "scientific-python/upload-nightly-action@5a74a2a4ec19d7ab8b5317c1cdd356c150d92cd0",
+      "scientific-python/upload-nightly-action@954100217d629ac11ad3e344e7dfe6488395e72c",
       "zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1"
     ],
     "images": [],
@@ -6768,8 +6767,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-r": {
-    "head": "0a232bd775ab3e23079a717c195e745b58429c63",
-    "last_commit": "2026-12-23",
+    "head": "2d450f1a68d547212f16312fe72b087e5df8087d",
+    "last_commit": "2026-12-25",
     "n_files": 175,
     "file_types": {
       "docs": 18,
@@ -9275,15 +9274,15 @@
     "security_policy": null
   },
   "jupyter/papyri": {
-    "head": "4c80430d16a790cded5e0f425070fa86b775d015",
-    "last_commit": "2026-12-19",
-    "n_files": 378,
+    "head": "3e445958ce78ecdd4f601695be8a4c8df7654e5c",
+    "last_commit": "2026-12-25",
+    "n_files": 383,
     "file_types": {
       "other": 63,
       "config": 37,
       "docs": 29,
       "media": 19,
-      "code": 225,
+      "code": 230,
       "web": 5
     },
     "packages": [
@@ -9501,8 +9500,8 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "6035e9069614005958dd5b1601b72d606da5abdd",
-    "last_commit": "2026-12-24",
+    "head": "ef667ec4e65002a1626938044a87eac5bd06b10d",
+    "last_commit": "2026-12-25",
     "n_files": 73,
     "file_types": {
       "config": 17,
@@ -15986,8 +15985,8 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-ai": {
-    "head": "f6430bedc63d46c454e2c9894ec181fd0b0562dc",
-    "last_commit": "2026-12-17",
+    "head": "ee4888d784db0a1e154e2239710b91532086c4e1",
+    "last_commit": "2026-12-25",
     "n_files": 216,
     "file_types": {
       "other": 22,

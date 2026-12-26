@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-25",
+  "fetched_on": "2026-12-26",
   "orgs": [
     "binder-examples",
     "binderhub-ci-repos",
@@ -498,7 +498,7 @@
       "description": "IPython Kernel for Jupyter",
       "is_fork": false,
       "owner": "Jupyter Kernels",
-      "ci": "success"
+      "ci": "failure"
     },
     {
       "full_name": "ipython/ipynb",
