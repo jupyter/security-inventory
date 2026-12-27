@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-26",
+  "fetched_on": "2026-12-27",
   "orgs": [
     "binder-examples",
     "binderhub-ci-repos",
@@ -3117,7 +3117,7 @@
       "description": "ESLint plugin for Jupyter core and extensions with early error catching and best practices enforcement",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyterlab/extension-cookiecutter-js",

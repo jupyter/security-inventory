@@ -2805,8 +2805,8 @@
     "security_policy": null
   },
   "jupyter-book/jupyterbook.org": {
-    "head": "0166744ed198e4baf2183ff7388818efa141e7fa",
-    "last_commit": "2026-12-18",
+    "head": "d774d67b3e685c37b1a1935a837c6dbccc8366d9",
+    "last_commit": "2026-12-26",
     "n_files": 52,
     "file_types": {
       "config": 6,
@@ -6767,8 +6767,8 @@
     "security_policy": null
   },
   "jupyter-xeus/xeus-r": {
-    "head": "2d450f1a68d547212f16312fe72b087e5df8087d",
-    "last_commit": "2026-12-25",
+    "head": "17f900dae1765f881a785b3173f96dd612a98c3b",
+    "last_commit": "2026-12-26",
     "n_files": 175,
     "file_types": {
       "docs": 18,
@@ -9500,8 +9500,8 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "ef667ec4e65002a1626938044a87eac5bd06b10d",
-    "last_commit": "2026-12-25",
+    "head": "8b14c0ca7396f859539be110f8e6093e6c16a0ba",
+    "last_commit": "2026-12-26",
     "n_files": 73,
     "file_types": {
       "config": 17,
@@ -15137,8 +15137,8 @@
     "security_policy": null
   },
   "jupyterlab/eslint-plugin": {
-    "head": "59d21dccfacbae732091cc1876df5011f32fc290",
-    "last_commit": "2026-12-07",
+    "head": "1a81a51b240925533f8237c3a7655c6e2cf2b41f",
+    "last_commit": "2026-12-26",
     "n_files": 144,
     "file_types": {
       "config": 23,
