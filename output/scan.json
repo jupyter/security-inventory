@@ -7224,41 +7224,6 @@
     "readme": "# Jupyter Accessibility\n\n🔔 Looking for [accessibility docs?](https://jupyter-accessibility.readthedocs.io/en/latest/accessibility-docs.html)\n\nWelcome to the GitHub repository for the [Jupyter](https://jupyter.org/) Accessibility Project.\nThis [software subproject](https://jupyter.org/governance/software_subprojects.html) was formed in early 2019. Its goal is to gather stakeholders interested in working to make Jupyter's\ncore user-facing software and related tooling accessible.\n\nThese core user-facing software include:\n\n- [Classic Jupyter Notebook](https://github.com/jupyter/notebook)\n- [JupyterLab](https://github.com/jupyterlab/jupyterlab)\n- [JupyterHub](https://github.com/jupyterhub/jupyterhub)\n\n> **Important notice**\n> As of August 2022 this software **is not accessible.**\n> Significant work will be required to reach that goal. In the meantime, you can track the progress and initiatives in our [Jupyter Accessibility Team Compass](https://jupyter-accessibility.readthedocs.io)\n\nCommunity projects:\n\n- [jupyterlab-a11y-checker](https://github.com/berkeley-dsep-infra/jupyterlab-a11y-checker)\n\nNo longer maintained community projects (not recommended):\n\n- [Jupyter Notebook a11y toolbar](https://github.com/uclixnjupyternbaccessibility/jupyter_contrib_nbextensions/tree/master/src/jupyter_contrib_nbextensions/nbextensions/accessibility_toolbar) (part of a UCL master's project).\n\n## Getting involved 🙌🏼\n\n### Join the conversation 💬\n\n- [Check out the accessibility section of the community forum](https://discourse.jupyter.org/c/special-topics/accessibility) for ongoing conversations and brainstorms around accessibility in the Jupyter ecosystem.\n- [Jupyter Notebook Accessibility Issues](https://github.com/jupyter/notebook/issues?q=is%3Aopen+is%3Aissue+label%3Atag%3AAccessibility)\n- [JupyterHub Accessibility Issues](https://github.com/jupyterhub/jupyterhub/issues?q=is%3Aopen+is%3Aissue+label%3Aaccessibility)\n- [JupyterLab Accessibility Issues](https://github.com/jupyterlab/jupyterlab/issues?q=is%3Aopen+is%3Aissue+label%3Atag%3AAccessibility)\n- Review and join in contributing to [accessibility issues identified for the ongoing CZI EOSS grant](docs/funding/czi-grant-roadmap.md)\n- If you find something that you think should be labeled for accessibility, feel free to label it or add a comment.\n\n### Join our accessibility meetings 🤝\n\nThe Jupyter Accessibility and [Jupyter Frontends](https://github.com/jupyterlab/frontends-team-compass) subprojects meet together on Zoom once ",
     "security_policy": null
   },
-  "jupyter/atom-notebook": {
-    "head": "117e3171eb50f68e3dd22ca87e34e6020e041f6c",
-    "last_commit": "2020-10-29",
-    "n_files": 19,
-    "file_types": {
-      "other": 7,
-      "docs": 3,
-      "code": 7,
-      "config": 1,
-      "web": 1
-    },
-    "packages": [
-      {
-        "system": "NPM",
-        "name": "jupyter-notebook",
-        "path": "package.json",
-        "in_test_or_example_folder": false,
-        "requires_python": null
-      }
-    ],
-    "workflows": {
-      "count": 0,
-      "triggers": [],
-      "secrets": [],
-      "publishes": [],
-      "pull_request_target": {},
-      "tested_python": null
-    },
-    "uses": [],
-    "images": [],
-    "build_requires": [],
-    "mentions": {},
-    "readme": "# jupyter-notebook\n\n> This project does not have any active maintainers. We recommend that you use [nteract](https://nteract.io/desktop), a native notebook application built using Electron, React (like this project), Redux, and RxJS, or [Hydrogen](https://nteract.io/atom), a LightTable-inspired package for Atom that allows users to run code blocks and selections using Jupyter kernels.\n\nA package that works like the [Jupyter Notebook](http://jupyter.org/), but inside Atom. It's registered as an opener for `.ipynb` files — try opening one!\n\n![Sweet baby integration](http://i.imgur.com/100MtXR.png)\n\n## Install\n\n1. Install dependencies:\n\n ##### OS X\n\n  * Python 3: `brew install python3` (there are [issues](http://apple.stackexchange.com/questions/209572/how-to-use-pip-after-the-el-capitan-max-os-x-upgrade) with pip2 and OS X 10.11)\n  * Jupyter and Jupyter Kernel Gateway: `pip3 install jupyter jupyter_kernel_gateway`\n\n ##### Linux (Debian)\n\n  * Python: `sudo apt-get install python python-pip`\n  * Jupyter and Jupyter Kernel Gateway: `pip install jupyter jupyter_kernel_gateway`\n\n2. `apm install jupyter-notebook` or search for *jupyter-notebook* inside of Atom\n\n## Usage\n\n* Run cell: SHIFT+ENTER, CMD+ENTER (or CTRL+ENTER on Windows)\n\n## Developers\n\n### Install\n\n1. `git clone https://github.com/jupyter/atom-notebook.git`\n2. `apm install`\n3. `apm link`\n\n### Achitecture\n\nThis package is built on React and the Flux architecture.\n\n#### Map\n\n- **main** tells Atom how to render `NotebookEditor` and registers as an Opener for `.ipynb` files\n- **dispatcher** is a singleton flux.Dispatcher which contains the list of valid actions\n- **notebook-editor** is the Store and handles all of the business logic. It loads the file in, creates a state, then receives Actions and updates the state accordingly.\n- **notebook-editor-view**, notebook-cell, text-editor, display-area are the views. notebook-editor-view updates its state by fetching it from notebook-editor, then passes appropriate bits of that state down to the other views as props.\n\n#### Flow\n\n**Rendering:** `NotebookEditor -> NotebookEditorView -> [child views]`\n\n**Updating:** `[external action] -> Dispatcher.dispatch -> NotebookEditor.onAction ?-> NotebookEditor._onChange -> NotebookEditorView._onChange`\n\n#### Immutable state\n\nThe state returned by `NotebookEditor.getState` is an [`Immutable.js`](https://facebook.github.io/immutable-js/) object.\n\nAccessing its properties inside a view looks like this:\n\n```javascript\nlet execu",
-    "security_policy": null
-  },
   "jupyter/cdn.jupyter.org": {
     "head": "a2076225aaaa169086015b62adc83a084c3be9f8",
     "last_commit": "2020-03-04",
@@ -7285,20 +7250,21 @@
     "security_policy": null
   },
   "jupyter/community-committee": {
-    "head": "1ca38ae3aad5f88c355233bd63a524d83ea6bda6",
-    "last_commit": "2026-12-17",
-    "n_files": 56,
+    "head": "c1270dd7b3be8d3620bf0764b5cd206cfe4cdf51",
+    "last_commit": "2026-12-27",
+    "n_files": 58,
     "file_types": {
       "other": 3,
+      "config": 9,
       "docs": 45,
-      "config": 7,
       "web": 1
     },
     "packages": [],
     "workflows": {
-      "count": 2,
+      "count": 3,
       "triggers": [
         "issue_comment",
+        "pull_request",
         "push",
         "schedule",
         "workflow_dispatch"
@@ -7313,15 +7279,22 @@
       "tested_python": null
     },
     "uses": [
-      "actions/checkout@v4",
-      "actions/deploy-pages@v4",
-      "actions/upload-pages-artifact@v3",
-      "mfisher87/hackmd-meeting-notes-action@main",
-      "prefix-dev/setup-pixi@v0.8.8"
+      "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346",
+      "actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf",
+      "mfisher87/hackmd-meeting-notes-action@f57597fbd171438e6d104c38d53366a54001f647",
+      "prefix-dev/setup-pixi@d1af373bdf6d2a003fc7eb787cdc422fc85ab0aa",
+      "zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1"
     ],
     "images": [],
     "build_requires": [],
     "mentions": {
+      "zizmor": [
+        ".github/workflows/zizmor.yml"
+      ],
+      "zizmor-action": [
+        ".github/workflows/zizmor.yml"
+      ],
       "pre-commit": [
         ".pre-commit-config.yaml"
       ]
@@ -7443,8 +7416,8 @@
     "security_policy": null
   },
   "jupyter/docker-stacks": {
-    "head": "b9ddbd74e6e453086a67dc913c4f6d82cc1da0d7",
-    "last_commit": "2026-12-22",
+    "head": "ab9972c4cbc2eaa1b939bbe324fcb854b4b69242",
+    "last_commit": "2026-12-27",
     "n_files": 312,
     "file_types": {
       "other": 59,
@@ -7485,7 +7458,7 @@
       "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
       "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
       "anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56",
-      "cargo-bins/cargo-binstall@61bf47cba4e290bf1ba43faad383b29f44f7e5c6",
+      "cargo-bins/cargo-binstall@7798e8ee46eeeed4ee36147331e6e758adb40222",
       "christian-korneck/update-container-description-action@d36005551adeaba9698d8d67a296bd16fa91f8e8",
       "github/codeql-action@536ab0cf61cdc964bbc218ac93b5274e7c297b2c",
       "ossf/scorecard-action@23f22cd43608bae7a1f1fa2603d7314dee9538a5",
@@ -8309,32 +8282,6 @@
     "readme": "# JVM Magics\n\n[![Build Status](https://travis-ci.org/jupyter/jvm-magics.svg?branch=master)](https://travis-ci.org/jupyter/jvm-magics)\n[![JVM magics on jitpack](https://jitpack.io/v/jupyter/jvm-magics.svg)](https://jitpack.io/#jupyter/jvm-magics)\n\n[**Configuration**](#configuration) | [**Usage for Library Authors**](#usage---library-authors) | [**Usage for Kernel Authors**](#usage---kernel-authors)\n\nThis project is a plugin system for magics implementations across JVM kernels (Scala, Clojure, Groovy, ...).\n\n## Purpose\n\nThis API has two main uses:\n\n* For library authors to provide a way to expose Jupyter magic functions to JVM kernels\n* For kernel authors to call magic functions that are made available by libraries\n\nFor example, Apache Spark runs on the JVM. Instead of implementing a `sql` magic function separately in every kernel to run a SparkSQL statement, a library can implement a `sql` magic function once to make it available to any kernel.\n\nThis separates the dependencies of the kernel from the dependencies of magic functions that are available. Kernels and magics can be written in different languages and magics can be loaded at runtime.\n\n## Configuration\n\nSee [instructions on JitPack](https://jitpack.io/#jupyter/jvm-magics) for gradle, maven, sbt, or leiningen.\n\n## Usage\n\n### Usage - Library authors\n\nLibrary authors can register a magic function by calling `Magics.register`.\n\nFor example, the following will register a magic function for SparkSQL:\n\n```scala\nMagics.registerLineCellMagic(\"sql\", (line, cell, interp) -> {\n  String sqlText = cell != null ? cell : line;\n  SparkSession spark = SparkSession.builder.getOrCreate();\n  DataFrame df = spark.sql(sqlText);\n  interp.setVariable(\"sqlResult\", df);\n  return df;\n});\n```\n\nAny kernel implementation can use this `sql` magic to run SQL queries using Spark.\n\nThis library is intended to be used with jvm-repr. Objects returned by magic functions are displayed by kernel implementations, and the recommended implementation is to use `jvm-repr` displayers.\n\nMagics implementations can provide jvm-repr displayers for classes returned by magics. By using displayers, magics do not need to spend time in expensive display conversions unless the representations will be sent to the user session.\n\n### Usage - Kernel authors\n\nKernel authors can use this API to call registered magic functions:\n\n```java\nObject result = Magics.callLineMagic(\"sql\", lineText);\nMap<String, String> resultByMIME = Displayers.display(result);\nKernel.t",
     "security_policy": null
   },
-  "jupyter/jvm-repr": {
-    "head": "2e50ad4f70bde84018a1f1ee469517d2b63cd343",
-    "last_commit": "2020-01-16",
-    "n_files": 21,
-    "file_types": {
-      "other": 7,
-      "config": 1,
-      "docs": 1,
-      "code": 12
-    },
-    "packages": [],
-    "workflows": {
-      "count": 0,
-      "triggers": [],
-      "secrets": [],
-      "publishes": [],
-      "pull_request_target": {},
-      "tested_python": null
-    },
-    "uses": [],
-    "images": [],
-    "build_requires": [],
-    "mentions": {},
-    "readme": "# JVM Repr\n\n[![Build Status](https://travis-ci.org/jupyter/jvm-repr.svg?branch=master)](https://travis-ci.org/jupyter/jvm-repr)\n[![JVM repr on jitpack](https://jitpack.io/v/jupyter/jvm-repr.svg)](https://jitpack.io/#jupyter/jvm-repr)\n\n[**Configuration**](#configuration) | [**Usage for Library Authors**](#usage---library-authors) | [**Usage for Kernel Authors**](#usage---kernel-authors)\n\nStandardizing object representation and inspection across JVM kernels (Scala, Clojure, Groovy, ...).\n\n## Purpose\n\nJVM languages use various conventions to convert REPL outputs to forms that can be displayed. This project is an attempt to standardize by providing an API that libraries can use to register display methods for any jupyter frontend, whether console, notebook,\nor dashboard.\n\nThis API has two main uses:\n\n* For library authors to provide a way to convert from a library's JVM objects to useful representations by MIME type\n* For kernel authors to convert any JVM object to useful representations by MIME type\n\nAs it is with IPython, this is a contract between the libraries within the ecosystem,\nthe kernel that inspects the objects, and the frontends that display them.\n\n## Configuration\n\nSee [instructions on JitPack](https://jitpack.io/#jupyter/jvm-repr) for gradle, maven, sbt, or leiningen.\n\n## Usage\n\n### Usage - Library authors\n\nLibrary authors can register conversion code either\n- by implementing a `Displayer` and registering it with `Displayers`, or\n- by having classes extend `AsDisplayData`, whose `display` method returns\nhow an instance should be displayed.\n\nFor example, the following will register a displayer for Vegas graphs:\n\n```scala\nimport java.util.Map\nimport jupyter.Displayer\nimport jupyter.Displayers\nimport scala.collection.JavaConverters._\nimport vegas.DSL.ExtendedUnitSpecBuilder\n\n...\n\n  Displayers.register(classOf[ExtendedUnitSpecBuilder],\n    new Displayer[ExtendedUnitSpecBuilder] {\n      override def display(plot: ExtendedUnitSpecBuilder): Map[String, String] = {\n        val plotAsJson = plot.toJson\n        Map(\n          \"text/plain\" -> plotAsJson,\n          \"application/json\" -> plotAsJson,\n          \"text/html\" -> new StaticHTMLRenderer(plotAsJson).frameHTML()\n        ).asJava\n      }\n    })\n```\n\nThe following has `Thing` be represented as simple text in Jupyter front-ends,\nlike `Thing(2)` for `new Thing(2)`:\n```java\nimport java.util.HashMap;\nimport java.util.Map;\n\nclass Thing implements AsDisplayData {\n  private int n;\n  public Thing(int n) {\n    t",
-    "security_policy": null
-  },
   "jupyter/kernel-protocol": {
     "head": "ea6f3c873925afd0ccd7faf9259ab16555855184",
     "last_commit": "2023-06-12",
@@ -8360,34 +8307,6 @@
     "build_requires": [],
     "mentions": {},
     "readme": "# Kernel Protocol\n\n`kernel-protocol` contains the specification and the documentation of the Jupyter Kernel Protocol\nand related (kernelspec, connection info).\n\nChanges to the protocol should not be handled here, but submitted as Jupyter Enhancement Proposals\nin the [dedicated repository](https://github.com/jupyter/enhancement-proposals).\n",
-    "security_policy": null
-  },
-  "jupyter/kernel_gateway_demos": {
-    "head": "cf92ed7115390c410b50487b490ec92a55fc22f0",
-    "last_commit": "2020-10-07",
-    "n_files": 73,
-    "file_types": {
-      "other": 31,
-      "docs": 12,
-      "config": 10,
-      "web": 1,
-      "notebook": 5,
-      "code": 14
-    },
-    "packages": [],
-    "workflows": {
-      "count": 0,
-      "triggers": [],
-      "secrets": [],
-      "publishes": [],
-      "pull_request_target": {},
-      "tested_python": null
-    },
-    "uses": [],
-    "images": [],
-    "build_requires": [],
-    "mentions": {},
-    "readme": "# Kernel Gateway Demos\n\nExample applications of the [Jupyter Kernel Gateway](https://github.com/jupyter/kernel_gateway).\n\nContents:\n\n|Folder|Summary|Kernel Gateway Mode|\n|------|-------|-------------------|\n|[cf_demo](cf_demo)|Recipe for deploying the scotch_demo microservice to [Cloud Foundry](https://www.cloudfoundry.org/) using the [Python buildpack](https://github.com/cloudfoundry/python-buildpack)|[notebook-http](http://jupyter-kernel-gateway.readthedocs.io/en/stable/http-mode.html)|\n|[all-spark-kernels](all-spark-kernels)|Repurposes the [jupyter/all-spark-notebook](https://github.com/jupyter/docker-stacks/tree/master/all-spark-notebook) Docker image to run a kernel gateway server instead of Jupyter Notebook server|[jupyter-websocket](http://jupyter-kernel-gateway.readthedocs.io/en/stable/websocket-mode.html)|\n|[microservice_demo](microservice_demo)|Example of using a notebook microservice as part of an IFTTT flow, http://blog.ibmjstart.net/2016/01/28/powering-your-application-with-a-notebook-microservice/|[notebook-http](http://jupyter-kernel-gateway.readthedocs.io/en/stable/http-mode.html)|\n|[nb2kg](nb2kg)|Extension that makes Jupyter Notebook work with remote kernels provided by a kernel gateway server, http://blog.ibmjstart.net/2016/06/24/using-remote-kernels-jupyter-notebook-server/|[jupyter-websocket](http://jupyter-kernel-gateway.readthedocs.io/en/stable/websocket-mode.html)|\n|[node_client_example](node_client_example)|Shows how to spawn kernels and evaluate code on them using a Node client based on [jupyter-js-services](https://github.com/jupyter/jupyter-js-services)|[jupyter-websocket](http://jupyter-kernel-gateway.readthedocs.io/en/stable/websocket-mode.html)|\n|[python_client_example](python_client_example)|Shows how to spawn kernels and evaluate code on them using a Python client|[jupyter-websocket](http://jupyter-kernel-gateway.readthedocs.io/en/stable/websocket-mode.html)|\n|[python_chat_example](python_chat_example)|Shows how to create a simple peer-to-peer chat application|[jupyter-websocket](http://jupyter-kernel-gateway.readthedocs.io/en/stable/websocket-mode.html)|\n|[scotch_demo](scotch_demo)|Example of a notebook for scotch recommendations turned into a RESTful microservice, with three separate implementations in R, Julia, and Python|[notebook-http](http://jupyter-kernel-gateway.readthedocs.io/en/stable/http-mode.html)|\n|[swagger-notebook-service](swagger-notebook-service)|Example of generating a notebook microservice template from a",
     "security_policy": null
   },
   "jupyter/kernels-team-compass": {
@@ -9388,29 +9307,6 @@
     "readme": "# pr-triage-syncer\n\nPopulate useful fields on a GitHub project board so maintainers\ncan triage open PRs better.\n\nSome example project boards that result from this bot are:\n* [JupyterHub](https://github.com/orgs/jupyterhub/projects/4)\n* [JupyterLab](https://github.com/orgs/jupyterlab/projects/11)\n* [GeoJupyter](https://github.com/orgs/geojupyter/projects/3)\n\n## What is this?\n\nPlease see [this blog post](https://medium.com/@yuvipanda/scaling-maintainer-intuition-with-pull-request-triage-boards-779f2387498b)\nfor more information while we fill out this section of the README.\n\n## Principles\n\nThis section iterates the general principles that inform the design and operation of this bot.\n\n1. The bot **owns** the following:\n   1. The schema of the [Project Fields](https://docs.github.com/en/issues/planning-and-tracking-with-projects/understanding-fields)\n   2. The values of the project fields for all PRs that have been added to the board\n\n   Any changes humans make to those will be reverted by the bot the next time it runs.\n\n   It currently does **not own** the following:\n   1. The various *views* (tabs) in the Project Board, as these are more specific to each project's humans and what they\n      find useful.\n\n   Changes to that are not reverted by the bot the next time it runs.\n\n2. The calculation of the values for Project Fields should be all **deterministic**, so they are stable between runs as long\n   as neither the contents of the PR (it may get bigger, smaller, etc) nor information about the author (they may go from a first time\n   contributor to an early contributor, gain maintainer rights, etc) change.\n\n3. The bot should be useable across many different GitHub organizations, so should have no knowledge about any specific\n   GitHub organization or its practices encoded in code. They should always be passed through as settings.\n\n## Set up\n\n### Create a GitHub App for authentication\n\n1. [Create a GitHub App in your organization](https://docs.github.com/en/apps/creating-github-apps/registering-a-github-app/registering-a-github-app) (not in your user) in `Settings > Developer Settings > GitHub Apps` (this is _not_ the `Settings > 3rd Party Access > GitHub Apps` menu item). Leave all settings with their defaults except for:\n\n   a. GitHub App Name: choose a globally unique name for this app, such as the `[Name of org] PR Triage Bot`\n\n   b. Disable webhooks as we will not be using them.\n\n   c. Permissions:\n    - \"Repository Permissions\" -> \"Metadata\" -> \"Read-only\"",
     "security_policy": null
   },
-  "jupyter/practice": {
-    "head": "a32a166b71874d575bab44d69dbd6a0460b58b8f",
-    "last_commit": "2018-08-25",
-    "n_files": 1,
-    "file_types": {
-      "docs": 1
-    },
-    "packages": [],
-    "workflows": {
-      "count": 0,
-      "triggers": [],
-      "secrets": [],
-      "publishes": [],
-      "pull_request_target": {},
-      "tested_python": null
-    },
-    "uses": [],
-    "images": [],
-    "build_requires": [],
-    "mentions": {},
-    "readme": "# practice\nA practice repo for submitting pull requests\n\nPractice edit\n\n\n1. Fork (only once per repo)\n2. Clone\n3. Branch\n4. Add/Commit\n5. Push\n6. Submit PR\n",
-    "security_policy": null
-  },
   "jupyter/roadmap": {
     "head": "40c95da21278fd3c1ecf641777febb0259671ba5",
     "last_commit": "2019-07-16",
@@ -9500,8 +9396,8 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "8b14c0ca7396f859539be110f8e6093e6c16a0ba",
-    "last_commit": "2026-12-26",
+    "head": "40e6461c81b67d79b015f6cd3b78710e9cf996a1",
+    "last_commit": "2026-12-27",
     "n_files": 73,
     "file_types": {
       "config": 17,
@@ -16172,14 +16068,14 @@
     "security_policy": null
   },
   "jupyterlab/jupyter-builder": {
-    "head": "a173b087ca8f5bc57fb725e469f5828e6cfeaa42",
-    "last_commit": "2026-12-12",
-    "n_files": 68,
+    "head": "26b45ea1f0ac6ff7462e73dd0748ed4f95c819a1",
+    "last_commit": "2026-12-27",
+    "n_files": 69,
     "file_types": {
       "config": 19,
       "other": 4,
       "docs": 5,
-      "code": 40
+      "code": 41
     },
     "packages": [
       {

@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-27",
+  "fetched_on": "2026-12-28",
   "orgs": [
     "binder-examples",
     "binderhub-ci-repos",
@@ -1527,15 +1527,6 @@
       "ci": null
     },
     {
-      "full_name": "jupyter/atom-notebook",
-      "org": "jupyter",
-      "name": "atom-notebook",
-      "description": "[Deprecated] Jupyter Notebook, but inside Atom.",
-      "is_fork": false,
-      "owner": "Jupyter Frontends",
-      "ci": null
-    },
-    {
       "full_name": "jupyter/cdn.jupyter.org",
       "org": "jupyter",
       "name": "cdn.jupyter.org",
@@ -1761,30 +1752,12 @@
       "ci": null
     },
     {
-      "full_name": "jupyter/jvm-repr",
-      "org": "jupyter",
-      "name": "jvm-repr",
-      "description": "API for converting JVM objects to representations by MIME type, for the Jupyter ecosystem.",
-      "is_fork": false,
-      "owner": "Jupyter Kernels",
-      "ci": null
-    },
-    {
       "full_name": "jupyter/kernel-protocol",
       "org": "jupyter",
       "name": "kernel-protocol",
       "description": "Specification of the Jupyter Kernel Protocol",
       "is_fork": false,
       "owner": "Jupyter Foundations and Standards",
-      "ci": null
-    },
-    {
-      "full_name": "jupyter/kernel_gateway_demos",
-      "org": "jupyter",
-      "name": "kernel_gateway_demos",
-      "description": "Demos associated with the kernel gateway incubator project",
-      "is_fork": false,
-      "owner": "Jupyter Server",
       "ci": null
     },
     {
@@ -1929,15 +1902,6 @@
       "description": "Sync PRs to a GitHub Project Board to make triage easier",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": null
-    },
-    {
-      "full_name": "jupyter/practice",
-      "org": "jupyter",
-      "name": "practice",
-      "description": "A practice repo for submitting pull requests",
-      "is_fork": false,
-      "owner": "Executive Council",
       "ci": null
     },
     {
@@ -3948,6 +3912,10 @@
       "owner": "Executive Council"
     },
     {
+      "full_name": "jupyter/atom-notebook",
+      "owner": "Jupyter Frontends"
+    },
+    {
       "full_name": "jupyter/colaboratory",
       "owner": "Jupyter Frontends"
     },
@@ -4124,7 +4092,15 @@
       "owner": "Jupyter Frontends"
     },
     {
+      "full_name": "jupyter/jvm-repr",
+      "owner": "Jupyter Kernels"
+    },
+    {
       "full_name": "jupyter/kernel_gateway_bundlers",
+      "owner": "Jupyter Server"
+    },
+    {
+      "full_name": "jupyter/kernel_gateway_demos",
       "owner": "Jupyter Server"
     },
     {
@@ -4182,6 +4158,10 @@
     {
       "full_name": "jupyter/phosphor-notebook",
       "owner": "Jupyter Frontends"
+    },
+    {
+      "full_name": "jupyter/practice",
+      "owner": "Executive Council"
     },
     {
       "full_name": "jupyter/project-mgt",

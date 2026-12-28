@@ -1154,13 +1154,6 @@
     "security_boundary": null,
     "model": "deepseek-v4-pro"
   },
-  "jupyter/atom-notebook": {
-    "rationale": "Files like lib/main.js, lib/notebook-editor.js, and package.json indicate an Atom package that adds notebook functionality, and the README states it is 'a package that works like the Jupyter Notebook, but inside Atom' installed via apm.",
-    "kind": "package",
-    "deploys_live_service": null,
-    "security_boundary": null,
-    "model": "deepseek-v4-pro"
-  },
   "jupyter/cdn.jupyter.org": {
     "rationale": "The repo contains nginx configs, Dockerfile, and scripts for cdn.jupyter.org, indicating it deploys and configures that live service.",
     "kind": "deployment",
@@ -1336,23 +1329,9 @@
     "security_boundary": null,
     "model": "deepseek-v4-pro"
   },
-  "jupyter/jvm-repr": {
-    "rationale": "The repository provides a Java/Gradle library API for converting JVM objects to MIME-type representations for Jupyter kernels, as evidenced by README purpose and source files under src/main/java.",
-    "kind": "package",
-    "deploys_live_service": null,
-    "security_boundary": null,
-    "model": "deepseek-v4-pro"
-  },
   "jupyter/kernel-protocol": {
     "rationale": "The repository contains only documentation files (docs/index.rst, docs/messaging.rst) describing the kernel protocol specification, and has no code, CI workflows, or published packages.",
     "kind": "documentation",
-    "deploys_live_service": null,
-    "security_boundary": null,
-    "model": "deepseek-v4-pro"
-  },
-  "jupyter/kernel_gateway_demos": {
-    "rationale": "The repository contains examples and demos for the Jupyter Kernel Gateway, as indicated by the README title and folder structure with demos like cf_demo, microservice_demo, and node_client_example.",
-    "kind": "example",
     "deploys_live_service": null,
     "security_boundary": null,
     "model": "deepseek-v4-pro"
@@ -1465,13 +1444,6 @@
   "jupyter/pr-triage-board-bot": {
     "rationale": "The repository is a GitHub bot that syncs PRs to project boards, with action.yml and CI workflows showing it runs as code in other repos' workflows.",
     "kind": "tooling",
-    "deploys_live_service": null,
-    "security_boundary": null,
-    "model": "deepseek-v4-pro"
-  },
-  "jupyter/practice": {
-    "rationale": "The repository only contains a README explaining how to practice pull requests, with no code, CI, or packages.",
-    "kind": "documentation",
     "deploys_live_service": null,
     "security_boundary": null,
     "model": "deepseek-v4-pro"
