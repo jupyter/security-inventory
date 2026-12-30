@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-29",
+  "fetched_on": "2026-12-30",
   "orgs": [
     "binder-examples",
     "binderhub-ci-repos",
@@ -1875,7 +1875,7 @@
       "description": "Jupyter Interactive Notebook",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "failure"
+      "ci": "success"
     },
     {
       "full_name": "jupyter/notebook_shim",
@@ -2424,7 +2424,7 @@
       "description": "Convert wearable health data from vendor schemas to Open mHealth schemas.",
       "is_fork": false,
       "owner": "JupyterHub and Binder",
-      "ci": null
+      "ci": "success"
     },
     {
       "full_name": "jupyterhealth/partner-client-docker",
@@ -3153,7 +3153,7 @@
       "description": "An open source extension that connects AI agents to computational notebooks in JupyterLab.",
       "is_fork": false,
       "owner": "Jupyter Frontends",
-      "ci": "success"
+      "ci": null
     },
     {
       "full_name": "jupyterlab/jupyter-ai-lite",
