@@ -1,5 +1,5 @@
 {
-  "fetched_on": "2026-12-31",
+  "fetched_on": "2027-01-01",
   "orgs": [
     "binder-examples",
     "binderhub-ci-repos",
@@ -1164,7 +1164,7 @@
       "description": "A Jupyter - Leaflet.js bridge",
       "is_fork": false,
       "owner": "Jupyter Widgets",
-      "ci": "success"
+      "ci": null
     },
     {
       "full_name": "jupyter-widgets/ipywidgets",

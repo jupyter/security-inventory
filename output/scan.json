@@ -9396,8 +9396,8 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "de666a038be86302aa3f15de138dae58a6928d3a",
-    "last_commit": "2026-12-30",
+    "head": "2a860917ce9cabfc1d2c7482546c37599a7a0e53",
+    "last_commit": "2026-12-31",
     "n_files": 73,
     "file_types": {
       "config": 17,
@@ -11126,15 +11126,15 @@
     "security_policy": null
   },
   "jupyterhealth/jupyterhealth-exchange": {
-    "head": "97e50982c781779e76da9ac8d9965e9262d78121",
-    "last_commit": "2026-12-29",
-    "n_files": 1051,
+    "head": "c1d5254432178adc56b3ee5a62600ffcbfc02a40",
+    "last_commit": "2026-12-31",
+    "n_files": 1067,
     "file_types": {
       "other": 14,
-      "config": 538,
+      "config": 539,
       "docs": 15,
-      "code": 408,
-      "web": 62,
+      "code": 419,
+      "web": 66,
       "media": 14
     },
     "packages": [
@@ -11202,8 +11202,8 @@
     "security_policy": null
   },
   "jupyterhealth/jupyterhealth-sof-provider-template": {
-    "head": "4a86d186a433c326504378bdb49983848d6f9623",
-    "last_commit": "2026-10-07",
+    "head": "d2a1085ff2d2c18b17c6a715da39ff0cdaca14bc",
+    "last_commit": "2026-12-31",
     "n_files": 35,
     "file_types": {
       "other": 6,
@@ -11447,11 +11447,11 @@
     "security_policy": null
   },
   "jupyterhealth/omh-shim": {
-    "head": "aeb0b1034328702aefe5d7ac7d3c6a13c87c1f76",
-    "last_commit": "2026-12-29",
-    "n_files": 145,
+    "head": "7399094d5834cd32ab49175a1b2ddf154988c335",
+    "last_commit": "2026-12-31",
+    "n_files": 149,
     "file_types": {
-      "config": 117,
+      "config": 121,
       "other": 2,
       "docs": 9,
       "code": 17
