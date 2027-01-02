@@ -9193,15 +9193,15 @@
     "security_policy": null
   },
   "jupyter/papyri": {
-    "head": "3e445958ce78ecdd4f601695be8a4c8df7654e5c",
-    "last_commit": "2026-12-25",
-    "n_files": 383,
+    "head": "4b03da8cbd156559fc0cc71d1dc7a1f3d29ba5b2",
+    "last_commit": "2027-01-01",
+    "n_files": 387,
     "file_types": {
-      "other": 63,
+      "other": 64,
       "config": 37,
       "docs": 29,
       "media": 19,
-      "code": 230,
+      "code": 233,
       "web": 5
     },
     "packages": [
@@ -9396,8 +9396,8 @@
     "security_policy": null
   },
   "jupyter/security-inventory": {
-    "head": "2a860917ce9cabfc1d2c7482546c37599a7a0e53",
-    "last_commit": "2026-12-31",
+    "head": "4bb7db606e77b9b8af6d7dd477b2bc918974e151",
+    "last_commit": "2027-01-01",
     "n_files": 73,
     "file_types": {
       "config": 17,
